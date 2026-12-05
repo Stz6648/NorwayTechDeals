@@ -31,7 +31,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5090","Graphics Cards",Used,6725.00,37
 2026-12-03,"RTX 5090","Graphics Cards",Used,6999.99,31
 2026-12-04,"RTX 5090","Graphics Cards",Used,7225.00,34
-2026-12-05,"RTX 5090","Graphics Cards",Used,7299.99,31
+2026-12-05,"RTX 5090","Graphics Cards",Used,7299.99,33
 2026-11-03,"RTX 5090","Graphics Cards",New,7599.00,41
 2026-11-04,"RTX 5090","Graphics Cards",New,7499.99,43
 2026-11-05,"RTX 5090","Graphics Cards",New,7599.00,43
@@ -64,7 +64,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5090","Graphics Cards",New,7199.99,45
 2026-12-03,"RTX 5090","Graphics Cards",New,7276.99,45
 2026-12-04,"RTX 5090","Graphics Cards",New,7499.00,51
-2026-12-05,"RTX 5090","Graphics Cards",New,7298.98,37
+2026-12-05,"RTX 5090","Graphics Cards",New,7389.99,51
 2026-11-03,"RTX 5080","Graphics Cards",Used,3312.57,42
 2026-11-04,"RTX 5080","Graphics Cards",Used,2821.26,43
 2026-11-05,"RTX 5080","Graphics Cards",Used,2502.76,44
@@ -97,7 +97,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5080","Graphics Cards",Used,2099.95,41
 2026-12-03,"RTX 5080","Graphics Cards",Used,2299.99,42
 2026-12-04,"RTX 5080","Graphics Cards",Used,2300.00,47
-2026-12-05,"RTX 5080","Graphics Cards",Used,2299.48,42
+2026-12-05,"RTX 5080","Graphics Cards",Used,2381.41,48
 2026-11-03,"RTX 5080","Graphics Cards",New,2724.50,46
 2026-11-04,"RTX 5080","Graphics Cards",New,2596.00,49
 2026-11-05,"RTX 5080","Graphics Cards",New,2596.00,57
@@ -130,7 +130,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5080","Graphics Cards",New,1969.00,47
 2026-12-03,"RTX 5080","Graphics Cards",New,1984.25,48
 2026-12-04,"RTX 5080","Graphics Cards",New,1997.21,58
-2026-12-05,"RTX 5080","Graphics Cards",New,1999.00,47
+2026-12-05,"RTX 5080","Graphics Cards",New,1999.50,53
 2026-11-03,"RTX 5070 Ti","Graphics Cards",Used,2345.00,24
 2026-11-04,"RTX 5070 Ti","Graphics Cards",Used,2299.00,22
 2026-11-05,"RTX 5070 Ti","Graphics Cards",Used,2473.32,26
@@ -163,7 +163,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5070 Ti","Graphics Cards",Used,2345.00,32
 2026-12-03,"RTX 5070 Ti","Graphics Cards",Used,2345.00,28
 2026-12-04,"RTX 5070 Ti","Graphics Cards",Used,2514.52,43
-2026-12-05,"RTX 5070 Ti","Graphics Cards",Used,2345.00,35
+2026-12-05,"RTX 5070 Ti","Graphics Cards",Used,2514.73,40
 2026-11-03,"RTX 5070 Ti","Graphics Cards",New,1999.99,36
 2026-11-04,"RTX 5070 Ti","Graphics Cards",New,1999.99,41
 2026-11-05,"RTX 5070 Ti","Graphics Cards",New,1999.99,49
@@ -196,7 +196,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5070 Ti","Graphics Cards",New,1699.66,43
 2026-12-03,"RTX 5070 Ti","Graphics Cards",New,1749.98,41
 2026-12-04,"RTX 5070 Ti","Graphics Cards",New,1799.99,38
-2026-12-05,"RTX 5070 Ti","Graphics Cards",New,1793.22,32
+2026-12-05,"RTX 5070 Ti","Graphics Cards",New,1790.95,35
 2026-11-03,"RTX 5070","Graphics Cards",Used,839.99,23
 2026-11-04,"RTX 5070","Graphics Cards",Used,849.99,25
 2026-11-05,"RTX 5070","Graphics Cards",Used,849.97,26
@@ -229,7 +229,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5070","Graphics Cards",Used,1385.82,26
 2026-12-03,"RTX 5070","Graphics Cards",Used,1509.84,26
 2026-12-04,"RTX 5070","Graphics Cards",Used,1800.00,34
-2026-12-05,"RTX 5070","Graphics Cards",Used,1661.91,26
+2026-12-05,"RTX 5070","Graphics Cards",Used,1739.99,27
 2026-11-03,"RTX 5070","Graphics Cards",New,1143.32,22
 2026-11-04,"RTX 5070","Graphics Cards",New,1149.00,27
 2026-11-05,"RTX 5070","Graphics Cards",New,1149.00,29
@@ -262,7 +262,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5070","Graphics Cards",New,1107.69,21
 2026-12-03,"RTX 5070","Graphics Cards",New,1064.47,20
 2026-12-04,"RTX 5070","Graphics Cards",New,1124.49,24
-2026-12-05,"RTX 5070","Graphics Cards",New,1099.99,23
+2026-12-05,"RTX 5070","Graphics Cards",New,1099.99,26
 2026-11-03,"RTX 5060 Ti","Graphics Cards",Used,749.97,28
 2026-11-04,"RTX 5060 Ti","Graphics Cards",Used,714.98,32
 2026-11-05,"RTX 5060 Ti","Graphics Cards",Used,749.97,34
@@ -295,7 +295,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5060 Ti","Graphics Cards",Used,914.99,36
 2026-12-03,"RTX 5060 Ti","Graphics Cards",Used,914.99,38
 2026-12-04,"RTX 5060 Ti","Graphics Cards",Used,829.00,45
-2026-12-05,"RTX 5060 Ti","Graphics Cards",Used,790.00,39
+2026-12-05,"RTX 5060 Ti","Graphics Cards",Used,799.00,41
 2026-11-03,"RTX 5060 Ti","Graphics Cards",New,839.00,45
 2026-11-04,"RTX 5060 Ti","Graphics Cards",New,853.73,51
 2026-11-05,"RTX 5060 Ti","Graphics Cards",New,815.00,50
@@ -328,7 +328,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5060 Ti","Graphics Cards",New,711.99,45
 2026-12-03,"RTX 5060 Ti","Graphics Cards",New,711.99,45
 2026-12-04,"RTX 5060 Ti","Graphics Cards",New,741.50,54
-2026-12-05,"RTX 5060 Ti","Graphics Cards",New,711.99,47
+2026-12-05,"RTX 5060 Ti","Graphics Cards",New,750.00,51
 2026-11-03,"RTX 4090","Graphics Cards",Used,3599.99,23
 2026-11-04,"RTX 4090","Graphics Cards",Used,3500.00,25
 2026-11-05,"RTX 4090","Graphics Cards",Used,3500.00,25
@@ -361,7 +361,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4090","Graphics Cards",Used,3499.99,36
 2026-12-03,"RTX 4090","Graphics Cards",Used,3599.99,34
 2026-12-04,"RTX 4090","Graphics Cards",Used,3599.99,40
-2026-12-05,"RTX 4090","Graphics Cards",Used,3700.00,33
+2026-12-05,"RTX 4090","Graphics Cards",Used,3699.99,39
 2026-11-14,"RTX 4090","Graphics Cards",New,5250.00,31
 2026-11-15,"RTX 4090","Graphics Cards",New,5290.00,31
 2026-11-16,"RTX 4090","Graphics Cards",New,5298.00,33
@@ -383,7 +383,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4090","Graphics Cards",New,5000.00,35
 2026-12-03,"RTX 4090","Graphics Cards",New,5125.00,34
 2026-12-04,"RTX 4090","Graphics Cards",New,5125.00,36
-2026-12-05,"RTX 4090","Graphics Cards",New,5274.50,34
+2026-12-05,"RTX 4090","Graphics Cards",New,5294.50,36
 2026-11-14,"RTX 4080 Super","Graphics Cards",Used,1853.50,33
 2026-11-15,"RTX 4080 Super","Graphics Cards",Used,1853.50,33
 2026-11-16,"RTX 4080 Super","Graphics Cards",Used,1662.49,36
@@ -449,7 +449,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4070 Ti Super","Graphics Cards",Used,1694.00,33
 2026-12-03,"RTX 4070 Ti Super","Graphics Cards",Used,1659.50,34
 2026-12-04,"RTX 4070 Ti Super","Graphics Cards",Used,1625.00,35
-2026-12-05,"RTX 4070 Ti Super","Graphics Cards",Used,1662.00,32
+2026-12-05,"RTX 4070 Ti Super","Graphics Cards",Used,1562.50,34
 2026-11-14,"RTX 4070 Ti Super","Graphics Cards",New,1739.00,27
 2026-11-15,"RTX 4070 Ti Super","Graphics Cards",New,1739.00,27
 2026-11-16,"RTX 4070 Ti Super","Graphics Cards",New,1739.00,23
@@ -493,7 +493,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4070 Super","Graphics Cards",Used,1080.07,28
 2026-12-03,"RTX 4070 Super","Graphics Cards",Used,974.50,28
 2026-12-04,"RTX 4070 Super","Graphics Cards",Used,1055.57,34
-2026-12-05,"RTX 4070 Super","Graphics Cards",Used,1049.95,31
+2026-12-05,"RTX 4070 Super","Graphics Cards",Used,1049.97,34
 2026-11-14,"RTX 4070 Super","Graphics Cards",New,1177.49,18
 2026-11-15,"RTX 4070 Super","Graphics Cards",New,1177.49,18
 2026-11-16,"RTX 4070 Super","Graphics Cards",New,1177.49,18
@@ -537,7 +537,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4060 Ti","Graphics Cards",Used,700.00,32
 2026-12-03,"RTX 4060 Ti","Graphics Cards",Used,702.54,33
 2026-12-04,"RTX 4060 Ti","Graphics Cards",Used,749.99,43
-2026-12-05,"RTX 4060 Ti","Graphics Cards",Used,749.50,36
+2026-12-05,"RTX 4060 Ti","Graphics Cards",Used,749.50,38
 2026-11-14,"RTX 4060 Ti","Graphics Cards",New,825.00,37
 2026-11-15,"RTX 4060 Ti","Graphics Cards",New,821.59,39
 2026-11-16,"RTX 4060 Ti","Graphics Cards",New,825.00,37
@@ -559,7 +559,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4060 Ti","Graphics Cards",New,849.00,35
 2026-12-03,"RTX 4060 Ti","Graphics Cards",New,875.00,31
 2026-12-04,"RTX 4060 Ti","Graphics Cards",New,875.00,29
-2026-12-05,"RTX 4060 Ti","Graphics Cards",New,875.00,30
+2026-12-05,"RTX 4060 Ti","Graphics Cards",New,875.00,31
 2026-11-14,"RTX 4060","Graphics Cards",Used,399.99,34
 2026-11-15,"RTX 4060","Graphics Cards",Used,399.99,33
 2026-11-16,"RTX 4060","Graphics Cards",Used,399.99,35
@@ -581,7 +581,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4060","Graphics Cards",Used,415.65,22
 2026-12-03,"RTX 4060","Graphics Cards",Used,399.99,24
 2026-12-04,"RTX 4060","Graphics Cards",Used,400.00,30
-2026-12-05,"RTX 4060","Graphics Cards",Used,405.00,24
+2026-12-05,"RTX 4060","Graphics Cards",Used,400.00,29
 2026-11-14,"RTX 4060","Graphics Cards",New,615.86,18
 2026-11-15,"RTX 4060","Graphics Cards",New,629.00,17
 2026-11-16,"RTX 4060","Graphics Cards",New,615.86,16
@@ -603,7 +603,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4060","Graphics Cards",New,570.00,20
 2026-12-03,"RTX 4060","Graphics Cards",New,570.00,20
 2026-12-04,"RTX 4060","Graphics Cards",New,599.00,19
-2026-12-05,"RTX 4060","Graphics Cards",New,541.00,17
+2026-12-05,"RTX 4060","Graphics Cards",New,537.00,18
 2026-11-14,"RTX 3090","Graphics Cards",Used,1874.50,38
 2026-11-15,"RTX 3090","Graphics Cards",Used,1797.97,44
 2026-11-16,"RTX 3090","Graphics Cards",Used,1795.00,54
@@ -625,7 +625,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 3090","Graphics Cards",Used,1788.99,39
 2026-12-03,"RTX 3090","Graphics Cards",Used,1799.00,40
 2026-12-04,"RTX 3090","Graphics Cards",Used,1799.99,51
-2026-12-05,"RTX 3090","Graphics Cards",Used,1799.99,40
+2026-12-05,"RTX 3090","Graphics Cards",Used,1799.99,48
 2026-11-14,"RTX 3090","Graphics Cards",New,2424.50,28
 2026-11-15,"RTX 3090","Graphics Cards",New,2352.78,31
 2026-11-16,"RTX 3090","Graphics Cards",New,2351.39,34
@@ -647,7 +647,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 3090","Graphics Cards",New,2278.50,32
 2026-12-03,"RTX 3090","Graphics Cards",New,2352.78,29
 2026-12-04,"RTX 3090","Graphics Cards",New,2300.00,31
-2026-12-05,"RTX 3090","Graphics Cards",New,2300.00,29
+2026-12-05,"RTX 3090","Graphics Cards",New,2300.00,33
 2026-11-14,"RTX 3080","Graphics Cards",Used,500.00,48
 2026-11-15,"RTX 3080","Graphics Cards",Used,505.00,48
 2026-11-16,"RTX 3080","Graphics Cards",Used,499.99,57
@@ -669,7 +669,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 3080","Graphics Cards",Used,569.99,47
 2026-12-03,"RTX 3080","Graphics Cards",Used,555.00,44
 2026-12-04,"RTX 3080","Graphics Cards",Used,550.00,55
-2026-12-05,"RTX 3080","Graphics Cards",Used,547.22,42
+2026-12-05,"RTX 3080","Graphics Cards",Used,549.99,54
 2026-11-14,"RTX 3080","Graphics Cards",New,799.98,25
 2026-11-15,"RTX 3080","Graphics Cards",New,800.00,28
 2026-11-16,"RTX 3080","Graphics Cards",New,799.99,23
@@ -691,7 +691,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 3080","Graphics Cards",New,824.50,30
 2026-12-03,"RTX 3080","Graphics Cards",New,862.50,28
 2026-12-04,"RTX 3080","Graphics Cards",New,849.50,30
-2026-12-05,"RTX 3080","Graphics Cards",New,849.00,29
+2026-12-05,"RTX 3080","Graphics Cards",New,849.50,30
 2026-11-14,"RTX 3070","Graphics Cards",Used,319.99,24
 2026-11-15,"RTX 3070","Graphics Cards",Used,320.00,33
 2026-11-16,"RTX 3070","Graphics Cards",Used,319.99,33
@@ -730,7 +730,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 3070","Graphics Cards",New,489.00,21
 2026-12-03,"RTX 3070","Graphics Cards",New,524.98,20
 2026-12-04,"RTX 3070","Graphics Cards",New,527.48,24
-2026-12-05,"RTX 3070","Graphics Cards",New,527.48,22
+2026-12-05,"RTX 3070","Graphics Cards",New,539.98,24
 2026-11-14,"RTX 3060 Ti","Graphics Cards",New,385.00,8
 2026-11-15,"RTX 3060 Ti","Graphics Cards",New,449.00,11
 2026-11-16,"RTX 3060 Ti","Graphics Cards",New,399.50,16
@@ -774,7 +774,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Radeon RX 9070 XT","Graphics Cards",Used,1610.28,38
 2026-12-03,"Radeon RX 9070 XT","Graphics Cards",Used,1509.57,41
 2026-12-04,"Radeon RX 9070 XT","Graphics Cards",Used,1509.57,41
-2026-12-05,"Radeon RX 9070 XT","Graphics Cards",Used,1510.28,40
+2026-12-05,"Radeon RX 9070 XT","Graphics Cards",Used,1509.57,41
 2026-11-03,"Radeon RX 9070 XT","Graphics Cards",New,1092.02,14
 2026-11-04,"Radeon RX 9070 XT","Graphics Cards",New,1046.99,13
 2026-11-14,"Radeon RX 9070 XT","Graphics Cards",New,1197.15,49
@@ -798,7 +798,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Radeon RX 9070 XT","Graphics Cards",New,1289.00,47
 2026-12-03,"Radeon RX 9070 XT","Graphics Cards",New,1367.65,43
 2026-12-04,"Radeon RX 9070 XT","Graphics Cards",New,1384.48,54
-2026-12-05,"Radeon RX 9070 XT","Graphics Cards",New,1300.23,46
+2026-12-05,"Radeon RX 9070 XT","Graphics Cards",New,1300.23,50
 2026-11-03,"Ryzen 7 9800X3D","Processors",Used,518.00,17
 2026-11-04,"Ryzen 7 9800X3D","Processors",Used,470.76,20
 2026-11-05,"Ryzen 7 9800X3D","Processors",Used,518.00,17
@@ -831,7 +831,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 9800X3D","Processors",Used,379.99,30
 2026-12-03,"Ryzen 7 9800X3D","Processors",Used,389.99,27
 2026-12-04,"Ryzen 7 9800X3D","Processors",Used,379.99,29
-2026-12-05,"Ryzen 7 9800X3D","Processors",Used,384.99,26
+2026-12-05,"Ryzen 7 9800X3D","Processors",Used,379.99,32
 2026-11-03,"Ryzen 7 9800X3D","Processors",New,488.99,23
 2026-11-04,"Ryzen 7 9800X3D","Processors",New,479.00,29
 2026-11-05,"Ryzen 7 9800X3D","Processors",New,469.24,32
@@ -864,7 +864,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 9800X3D","Processors",New,399.99,24
 2026-12-03,"Ryzen 7 9800X3D","Processors",New,409.00,25
 2026-12-04,"Ryzen 7 9800X3D","Processors",New,414.00,30
-2026-12-05,"Ryzen 7 9800X3D","Processors",New,399.99,26
+2026-12-05,"Ryzen 7 9800X3D","Processors",New,399.99,29
 2026-11-03,"Ryzen 7 7800X3D","Processors",Used,300.00,37
 2026-11-04,"Ryzen 7 7800X3D","Processors",Used,300.00,40
 2026-11-05,"Ryzen 7 7800X3D","Processors",Used,300.00,40
@@ -897,7 +897,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 7800X3D","Processors",Used,300.00,35
 2026-12-03,"Ryzen 7 7800X3D","Processors",Used,299.99,34
 2026-12-04,"Ryzen 7 7800X3D","Processors",Used,299.99,40
-2026-12-05,"Ryzen 7 7800X3D","Processors",Used,299.00,36
+2026-12-05,"Ryzen 7 7800X3D","Processors",Used,299.99,42
 2026-11-03,"Ryzen 7 7800X3D","Processors",New,377.50,24
 2026-11-04,"Ryzen 7 7800X3D","Processors",New,381.36,24
 2026-11-05,"Ryzen 7 7800X3D","Processors",New,384.99,27
@@ -930,7 +930,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 7800X3D","Processors",New,350.00,24
 2026-12-03,"Ryzen 7 7800X3D","Processors",New,350.00,26
 2026-12-04,"Ryzen 7 7800X3D","Processors",New,374.99,29
-2026-12-05,"Ryzen 7 7800X3D","Processors",New,350.00,25
+2026-12-05,"Ryzen 7 7800X3D","Processors",New,350.00,26
 2026-11-03,"Ryzen 7 5800X3D","Processors",Used,425.00,36
 2026-11-04,"Ryzen 7 5800X3D","Processors",Used,411.20,40
 2026-11-05,"Ryzen 7 5800X3D","Processors",Used,415.00,41
@@ -963,7 +963,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 5800X3D","Processors",Used,398.75,34
 2026-12-03,"Ryzen 7 5800X3D","Processors",Used,393.81,34
 2026-12-04,"Ryzen 7 5800X3D","Processors",Used,399.99,35
-2026-12-05,"Ryzen 7 5800X3D","Processors",Used,410.50,36
+2026-12-05,"Ryzen 7 5800X3D","Processors",Used,407.00,37
 2026-11-03,"Ryzen 7 5800X3D","Processors",New,415.39,25
 2026-11-04,"Ryzen 7 5800X3D","Processors",New,453.13,28
 2026-11-05,"Ryzen 7 5800X3D","Processors",New,460.00,30
@@ -996,7 +996,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 5800X3D","Processors",New,434.13,26
 2026-12-03,"Ryzen 7 5800X3D","Processors",New,420.00,25
 2026-12-04,"Ryzen 7 5800X3D","Processors",New,448.61,28
-2026-12-05,"Ryzen 7 5800X3D","Processors",New,425.50,24
+2026-12-05,"Ryzen 7 5800X3D","Processors",New,431.00,27
 2026-11-03,"Ryzen 7 5700X","Processors",Used,172.00,24
 2026-11-04,"Ryzen 7 5700X","Processors",Used,174.00,29
 2026-11-05,"Ryzen 7 5700X","Processors",Used,174.99,25
@@ -1029,7 +1029,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 5700X","Processors",Used,179.99,20
 2026-12-03,"Ryzen 7 5700X","Processors",Used,173.50,20
 2026-12-04,"Ryzen 7 5700X","Processors",Used,179.99,24
-2026-12-05,"Ryzen 7 5700X","Processors",Used,177.01,23
+2026-12-05,"Ryzen 7 5700X","Processors",Used,174.50,28
 2026-11-03,"Ryzen 7 5700X","Processors",New,189.97,25
 2026-11-04,"Ryzen 7 5700X","Processors",New,185.97,27
 2026-11-05,"Ryzen 7 5700X","Processors",New,199.97,27
@@ -1062,7 +1062,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 5700X","Processors",New,200.11,24
 2026-12-03,"Ryzen 7 5700X","Processors",New,200.00,23
 2026-12-04,"Ryzen 7 5700X","Processors",New,200.22,25
-2026-12-05,"Ryzen 7 5700X","Processors",New,199.99,21
+2026-12-05,"Ryzen 7 5700X","Processors",New,194.98,22
 2026-11-14,"Core i9-14900K","Processors",Used,450.00,25
 2026-11-15,"Core i9-14900K","Processors",Used,450.00,26
 2026-11-16,"Core i9-14900K","Processors",Used,507.71,29
@@ -1112,7 +1112,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Core i9-14900K","Processors",New,554.51,30
 2026-12-03,"Core i9-14900K","Processors",New,548.21,32
 2026-12-04,"Core i9-14900K","Processors",New,550.00,35
-2026-12-05,"Core i9-14900K","Processors",New,554.51,32
+2026-12-05,"Core i9-14900K","Processors",New,545.21,34
 2026-11-14,"Core i7-14700K","Processors",Used,599.98,11
 2026-11-15,"Core i7-14700K","Processors",Used,599.98,11
 2026-11-16,"Core i7-14700K","Processors",Used,599.98,13
@@ -1156,7 +1156,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Core i7-14700K","Processors",New,398.99,31
 2026-12-03,"Core i7-14700K","Processors",New,389.95,29
 2026-12-04,"Core i7-14700K","Processors",New,410.36,32
-2026-12-05,"Core i7-14700K","Processors",New,396.99,30
+2026-12-05,"Core i7-14700K","Processors",New,421.72,33
 2026-11-14,"Core i7-13700K","Processors",Used,274.99,21
 2026-11-15,"Core i7-13700K","Processors",Used,270.00,20
 2026-11-16,"Core i7-13700K","Processors",Used,265.00,23
@@ -1178,7 +1178,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Core i7-13700K","Processors",Used,280.00,14
 2026-12-03,"Core i7-13700K","Processors",Used,275.00,13
 2026-12-04,"Core i7-13700K","Processors",Used,280.00,13
-2026-12-05,"Core i7-13700K","Processors",Used,280.00,12
+2026-12-05,"Core i7-13700K","Processors",Used,280.00,13
 2026-11-14,"Core i7-13700K","Processors",New,513.89,18
 2026-11-15,"Core i7-13700K","Processors",New,508.88,19
 2026-11-16,"Core i7-13700K","Processors",New,508.88,19
@@ -1200,7 +1200,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Core i7-13700K","Processors",New,494.98,21
 2026-12-03,"Core i7-13700K","Processors",New,494.98,21
 2026-12-04,"Core i7-13700K","Processors",New,506.94,20
-2026-12-05,"Core i7-13700K","Processors",New,527.40,18
+2026-12-05,"Core i7-13700K","Processors",New,518.90,19
 2026-11-03,"Ryzen 7 9700X","Processors",Used,277.00,30
 2026-11-04,"Ryzen 7 9700X","Processors",Used,279.50,28
 2026-11-05,"Ryzen 7 9700X","Processors",Used,274.95,27
@@ -1233,7 +1233,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 9700X","Processors",Used,249.99,35
 2026-12-03,"Ryzen 7 9700X","Processors",Used,249.95,33
 2026-12-04,"Ryzen 7 9700X","Processors",Used,249.99,37
-2026-12-05,"Ryzen 7 9700X","Processors",Used,249.95,33
+2026-12-05,"Ryzen 7 9700X","Processors",Used,252.49,36
 2026-11-03,"Ryzen 7 9700X","Processors",New,397.50,22
 2026-11-04,"Ryzen 7 9700X","Processors",New,401.90,22
 2026-11-05,"Ryzen 7 9700X","Processors",New,399.00,23
@@ -1266,7 +1266,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 9700X","Processors",New,319.99,21
 2026-12-03,"Ryzen 7 9700X","Processors",New,325.50,22
 2026-12-04,"Ryzen 7 9700X","Processors",New,327.99,23
-2026-12-05,"Ryzen 7 9700X","Processors",New,319.99,21
+2026-12-05,"Ryzen 7 9700X","Processors",New,321.50,22
 2026-11-03,"Ryzen 7 7700X","Processors",Used,184.99,41
 2026-11-04,"Ryzen 7 7700X","Processors",Used,180.00,43
 2026-11-05,"Ryzen 7 7700X","Processors",Used,179.99,42
@@ -1299,7 +1299,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 7700X","Processors",Used,184.50,38
 2026-12-03,"Ryzen 7 7700X","Processors",Used,175.00,35
 2026-12-04,"Ryzen 7 7700X","Processors",Used,179.99,43
-2026-12-05,"Ryzen 7 7700X","Processors",Used,175.00,38
+2026-12-05,"Ryzen 7 7700X","Processors",Used,179.99,43
 2026-11-03,"Ryzen 7 7700X","Processors",New,294.67,22
 2026-11-04,"Ryzen 7 7700X","Processors",New,307.95,23
 2026-11-05,"Ryzen 7 7700X","Processors",New,301.97,24
@@ -1332,7 +1332,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 7 7700X","Processors",New,289.97,26
 2026-12-03,"Ryzen 7 7700X","Processors",New,330.76,25
 2026-12-04,"Ryzen 7 7700X","Processors",New,333.31,30
-2026-12-05,"Ryzen 7 7700X","Processors",New,294.19,25
+2026-12-05,"Ryzen 7 7700X","Processors",New,330.61,27
 2026-11-03,"Ryzen 5 7600X","Processors",Used,129.99,5
 2026-11-04,"Ryzen 5 7600X","Processors",Used,134.99,7
 2026-11-14,"Ryzen 5 7600X","Processors",Used,139.00,40
@@ -1356,7 +1356,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 5 7600X","Processors",Used,139.99,35
 2026-12-03,"Ryzen 5 7600X","Processors",Used,135.00,36
 2026-12-04,"Ryzen 5 7600X","Processors",Used,123.99,39
-2026-12-05,"Ryzen 5 7600X","Processors",Used,123.99,35
+2026-12-05,"Ryzen 5 7600X","Processors",Used,126.97,40
 2026-11-03,"Ryzen 5 7600X","Processors",New,235.00,26
 2026-11-04,"Ryzen 5 7600X","Processors",New,235.00,24
 2026-11-05,"Ryzen 5 7600X","Processors",New,230.00,17
@@ -1389,7 +1389,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Ryzen 5 7600X","Processors",New,224.05,26
 2026-12-03,"Ryzen 5 7600X","Processors",New,224.00,25
 2026-12-04,"Ryzen 5 7600X","Processors",New,222.99,27
-2026-12-05,"Ryzen 5 7600X","Processors",New,222.99,27
+2026-12-05,"Ryzen 5 7600X","Processors",New,223.50,28
 2026-11-14,"Core i7-12700K","Processors",Used,369.00,26
 2026-11-15,"Core i7-12700K","Processors",Used,369.00,27
 2026-11-16,"Core i7-12700K","Processors",Used,369.00,28
@@ -1478,7 +1478,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"Core Ultra 9 285K","Processors",New,499.50,16
 2026-12-03,"Core Ultra 9 285K","Processors",New,522.31,20
 2026-12-04,"Core Ultra 9 285K","Processors",New,559.33,22
-2026-12-05,"Core Ultra 9 285K","Processors",New,499.99,15
+2026-12-05,"Core Ultra 9 285K","Processors",New,539.50,20
 2026-11-16,"Core Ultra 7 265K","Processors",Used,304.74,5
 2026-11-17,"Core Ultra 7 265K","Processors",Used,303.17,5
 2026-11-18,"Core Ultra 7 265K","Processors",Used,300.00,5
@@ -1550,7 +1550,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5070 gaming laptop","Laptops",Used,1674.99,34
 2026-12-03,"RTX 5070 gaming laptop","Laptops",Used,1699.99,29
 2026-12-04,"RTX 5070 gaming laptop","Laptops",Used,1759.95,32
-2026-12-05,"RTX 5070 gaming laptop","Laptops",Used,1700.00,31
+2026-12-05,"RTX 5070 gaming laptop","Laptops",Used,1699.99,33
 2026-11-03,"RTX 5070 gaming laptop","Laptops",New,1874.49,30
 2026-11-04,"RTX 5070 gaming laptop","Laptops",New,1930.29,27
 2026-11-05,"RTX 5070 gaming laptop","Laptops",New,1915.14,28
@@ -1583,7 +1583,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5070 gaming laptop","Laptops",New,1918.49,34
 2026-12-03,"RTX 5070 gaming laptop","Laptops",New,1799.74,30
 2026-12-04,"RTX 5070 gaming laptop","Laptops",New,1922.65,36
-2026-12-05,"RTX 5070 gaming laptop","Laptops",New,1918.99,34
+2026-12-05,"RTX 5070 gaming laptop","Laptops",New,1899.50,38
 2026-11-07,"RTX 5060 gaming laptop","Laptops",Used,959.99,5
 2026-11-08,"RTX 5060 gaming laptop","Laptops",Used,954.52,6
 2026-11-13,"RTX 5060 gaming laptop","Laptops",Used,1099.99,5
@@ -1623,7 +1623,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5060 gaming laptop","Laptops",New,1499.49,46
 2026-12-03,"RTX 5060 gaming laptop","Laptops",New,1499.49,44
 2026-12-04,"RTX 5060 gaming laptop","Laptops",New,1450.00,49
-2026-12-05,"RTX 5060 gaming laptop","Laptops",New,1449.00,42
+2026-12-05,"RTX 5060 gaming laptop","Laptops",New,1449.00,51
 2026-11-03,"RTX 4060 gaming laptop","Laptops",Used,842.00,8
 2026-11-05,"RTX 4060 gaming laptop","Laptops",Used,899.99,9
 2026-11-06,"RTX 4060 gaming laptop","Laptops",Used,817.00,8
@@ -1651,7 +1651,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4060 gaming laptop","Laptops",Used,979.00,45
 2026-12-03,"RTX 4060 gaming laptop","Laptops",Used,960.00,47
 2026-12-04,"RTX 4060 gaming laptop","Laptops",Used,999.99,54
-2026-12-05,"RTX 4060 gaming laptop","Laptops",Used,999.99,45
+2026-12-05,"RTX 4060 gaming laptop","Laptops",Used,999.99,52
 2026-11-14,"RTX 4060 gaming laptop","Laptops",New,1529.15,33
 2026-11-15,"RTX 4060 gaming laptop","Laptops",New,1497.95,34
 2026-11-16,"RTX 4060 gaming laptop","Laptops",New,1497.95,34
@@ -1695,7 +1695,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4070 gaming laptop","Laptops",Used,1199.99,49
 2026-12-03,"RTX 4070 gaming laptop","Laptops",Used,1199.99,48
 2026-12-04,"RTX 4070 gaming laptop","Laptops",Used,1200.00,59
-2026-12-05,"RTX 4070 gaming laptop","Laptops",Used,1199.42,48
+2026-12-05,"RTX 4070 gaming laptop","Laptops",Used,1194.49,50
 2026-11-14,"RTX 4070 gaming laptop","Laptops",New,1889.99,30
 2026-11-15,"RTX 4070 gaming laptop","Laptops",New,1889.99,30
 2026-11-16,"RTX 4070 gaming laptop","Laptops",New,1799.99,31
@@ -1739,7 +1739,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 4080 gaming laptop","Laptops",Used,1800.00,18
 2026-12-03,"RTX 4080 gaming laptop","Laptops",Used,1749.00,17
 2026-12-04,"RTX 4080 gaming laptop","Laptops",Used,1800.00,21
-2026-12-05,"RTX 4080 gaming laptop","Laptops",Used,1750.00,19
+2026-12-05,"RTX 4080 gaming laptop","Laptops",Used,1800.00,27
 2026-11-14,"RTX 4080 gaming laptop","Laptops",New,2696.99,7
 2026-11-15,"RTX 4080 gaming laptop","Laptops",New,2696.99,7
 2026-11-16,"RTX 4080 gaming laptop","Laptops",New,2696.99,7
@@ -1805,7 +1805,7 @@ date,model,category,condition,median_usd,listings
 2026-12-02,"RTX 5080 gaming laptop","Laptops",New,3499.99,17
 2026-12-03,"RTX 5080 gaming laptop","Laptops",New,3619.50,22
 2026-12-04,"RTX 5080 gaming laptop","Laptops",New,3699.99,26
-2026-12-05,"RTX 5080 gaming laptop","Laptops",New,3724.99,22
+2026-12-05,"RTX 5080 gaming laptop","Laptops",New,3750.00,25
 2026-11-03,"RTX 3060 gaming laptop","Laptops",Used,639.99,7
 2026-11-04,"RTX 3060 gaming laptop","Laptops",Used,639.99,7
 2026-11-05,"RTX 3060 gaming laptop","Laptops",Used,610.00,6
@@ -1829,7 +1829,7 @@ date,model,category,condition,median_usd,listings
 2026-11-27,"RTX 3060 gaming laptop","Laptops",Used,650.00,7
 2026-11-28,"RTX 3060 gaming laptop","Laptops",Used,718.82,8
 2026-11-29,"RTX 3060 gaming laptop","Laptops",Used,650.00,7
-2026-12-05,"RTX 3060 gaming laptop","Laptops",Used,739.99,5
+2026-12-05,"RTX 3060 gaming laptop","Laptops",Used,695.00,8
 2026-11-12,"RTX 3070 gaming laptop","Laptops",Used,710.99,5
 2026-11-13,"RTX 3070 gaming laptop","Laptops",Used,750.00,7
 2026-11-14,"RTX 3070 gaming laptop","Laptops",Used,700.00,9
