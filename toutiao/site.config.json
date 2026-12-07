@@ -4,5 +4,12 @@
   "slogan": "用中文读懂挪威",
   "contactEmail": "post@mujisushi.no",
   "editor": "周嵊涛（Shengtao Zhou）",
-  "accent": "#B3122A"
+  "accent": "#B3122A",
+  "fuel": {
+    "bensin": "23,99",
+    "diesel": "26,99",
+    "updated": "12月7日 23:11",
+    "source": "DrivstoffAppen",
+    "url": "https://www.drivstoffappen.no/"
+  }
 }

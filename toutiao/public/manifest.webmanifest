@@ -1,0 +1,29 @@
+{
+ "name": "挪威头条 - 用中文读懂挪威",
+ "short_name": "挪威头条",
+ "description": "用中文报道挪威新闻：政策、移民签证、税务、交通出行和生活服务。",
+ "lang": "zh-CN",
+ "start_url": "/?app=1",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F4F2EF",
+ "theme_color": "#B3122A",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
