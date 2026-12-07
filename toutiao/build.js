@@ -47,10 +47,11 @@ function page(file, title, desc, body, opt = {}) {
  const full = title === cfg.brand ? `${cfg.brand} - ${cfg.slogan}` : `${title} | ${cfg.brand}`;
  const nav = `<a href="index.html"${opt.on === "home" ? ' class="on"' : ""}>首页</a>` + CATS.map(([id, n]) => `<a href="${id}.html"${opt.on === id ? ' class="on"' : ""}>${n}</a>`).join("");
  const html = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(full)}</title><meta name="description" content="${esc(desc)}">${opt.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}"><meta name="robots" content="index,follow">`}<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${opt.ld && opt.ld["@type"] === "NewsArticle" ? "article" : "website"}"><meta property="og:url" content="${url}"><meta property="og:locale" content="zh_CN"><style>${css}</style>${opt.ld ? `<script type="application/ld+json">${JSON.stringify(opt.ld)}</script>` : ""}</head><body>
-<div class="top"><div class="w"><span>${todayStr}</span><span><a href="about.html">关于我们</a> · <a href="mailto:${cfg.contactEmail}">投稿爆料</a> · <a href="mailto:${cfg.contactEmail}">广告合作</a></span></div></div>
+<div class="top"><div class="w"><span id="d">${todayStr}</span><span><a href="about.html">关于我们</a> · <a href="mailto:${cfg.contactEmail}">投稿爆料</a> · <a href="mailto:${cfg.contactEmail}">广告合作</a></span></div></div>
 <header><div class="w hd"><a class="logo" href="index.html">${cfg.brand}</a><span class="slogan">${cfg.slogan}</span></div><nav><div class="w">${nav}</div></nav></header>
 <div class="w">${body}</div>
 <footer><div class="w"><div><a href="about.html">关于我们</a><a href="corrections.html">更正声明</a><a href="privacy.html">隐私政策</a><a href="mailto:${cfg.contactEmail}">联系编辑</a></div><p>本站新闻由编辑根据挪威公开报道和官方信息，用中文撰写的摘要与解读，每篇均注明原文出处。责任编辑：${esc(cfg.editor)} · 联系邮箱：${cfg.contactEmail}</p><p>© ${today.getFullYear()} ${cfg.brand}</p></div></footer>
+<script>try{var t=new Date(),w="日一二三四五六";document.getElementById("d").textContent=t.getFullYear()+"年"+(t.getMonth()+1)+"月"+t.getDate()+"日 星期"+w[t.getDay()]}catch(e){}</script>
 </body></html>`;
  fs.writeFileSync(path.join(out, file), html);
 }
