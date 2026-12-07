@@ -7,7 +7,7 @@ fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive:
 
 const CATS = [
  ["yaowen", "挪威要闻"], ["yimin", "移民签证"], ["qian", "税务和钱"],
- ["shenghuo", "生活服务"], ["shequ", "华人社区"], ["zhongbei", "中国与北欧"]
+ ["shenghuo", "生活服务"], ["zhongbei", "中国与北欧"]
 ];
 const catName = id => (CATS.find(c => c[0] === id) || [id, id])[1];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
