@@ -46,7 +46,7 @@ function page(file, title, desc, body, opt = {}) {
  const url = cfg.domain + "/" + (file === "index.html" ? "" : file.replace(/\.html$/, ""));
  const full = title === cfg.brand ? `${cfg.brand} - ${cfg.slogan}` : `${title} | ${cfg.brand}`;
  const nav = `<a href="index.html"${opt.on === "home" ? ' class="on"' : ""}>首页</a>` + CATS.map(([id, n]) => `<a href="${id}.html"${opt.on === id ? ' class="on"' : ""}>${n}</a>`).join("");
- const html = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(full)}</title><meta name="description" content="${esc(desc)}">${opt.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}"><meta name="robots" content="index,follow">`}<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${opt.ld && opt.ld["@type"] === "NewsArticle" ? "article" : "website"}"><meta property="og:url" content="${url}"><meta property="og:locale" content="zh_CN"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="${A}"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="${cfg.brand}"><style>${css}</style>${opt.ld ? `<script type="application/ld+json">${JSON.stringify(opt.ld)}</script>` : ""}</head><body>
+ const html = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(full)}</title><meta name="description" content="${esc(desc)}">${opt.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}"><meta name="robots" content="index,follow">`}<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${opt.ld && opt.ld["@type"] === "NewsArticle" ? "article" : "website"}"><meta property="og:url" content="${url}"><meta property="og:locale" content="zh_CN"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="${A}"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="${cfg.brand}">${opt.serif ? '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">' : ""}<style>${css}</style>${opt.ld ? `<script type="application/ld+json">${JSON.stringify(opt.ld)}</script>` : ""}</head><body>
 <div class="top"><div class="w"><span id="d">${todayStr}</span><span><a href="install.html" style="color:#fff;font-weight:700">安装到手机</a> · <a href="about.html">关于我们</a> · <a href="mailto:${cfg.contactEmail}">投稿爆料</a> · <a href="mailto:${cfg.contactEmail}">广告合作</a></span></div></div>
 <header><div class="w hd"><a class="logo" href="index.html">${cfg.brand}</a><span class="slogan">${cfg.slogan}</span></div><nav><div class="w">${nav}</div></nav></header>
 <div class="w">${body}</div>
@@ -56,47 +56,62 @@ function page(file, title, desc, body, opt = {}) {
  fs.writeFileSync(path.join(out, file), html);
 }
 
-// 古书一页：自动生成"线装书封面"题图（自绘 SVG）。纸张纹理+四眼线装+题签竖排书名+朱印，按书的类别换封面颜色
+// 古书一页题图（自绘 SVG）：汉代以后的书画成"翻开的线装古书"，先秦两汉的书画成竹简（见 bambooArt）
 const GX_THEMES = {
  "蒙学": "#9A7B4C", "四书五经": "#26364F", "诸子百家": "#6A3B28", "史书": "#4C2D22",
  "诗文与文学": "#38524F", "古典小说": "#652828", "家训与处世": "#5A4A33", "科技、地理与杂著": "#3B4A57", "补充": "#3A3836"
 };
 const GX_BOOKS = (() => { const m = {}; let sec = "补充"; try { for (const l of fs.readFileSync(path.join(__dirname, "guxue-booklist.md"), "utf8").split("\n")) { const h = l.match(/^##\s*[一二三四五六七八九十]+、(.+)$/); if (h) sec = h[1].trim(); const b = l.match(/^(\d+)\.\s*([^｜|]+)[｜|]([^｜|]*)[｜|]?(.*)$/); if (b) m[b[2].trim()] = { sec, no: +b[1], era: (b[4] || "").trim() }; } } catch (e) {} return m; })();
 let GX_N = 0;
-const guxueArt = ({ name, hook = "", label = "古书一页", sec }) => {
- const u = ++GX_N, info = GX_BOOKS[name] || {}, cover = GX_THEMES[sec || info.sec] || GX_THEMES["补充"];
- const ink = "#1E1A16", paper = "#EFE6D2", serif = "'STKaiti','KaiTi','Kaiti SC','Kaiti TC','BiauKai','Songti SC','STSong','SimSun','Noto Serif SC','Source Han Serif SC',serif";
- const ch = [...name], n = ch.length;
- const slipH = 300, step = Math.min(54, (slipH - 40) / n), fs = Math.min(46, step * 0.9), y0 = 50 + (slipH - n * step) / 2 + step * 0.78;
- const title = ch.map((c, i) => `<text x="112" y="${(y0 + i * step).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="${ink}" font-weight="700">${esc(c)}</text>`).join("");
- const hs = 26, segs = [];
- for (let seg of String(hook).split(/[，,、；;：:。]/).map(x => x.trim()).filter(Boolean)) { let c = [...seg]; while (c.length > 11) { segs.push(c.slice(0, 10)); c = c.slice(10); } segs.push(c); }
- const cols = segs.slice(0, 4), maxLen = Math.max(0, ...cols.map(c => c.length)), top = 200 - (maxLen - 1) * hs / 2;
- const hookV = cols.map((c, j) => c.map((t, i) => `<text x="${590 - j * 34}" y="${(top + i * hs).toFixed(1)}" font-size="21" text-anchor="middle" fill="${paper}" opacity=".9">${esc(t)}</text>`).join("")).join("");
- const stitch = [70, 160, 240, 330].map(y => `<circle cx="742" cy="${y}" r="3.2" fill="#0E0B08" opacity=".7"/><path d="M742 ${y} H800" stroke="#E9E1CF" stroke-width="2.2" opacity=".85"/>`).join("");
- return `<svg viewBox="0 0 800 400" role="img" aria-label="${esc(label)}：${esc(name)}${hook ? "，" + esc(hook) : ""}" style="display:block;width:100%;height:auto;margin:10px 0 18px" xmlns="http://www.w3.org/2000/svg">
+const guxueArt = ({ name, hook = "", quotes = [], label = "古书一页", no }) => {
+ const u = ++GX_N, ink = "#231A12", red = "#A3261C";
+ const font = "'Noto Serif SC','Songti SC','STSong','SimSun','Source Han Serif SC','STKaiti','KaiTi',serif";
+ const strip = s => [...String(s).replace(/[，。、；：？！“”‘’「」《》（）,.;:?!"'()\s—…·]/g, "")];
+ const rnd = i => { const v = Math.sin(i * 12.9898 + u * 78.233) * 43758.5453; return v - Math.floor(v); };
+ // 版面：右页 x 400-756，左页 x 44-400；版框 y 62-410；每页 8 列
+ const qs0 = (quotes.length ? quotes : [name]).map(q => strip(q)).filter(q => q.length);
+ const T = 62, B = 410, COLS = 8, ROWS = Math.max(9, Math.min(14, ...qs0.map(q => Math.ceil(q.length / Math.max(1, Math.ceil(q.length / 14)))))), rh = (B - T - 16) / ROWS, fs = Math.min(rh * 0.8, 28);
+ const frame = (x1, x2) => { const cw = (x2 - x1) / COLS; let g = `<rect x="${x1 - 5}" y="${T - 5}" width="${x2 - x1 + 10}" height="${B - T + 10}" fill="none" stroke="${ink}" stroke-width="3.2" opacity=".85"/><rect x="${x1}" y="${T}" width="${x2 - x1}" height="${B - T}" fill="none" stroke="${ink}" stroke-width="1" opacity=".8"/>`; for (let i = 1; i < COLS; i++) g += `<path d="M${(x1 + i * cw).toFixed(1)} ${T} V${B}" stroke="${ink}" stroke-width=".8" opacity=".55"/>`; return { g, cw }; };
+ const R = frame(422, 734), L = frame(66, 378);
+ // 右页从右往左的列位置，然后左页
+ const colX = []; for (let i = 0; i < COLS; i++) colX.push(734 - (i + .5) * R.cw); for (let i = 0; i < COLS; i++) colX.push(378 - (i + .5) * L.cw);
+ let txt = "", c = 0;
+ const putCol = (chars, opt = {}) => { if (c >= colX.length) return; const f = opt.fs || fs, step = opt.step || rh; chars.slice(0, Math.floor((B - T - 12) / step)).forEach((ch, k) => { txt += `<text x="${colX[c].toFixed(1)}" y="${(T + 8 + step * (k + .5) + f * .36).toFixed(1)}" font-size="${f.toFixed(1)}" text-anchor="middle" fill="${opt.color || ink}" ${opt.bold ? 'font-weight="700"' : ""} opacity="${opt.op || .9}">${esc(ch)}</text>`; }); c++; };
+ // 第一列：书名（大字）+ 卷第一
+ putCol([...name].slice(0, 12), { bold: true, fs: Math.min(28, (B - T - 30) / Math.max(5, [...name].length) * .85), step: Math.min(36, (B - T - 30) / Math.max(5, [...name].length)) });
+ putCol(strip(label + "挪威头条编"), { fs: Math.min(16, fs * .7), step: 22, op: .72 });
+ // 名句：去标点，连续排进列里（每句另起一列）
+ for (const q of qs0) { let ch = q; while (ch.length && c < COLS) { putCol(ch.slice(0, ROWS)); ch = ch.slice(ROWS); } if (c >= COLS) break; }
+ // 左页最后用朱笔写钩子句（批注）
+ let hookSvg = ""; { const parts = []; for (const seg of String(hook).split(/[，,、；;：:。！？?!]/).map(strip).filter(x => x.length)) { let cs = seg; while (cs.length > 9) { parts.push(cs.slice(0, 8)); cs = cs.slice(8); } parts.push(cs); }
+  const P = parts.slice(0, 4), mx = Math.max(1, ...P.map(p => p.length)), st = Math.min(38, (B - T - 60) / mx), hf = st * .86, gapX = Math.max(42, st * 1.25), x0 = 222 + (P.length - 1) * gapX / 2;
+  P.forEach((p, j) => p.forEach((ch, k) => { hookSvg += `<text x="${(x0 - j * gapX).toFixed(1)}" y="${(T + 40 + k * st + hf * .36).toFixed(1)}" font-size="${hf.toFixed(1)}" text-anchor="middle" fill="${red}" opacity=".88" font-family="'STKaiti','KaiTi','Kaiti SC','Noto Serif SC',serif">${esc(ch)}</text>`; })); }
+ // 污渍
+ let stains = ""; for (let i = 0; i < 6; i++) stains += `<ellipse cx="${(60 + rnd(i) * 680).toFixed(0)}" cy="${(50 + rnd(i + 20) * 360).toFixed(0)}" rx="${(10 + rnd(i + 40) * 40).toFixed(0)}" ry="${(8 + rnd(i + 60) * 30).toFixed(0)}" fill="#8A6A35" opacity="${(.04 + rnd(i + 80) * .06).toFixed(3)}"/>`;
+ const seal = (x, y, s, a, b, yang) => `<g transform="translate(${x},${y}) rotate(${(rnd(x) - .5) * 4})" opacity=".82">${yang ? `<rect width="${s}" height="${s}" fill="none" stroke="${red}" stroke-width="3"/><text x="${s / 2}" y="${s * .43}" font-size="${s * .34}" text-anchor="middle" fill="${red}" font-family="${font}" font-weight="700">${a}</text><text x="${s / 2}" y="${s * .85}" font-size="${s * .34}" text-anchor="middle" fill="${red}" font-family="${font}" font-weight="700">${b}</text>` : `<rect width="${s}" height="${s}" fill="${red}"/><text x="${s / 2}" y="${s * .43}" font-size="${s * .34}" text-anchor="middle" fill="#F1E2C0" font-family="${font}" font-weight="700">${a}</text><text x="${s / 2}" y="${s * .85}" font-size="${s * .34}" text-anchor="middle" fill="#F1E2C0" font-family="${font}" font-weight="700">${b}</text>`}</g>`;
+ return `<svg viewBox="0 0 800 460" role="img" aria-label="${esc(label)}：${esc(name)}${hook ? "，" + esc(hook) : ""}" style="display:block;width:100%;height:auto;margin:10px 0 18px" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<filter id="gp${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9 .035" numOctaves="3" seed="${u + 3}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
-<filter id="gq${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="${u + 11}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .22 -.05"/><feComposite in2="SourceGraphic" operator="in"/></filter>
-<filter id="gs${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="${u}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .28  0 0 0 .35 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
-<radialGradient id="gv${u}" cx=".45" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient>
+<filter id="gw${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".008 .25" numOctaves="3" seed="${u + 9}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="gp${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="${u + 2}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .42  0 0 0 0 .3  0 0 0 0 .12  0 0 0 .32 -.04"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="gc${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="4" seed="${u + 17}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .45  0 0 0 0 .32  0 0 0 0 .12  0 0 0 .5 -.18"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="gi${u}"><feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="${u}" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.1"/></filter>
+<filter id="gd${u}" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity=".6"/></filter>
+<linearGradient id="gg${u}" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".12" stop-color="#000" stop-opacity="0"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+<linearGradient id="gm${u}" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".42" stop-color="#3A2A14" stop-opacity=".28"/><stop offset=".5" stop-color="#2A1C0C" stop-opacity=".45"/><stop offset=".58" stop-color="#3A2A14" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+<radialGradient id="gv${u}" cx=".5" cy=".45" r=".75"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient>
 </defs>
-<rect width="800" height="400" fill="${cover}"/>
-<rect width="800" height="400" fill="${cover}" filter="url(#gp${u})"/>
-<rect width="800" height="400" fill="${cover}" filter="url(#gq${u})"/>
-<rect width="800" height="400" fill="url(#gv${u})"/>
-<rect x="728" y="0" width="72" height="400" fill="#000" opacity=".12"/><path d="M728 0 V400" stroke="#000" stroke-opacity=".35" stroke-width="1.5"/>
-<path d="M742 0 V400" stroke="#E9E1CF" stroke-width="2.2" opacity=".85"/>${stitch}
-<g font-family="${serif}">
-<rect x="62" y="50" width="100" height="${slipH}" fill="${paper}"/>
-<rect x="62" y="50" width="100" height="${slipH}" fill="${paper}" filter="url(#gs${u})"/>
-<rect x="68" y="56" width="88" height="${slipH - 12}" fill="none" stroke="${ink}" stroke-width="1.2" opacity=".75"/>
-${title}
-<g transform="translate(190,${50 + slipH - 46})"><rect width="40" height="40" rx="2" fill="#A8231C" opacity=".88"/><rect x="3" y="3" width="34" height="34" rx="1" fill="none" stroke="${paper}" stroke-width="1" opacity=".8"/>
-<text x="20" y="18" font-size="12.5" text-anchor="middle" fill="${paper}">古书</text><text x="20" y="33" font-size="12.5" text-anchor="middle" fill="${paper}">一页</text></g>
-${hookV}
-<text x="700" y="372" font-size="15" text-anchor="end" fill="${paper}" opacity=".6">${esc(label)}${info.no ? " · 第" + info.no + "部" : ""}</text>
-</g></svg>`;
+<rect width="800" height="460" fill="#3B2617"/><rect width="800" height="460" fill="#3B2617" filter="url(#gw${u})"/><rect width="800" height="460" fill="url(#gv${u})"/>
+<g filter="url(#gd${u})"><path d="M44 34 Q222 26 400 40 Q578 26 756 34 L760 432 Q578 424 400 438 Q222 424 40 432Z" fill="#DCC48F"/></g>
+<path d="M44 34 Q222 26 400 40 Q578 26 756 34 L760 432 Q578 424 400 438 Q222 424 40 432Z" fill="#DCC48F" filter="url(#gc${u})"/>
+<path d="M44 34 Q222 26 400 40 Q578 26 756 34 L760 432 Q578 424 400 438 Q222 424 40 432Z" fill="#DCC48F" filter="url(#gp${u})"/>
+${stains}
+<rect x="40" y="30" width="720" height="410" fill="url(#gg${u})"/>
+<path d="M44 432 Q222 424 400 438 Q578 424 760 432 L760 437 Q578 430 400 444 Q222 430 40 437Z" fill="#B99B62"/>
+<g filter="url(#gi${u})">${R.g}${L.g}<g font-family="${font}">${txt}</g></g>
+${hookSvg}
+<rect x="330" y="30" width="140" height="410" fill="url(#gm${u})"/>
+${seal(696, 352, 36, "古书", "一页", false)}${seal(92, 350, 38, "挪威", "头条", true)}
+</svg>`;
 };
 // 竹简版题图（自绘 SVG）：深色木案上一卷展开的竹简，两道编绳，墨书竖排，从右往左读
 let GB_N = 0;
@@ -133,10 +148,11 @@ ${cord(92)}${cord(312)}
 <g transform="translate(${x0 + 4},${top + H - 70})"><rect width="30" height="30" rx="2" fill="#A8231C" opacity=".85"/><text x="15" y="13.5" font-size="10" text-anchor="middle" fill="#F3E3C0">古书</text><text x="15" y="25" font-size="10" text-anchor="middle" fill="#F3E3C0">一页</text></g>
 </g></svg>`;
 };
-// 先秦两汉的书用竹简，之后的用线装书封面
+// 先秦两汉的书用竹简，之后的用翻开的线装古书
 const guxueCover = o => { const info = GX_BOOKS[o.name] || {}; return /(上古|西周|春秋|战国|先秦|秦|汉)/.test(info.era || "") ? bambooArt({ ...o, no: info.no }) : guxueArt(o); };
 const bookName = t => { const m = String(t).match(/《([^》]+)》/); return m ? m[1] : ""; };
 const bookHook = t => { const s = String(t).replace(/^.*?《[^》]+》[：:]\s*/, ""); return s === String(t) ? "" : s; };
+const bookQuotes = body => (body || []).filter(x => x.startsWith("【名句】")).map(x => x.replace("【名句】", "").split("——")[0]);
 
 const link = p => `${p.slug}.html`;
 const item = p => `<div class="item"><a href="${link(p)}"><h3>${esc(p.title)}</h3></a><p>${esc(p.lead)}</p><div class="meta">${catName(p.cat)} · ${cn(p.date)}</div></div>`;
@@ -166,7 +182,7 @@ page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政�
 for (const [id, n] of CATS) {
  const ps = posts.filter(p => p.cat === id);
  page(id + ".html", n, `挪威头条「${n}」栏目：用中文读懂挪威的${n}新闻。`,
- `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古书一页", hook: "每天浓缩一部经典", label: cfg.brand, sec: "四书五经" }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0 });
+ `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古书一页", hook: "每天浓缩一部经典", quotes: ["人之初性本善", "玉不琢不成器人不学不知义", "勤有功戏无益"] }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0, serif: id === "guxue" });
 }
 
 // 文章页
@@ -176,7 +192,7 @@ for (const p of posts) {
  `<div class="main"><div class="col"><article class="box">
 <div class="meta"><a href="index.html">首页</a> › <a href="${p.cat}.html">${catName(p.cat)}</a></div>
 <h1>${esc(p.title)}</h1><div class="meta">${cn(p.date)} · 编辑：${esc(cfg.brand)}编辑部</div>
-${p.cat === "guxue" && bookName(p.title) ? guxueCover({ name: bookName(p.title), hook: bookHook(p.title) }) : ""}
+${p.cat === "guxue" && bookName(p.title) ? guxueCover({ name: bookName(p.title), hook: bookHook(p.title), quotes: bookQuotes(p.body) }) : ""}
 <p class="lead">${esc(p.lead)}</p>
 ${p.points ? `<div class="pts"><strong>要点</strong><ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
 <div class="body">${p.body.map(x => `<p>${esc(x)}</p>`).join("")}</div>
@@ -184,7 +200,7 @@ ${p.points ? `<div class="pts"><strong>要点</strong><ul>${p.points.map(x => `<
 <p class="disc">本文由${cfg.brand}编辑根据上述公开报道和官方信息，用中文撰写摘要与解读，不代表原文媒体立场。如发现错误，请来信 ${cfg.contactEmail}，我们会及时更正。</p>
 </article>
 ${rel.length ? `<section class="box"><div class="bt">相关阅读</div>${rel.map(item).join("")}</section>` : ""}
-</div>${side()}</div>`, { on: p.cat, ld: { "@context": "https://schema.org", "@type": "NewsArticle", headline: p.title, description: p.lead, inLanguage: "zh-CN", datePublished: p.date, dateModified: p.date, author: { "@type": "Organization", name: cfg.brand }, publisher: { "@type": "Organization", name: cfg.brand } } });
+</div>${side()}</div>`, { on: p.cat, serif: p.cat === "guxue", ld: { "@context": "https://schema.org", "@type": "NewsArticle", headline: p.title, description: p.lead, inLanguage: "zh-CN", datePublished: p.date, dateModified: p.date, author: { "@type": "Organization", name: cfg.brand }, publisher: { "@type": "Organization", name: cfg.brand } } });
 }
 
 // 固定页面
