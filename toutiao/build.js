@@ -113,40 +113,45 @@ ${hookSvg}
 ${seal(696, 352, 36, "古书", "一页", false)}${seal(92, 350, 38, "挪威", "头条", true)}
 </svg>`;
 };
-// 竹简版题图（自绘 SVG）：深色木案上一卷展开的竹简，两道编绳，墨书竖排，从右往左读
+// 竹简卷（自绘 SVG）：米色台面上斜放一卷半展开的深色竹简，左端卷起，简上刻金色字，从右往左读
 let GB_N = 0;
-const bambooArt = ({ name, hook = "", label = "古书一页", no }) => {
- const u = ++GB_N, ink = "#1F150D", serif = "'STKaiti','KaiTi','Kaiti SC','Kaiti TC','BiauKai','Songti SC','STSong','SimSun','Noto Serif SC',serif";
- const W = 38, gap = 3, x0 = 40, N = 18, top = 34, H = 332;
+const bambooArt = ({ name, hook = "", quotes = [], label = "古书一页", no }) => {
+ const u = ++GB_N, gold = "#E3C27A", font = "'Noto Serif SC','Songti SC','STSong','SimSun','STKaiti','KaiTi',serif";
+ const strip = s => [...String(s).replace(/[，。、；：？！“”‘’「」《》（）,.;:?!"'()\s—…·]/g, "")];
  const rnd = i => { const v = Math.sin(i * 12.9898 + u * 78.233) * 43758.5453; return v - Math.floor(v); };
- // 列内容：从右往左：书名、空、钩子各段、空、标注
- const segs = []; for (let seg of String(hook).split(/[，,、；;：:。]/).map(x => x.trim()).filter(Boolean)) { let c = [...seg]; while (c.length > 10) { segs.push(c.slice(0, 9)); c = c.slice(9); } segs.push(c); }
- const cn = k => { const d = "零一二三四五六七八九"; if (k < 10) return d[k]; if (k < 20) return "十" + (k % 10 ? d[k % 10] : ""); if (k < 100) return d[Math.floor(k / 10)] + "十" + (k % 10 ? d[k % 10] : ""); return String(k); };
- const fit = (len, big) => Math.min(big ? 34 : 21, 186 / (len * (big ? 1.25 : 1.18)));
- const cols = {}; const R = N - 2; cols[R] = { t: [...name], fs: fit([...name].length, true), big: true };
- segs.slice(0, 6).forEach((s, j) => { cols[R - 2 - j] = { t: s, fs: fit(s.length) }; });
- { const t = [...(label + (no ? "第" + cn(no) + "部" : ""))]; cols[2] = { t, fs: Math.min(14, 186 / (t.length * 1.18)), dim: true }; }
+ const N = 17, W = 36, G = 3, H = 250, RX = 70; // 平面坐标：卷轴宽 RX，然后 N 根简
+ const segs = []; for (const seg of String(hook).split(/[，,、；;：:。！？?!]/).map(strip).filter(x => x.length)) { let c = seg; while (c.length > 9) { segs.push(c.slice(0, 8)); c = c.slice(8); } segs.push(c); }
+ const qs = quotes.map(strip).filter(q => q.length);
+ // 列内容（从右往左）：书名、空、钩子各段、空、名句
+ const cols = []; cols.push({ t: [...name], big: true }); cols.push(null); segs.slice(0, 3).forEach(s => cols.push({ t: s })); cols.push(null);
+ for (const q of qs) { let c = q; while (c.length && cols.length < N - 2) { cols.push({ t: c.slice(0, 11), dim: true }); c = c.slice(11); } }
  let slips = "", text = "";
  for (let i = 0; i < N; i++) {
-  const x = x0 + i * (W + gap), dy = (rnd(i) - .5) * 8, h = H + (rnd(i + 50) - .5) * 10, node = top + 60 + rnd(i + 99) * (H - 120);
-  slips += `<g transform="translate(${x},${(top + dy).toFixed(1)})"><rect width="${W}" height="${h.toFixed(1)}" rx="3" fill="url(#bs${u})"/><rect width="${W}" height="${h.toFixed(1)}" rx="3" fill="#B48A4E" filter="url(#bf${u})"/><path d="M2 ${(node - top).toFixed(1)} H${W - 2}" stroke="#7A5A2E" stroke-width="1.6" opacity=".55"/><path d="M2 ${(node - top + 2.5).toFixed(1)} H${W - 2}" stroke="#E9D3A0" stroke-width="1" opacity=".5"/></g>`;
-  const c = cols[i]; if (c) { const step = c.fs * (c.big ? 1.25 : 1.18), y = 104 + c.fs; text += c.t.map((ch, k) => `<text x="${(x + W / 2).toFixed(1)}" y="${(y + k * step).toFixed(1)}" font-size="${c.fs.toFixed(1)}" text-anchor="middle" fill="${ink}" opacity="${c.dim ? .6 : .92}" ${c.big ? 'font-weight="700"' : ""}>${esc(ch)}</text>`).join(""); }
+  const x = RX + i * (W + G), h = H + (rnd(i) - .5) * 6, y = (rnd(i + 30) - .5) * 4;
+  slips += `<rect x="${x}" y="${y.toFixed(1)}" width="${W}" height="${h.toFixed(1)}" rx="2.5" fill="url(#ba${u})"/><rect x="${x}" y="${y.toFixed(1)}" width="${W}" height="${h.toFixed(1)}" rx="2.5" fill="#3A2214" filter="url(#bf${u})"/><path d="M${x + W - .8} ${y} V${(y + h).toFixed(1)}" stroke="#1A0E07" stroke-width="1.2" opacity=".7"/>`;
+  const c = cols[N - 1 - i]; if (c) { const fs = c.big ? Math.min(27, 200 / Math.max(3, c.t.length)) : Math.min(19, 205 / Math.max(6, c.t.length)), st = fs * (c.big ? 1.2 : 1.15); c.t.forEach((ch, k) => { const yy = 34 + fs + k * st; text += `<text x="${x + W / 2}" y="${(yy + 1).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="#120904" opacity=".8">${esc(ch)}</text><text x="${x + W / 2}" y="${yy.toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="${gold}" opacity="${c.dim ? .7 : .95}" ${c.big ? 'font-weight="700"' : ""}>${esc(ch)}</text>`; }); }
  }
- const cord = y => `<path d="M${x0 - 14} ${y} ${Array.from({ length: N }, (_, i) => `Q${x0 + i * (W + gap) + W / 2} ${y + (i % 2 ? 3 : -3)} ${x0 + (i + 1) * (W + gap)} ${y}`).join(" ")} L${x0 + N * (W + gap) + 12} ${y + 2}" stroke="#5B3A1E" stroke-width="3.2" fill="none"/>`;
- return `<svg viewBox="0 0 800 400" role="img" aria-label="${esc(label)}：${esc(name)}${hook ? "，" + esc(hook) : ""}" style="display:block;width:100%;height:auto;margin:10px 0 18px" xmlns="http://www.w3.org/2000/svg">
+ const xe = RX + N * (W + G);
+ const cord = y => `<path d="M${RX - 6} ${y} ${Array.from({ length: N }, (_, i) => `Q${RX + i * (W + G) + W / 2} ${y + (i % 2 ? 2.5 : -2.5)} ${RX + (i + 1) * (W + G)} ${y}`).join(" ")} L${xe + 10} ${y + 3}" stroke="#C9A56A" stroke-width="2.4" fill="none" opacity=".85"/>`;
+ // 卷起部分：竖直圆柱 + 顶面螺旋
+ let spiral = ""; for (let r = 6; r <= 34; r += 4.5) spiral += `<ellipse cx="${RX / 2}" cy="0" rx="${r}" ry="${r * .32}" fill="none" stroke="#1A0E07" stroke-width="1.6" opacity=".55"/>`;
+ const roll = `<rect x="${RX / 2 - 36}" y="0" width="72" height="${H}" fill="url(#br${u})"/><ellipse cx="${RX / 2}" cy="${H}" rx="36" ry="11.5" fill="#24140A"/><ellipse cx="${RX / 2}" cy="0" rx="36" ry="11.5" fill="#5A3820"/>${spiral}${[46, 52, 58, 64].map(o => `<path d="M${RX / 2 - 36 + o * .0} 0 V${H}" stroke="#1A0E07" stroke-width=".8" opacity=".35" transform="translate(${o - 40},0)"/>`).join("")}`;
+ const M = "matrix(.84,-.17,.36,.56,48,236)";
+ return `<svg viewBox="0 0 800 420" role="img" aria-label="${esc(label)}：${esc(name)}${hook ? "，" + esc(hook) : ""}" style="display:block;width:100%;height:auto;margin:10px 0 18px" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<linearGradient id="bs${u}" x1="0" x2="1"><stop offset="0" stop-color="#A9824A"/><stop offset=".25" stop-color="#D8BC85"/><stop offset=".6" stop-color="#D2B47A"/><stop offset="1" stop-color="#9C7541"/></linearGradient>
-<filter id="bf${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.4 .02" numOctaves="2" seed="${u + 5}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .1  0 0 0 .5 -.12"/><feComposite in2="SourceGraphic" operator="in"/></filter>
-<filter id="bw${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .3" numOctaves="3" seed="${u + 9}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
-<filter id="bd${u}"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity=".55"/></filter>
-<radialGradient id="bv${u}" cx=".5" cy=".5" r=".7"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+<linearGradient id="bb${u}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6D3AE"/><stop offset="1" stop-color="#CDB386"/></linearGradient>
+<radialGradient id="bv${u}" cx=".5" cy=".45" r=".8"><stop offset=".55" stop-color="#5A4020" stop-opacity="0"/><stop offset="1" stop-color="#5A4020" stop-opacity=".35"/></radialGradient>
+<linearGradient id="ba${u}" x1="0" x2="1"><stop offset="0" stop-color="#5E3A22"/><stop offset=".3" stop-color="#7A4E2E"/><stop offset=".7" stop-color="#6B4327"/><stop offset="1" stop-color="#3E2515"/></linearGradient>
+<linearGradient id="br${u}" x1="0" x2="1"><stop offset="0" stop-color="#2A170B"/><stop offset=".35" stop-color="#6E4528"/><stop offset=".6" stop-color="#5A3820"/><stop offset="1" stop-color="#1E1008"/></linearGradient>
+<filter id="bf${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.6 .025" numOctaves="2" seed="${u + 5}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .1  0 0 0 0 .05  0 0 0 0 .02  0 0 0 .55 -.15"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="bs${u}" x="-10%" y="-10%" width="130%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
 </defs>
-<rect width="800" height="400" fill="#3A2416"/><rect width="800" height="400" fill="#3A2416" filter="url(#bw${u})"/><rect width="800" height="400" fill="url(#bv${u})"/>
-<g filter="url(#bd${u})">${slips}</g>
-${cord(92)}${cord(312)}
-<g font-family="${serif}">${text}
-<g transform="translate(${x0 + 4},${top + H - 70})"><rect width="30" height="30" rx="2" fill="#A8231C" opacity=".85"/><text x="15" y="13.5" font-size="10" text-anchor="middle" fill="#F3E3C0">古书</text><text x="15" y="25" font-size="10" text-anchor="middle" fill="#F3E3C0">一页</text></g>
-</g></svg>`;
+<rect width="800" height="420" fill="url(#bb${u})"/><rect width="800" height="420" fill="url(#bv${u})"/>
+<g transform="${M}"><rect x="${RX / 2 - 30}" y="14" width="${xe - RX / 2 + 40}" height="${H + 10}" fill="#3A2410" opacity=".45" filter="url(#bs${u})" transform="translate(18,26)"/></g>
+<g transform="${M}">${slips}${cord(46)}${cord(H - 46)}<g font-family="${font}">${text}</g>${roll}</g>
+<text x="770" y="400" font-size="14" text-anchor="end" fill="#6B5232" font-family="${font}">${esc(label)}${no ? " · 第" + no + "部" : ""}</text>
+<g transform="translate(722,30)" opacity=".85"><rect width="44" height="44" fill="#A3261C"/><text x="22" y="19" font-size="14.5" text-anchor="middle" fill="#F1E2C0" font-family="${font}" font-weight="700">古书</text><text x="22" y="37" font-size="14.5" text-anchor="middle" fill="#F1E2C0" font-family="${font}" font-weight="700">一页</text></g>
+</svg>`;
 };
 // 先秦两汉的书用竹简，之后的用翻开的线装古书
 const guxueCover = o => { const info = GX_BOOKS[o.name] || {}; return /(上古|西周|春秋|战国|先秦|秦|汉)/.test(info.era || "") ? bambooArt({ ...o, no: info.no }) : guxueArt(o); };
