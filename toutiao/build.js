@@ -6,7 +6,7 @@ const out = path.join(__dirname, "public");
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
 
 const CATS = [
- ["yaowen", "挪威要闻"], ["yimin", "移民签证"], ["qian", "税务和钱"],
+ ["yaowen", "挪威要闻"], ["yimin", "移民签证"], ["qian", "税务和钱"], ["jingji", "经济房产"],
  ["jiaotong", "交通出行"], ["shenghuo", "生活服务"], ["zhongbei", "中国与北欧"]
 ];
 const catName = id => (CATS.find(c => c[0] === id) || [id, id])[1];
@@ -61,9 +61,9 @@ const item = p => `<div class="item"><a href="${link(p)}"><h3>${esc(p.title)}</h
 const side = () => `<aside class="side">
 <div class="box rank"><div class="bt">最新排行</div>${posts.slice(0, 5).map((p, i) => `<a href="${link(p)}"><b>${i + 1}</b><span>${esc(p.title)}</span></a>`).join("")}</div>
 <div class="box tools"><div class="bt">生活工具</div>
-<div class="el"><div class="meta">今日电价 · 东部（奥斯陆、德拉门）</div><div id="ep" class="ep">正在读取…</div><div class="meta" id="epn">现货价，每千瓦时，不含增值税和电网费</div></div>
+<div class="el"><div class="meta">今日电价 · 东部（Oslo、Drammen）</div><div id="ep" class="ep">正在读取…</div><div class="meta" id="epn">现货价，每千瓦时，不含增值税和电网费</div></div>
 ${cfg.fuel ? `<div class="el"><div class="meta">油价 · 全国参考价（每升）</div><div style="display:flex;gap:18px;flex-wrap:wrap"><div><div class="meta">95号汽油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.bensin)} 克朗</div></div><div><div class="meta">柴油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.diesel)} 克朗</div></div></div><div class="meta">更新：${esc(cfg.fuel.updated)} · 来源：<a href="${esc(cfg.fuel.url)}" rel="noopener" style="display:inline;color:${A}">${esc(cfg.fuel.source)}</a>，各加油站价格差别很大</div></div>` : ""}
-<a href="https://ruter.no/" rel="noopener">奥斯陆公交实时查询（Ruter）</a><a href="https://www.vy.no/" rel="noopener">火车时刻和晚点（Vy）</a><a href="https://entur.no/" rel="noopener">全国公交火车查询（Entur）</a><a href="https://www.vegvesen.no/trafikk/" rel="noopener">路况和封路（公路局）</a><a href="https://www.yr.no/" rel="noopener">天气预报（Yr）</a><a href="https://www.hvakosterstrommen.no/" rel="noopener">全天电价走势</a><a href="https://www.drivstoffappen.no/" rel="noopener">附近加油站油价（DrivstoffAppen）</a></div>
+<a href="https://ruter.no/" rel="noopener">Oslo公交实时查询（Ruter）</a><a href="https://www.vy.no/" rel="noopener">火车时刻和晚点（Vy）</a><a href="https://entur.no/" rel="noopener">全国公交火车查询（Entur）</a><a href="https://www.vegvesen.no/trafikk/" rel="noopener">路况和封路（公路局）</a><a href="https://www.yr.no/" rel="noopener">天气预报（Yr）</a><a href="https://www.hvakosterstrommen.no/" rel="noopener">全天电价走势</a><a href="https://www.drivstoffappen.no/" rel="noopener">附近加油站油价（DrivstoffAppen）</a><a href="https://eiendomnorge.no/boligprisstatistikk/" rel="noopener">每月房价统计（Eiendom Norge）</a></div>
 <div class="box tools"><div class="bt">常用官网</div><a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/" rel="noopener">挪威克朗汇率（央行）</a><a href="https://www.udi.no/" rel="noopener">移民局（UDI）</a><a href="https://www.skatteetaten.no/" rel="noopener">税务局</a><a href="https://www.nav.no/" rel="noopener">福利局（NAV）</a></div>
 <div class="box"><div class="bt">投稿爆料</div><p style="font-size:15px;color:#4A4A4A">身边有新鲜事、华人活动或商家开业？欢迎来信：<a href="mailto:${cfg.contactEmail}" style="color:${A}">${cfg.contactEmail}</a></p></div>
 </aside>`;
@@ -71,12 +71,12 @@ ${cfg.fuel ? `<div class="el"><div class="meta">油价 · 全国参考价（每�
 // 首页
 const top = posts[0];
 const ticker = posts.slice(0, 4).map(p => `${p.date.slice(5).replace("-", "/")} ${esc(p.title)}`).join(" · ");
-page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政策、移民签证、税务、生活服务和华人社区资讯，每篇注明原文出处。",
+page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政策、移民签证、税务、经济房产、生活服务和华人社区资讯，每篇注明原文出处。",
 `<div class="tick"><span class="tag">快讯</span><span>${ticker}</span></div>
 <div class="main"><div class="col">
 <div class="box hero"><a href="${link(top)}"><h2>${esc(top.title)}</h2><p>${esc(top.lead)}</p><div class="meta" style="margin-top:8px">${catName(top.cat)} · ${cn(top.date)}</div></a>
 <div><div class="bt">今日要闻</div><div class="list">${posts.slice(1, 7).map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">更多新闻即将上线</p>'}</div></div></div>
-<div class="cats">${CATS.slice(1, 4).map(([id, n]) => { const ps = posts.filter(p => p.cat === id).slice(0, 3); return `<section class="box"><div class="bt"><a href="${id}.html">${n}</a></div><div class="list">${ps.map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">本栏目文章即将上线</p>'}</div></section>`; }).join("")}</div>
+<div class="cats">${CATS.slice(1, 7).map(([id, n]) => { const ps = posts.filter(p => p.cat === id).slice(0, 3); return `<section class="box"><div class="bt"><a href="${id}.html">${n}</a></div><div class="list">${ps.map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">本栏目文章即将上线</p>'}</div></section>`; }).join("")}</div>
 <section class="box"><div class="bt">最新文章</div>${posts.slice(0, 10).map(item).join("")}</section>
 </div>${side()}</div>`, { on: "home", ld: { "@context": "https://schema.org", "@type": "WebSite", name: cfg.brand, url: cfg.domain, inLanguage: "zh-CN" } });
 

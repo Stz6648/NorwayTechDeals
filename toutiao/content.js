@@ -2,6 +2,59 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ slug: "house-prices-november-2026",
+ cat: "jingji",
+ date: "2026-12-08",
+ title: "房价走势｜11月全国房价跌0.8%，Oslo成今年唯一下跌的大城市，Tromsø涨超10%",
+ lead: "挪威房地产经纪协会（Eiendom Norge）12月3日公布的数据显示，11月全国房价环比下跌0.8%，季节调整后基本持平。各城市分化明显：北部和西部在涨，Oslo和周边在跌。",
+ points: [
+  "全国：11月环比 -0.8%，季节调整后 +0.1%；今年以来 +2.4%，全国平均成交价约486万克朗",
+  "Oslo：今年以来 -1.6%，平均成交价约672万克朗，是大城市中唯一年内下跌的",
+  "Tromsø今年以来 +10.6%，Bergen +7.7%，Stavanger +2.9%，Kristiansand +3.0%，Trondheim +2.2%",
+  "平均卖房时间从10月的50天拉长到55天"
+ ],
+ body: [
+  "全国情况：据 Eiendom Norge 12月3日发布的11月房价统计，全国二手房价格11月比10月下跌0.8%，扣除季节因素后上涨0.1%。今年1到11月累计上涨2.4%，过去12个月上涨1.3%，低于整体物价涨幅。11月底全国平均成交价为4,855,989克朗。",
+  "各大城市（今年1到11月累计涨跌）：Tromsø +10.6%，Bergen +7.7%，Kristiansand +3.0%，Stavanger +2.9%，Trondheim +2.2%，Oslo -1.6%。Oslo是几大城市中唯一今年下跌的，平均成交价约672万克朗，约合每平方米95,323克朗。Asker和Bærum今年以来也下跌了1.9%。",
+  "11月单月：Bergen和Tromsø都逆势上涨0.9%，季节调整后分别涨1.7%和1.5%；Stavanger跌得最多，名义下跌2.3%；Oslo名义下跌0.7%，季节调整后跌0.2%。",
+  "成交和挂牌：11月全国卖出7,015套房，比去年同期少6%；新挂牌6,340套，少1.9%。平均卖房时间55天，比10月的50天长。Bergen最快，平均20天就卖出；Fredrikstad/Sarpsborg最慢，要103天。",
+  "协会怎么看：Eiendom Norge 总经理 Henning Lauridsen 认为，秋季月度下跌属于正常现象。他表示，由于12月房价通常会再走低，东部（Østlandet）很多地区今年全年可能以负增长收尾；东部和Oslo卖房需要的时间更长，但市场仍在正常运转。",
+  "接下来看什么：Eiendom Norge 将在12月22日上午11点公布2027年房价预测，央行12月17日公布利率决定。挪威头条会继续跟进。",
+  "提醒：本文只整理公开统计，不构成买卖房产或投资建议。"
+ ],
+ sources: [
+  ["Eiendom Norge（NTB新闻稿）：11月房价下跌", "https://kommunikasjon.ntb.no/pressemelding/19162995/nedgang-i-boligprisene-i-november?lang=no"],
+  ["Eiendom Norge（NTB新闻稿）：Tromsø 11月领涨（各城市数据）", "https://kommunikasjon.ntb.no/pressemelding/19162028/tromso-pa-topp-i-november?lang=no"],
+  ["Estate Nyheter：Oslo是今年唯一下跌的大城市", "https://www.estatenyheter.no/boligprisene-oslo-eneste-storbyen-med-nedgang-i-ar/525708"],
+  ["Eiendom Norge：房价统计", "https://eiendomnorge.no/boligprisstatistikk/"]
+ ]
+},
+{
+ slug: "obos-oslo-prices-november-2026",
+ cat: "jingji",
+ date: "2026-12-08",
+ title: "房价走势｜OBOS公寓价格连跌三个月：Oslo 11月跌1.6%，买方市场可能持续到明年",
+ lead: "住房合作社OBOS的二手公寓价格在11月继续下跌，Oslo跌幅比往年同期大。业内人士预计12月还会再跌，1月按季节规律回升，但利率前景让走势更难判断。",
+ points: [
+  "OBOS二手公寓Oslo 11月环比 -1.6%，全国 -1.4%",
+  "Oslo平均每平方米81,550克朗；比去年同期低3%",
+  "约65%的家庭预计一年后房贷利率会更高（NBBL调查）",
+  "房产经纪协会认为买方市场会持续较长时间"
+ ],
+ body: [
+  "OBOS是挪威最大的住房合作社，旗下很多是Oslo的公寓（borettslag），价格走势对首次购房的人很有参考价值。据OBOS 12月1日公布的数据，11月Oslo的OBOS二手公寓价格环比下跌1.6%，全国下跌1.4%，已是连续第三个月下跌。",
+  "价格水平：11月Oslo的OBOS公寓平均每平方米81,550克朗，全国71,160克朗。今年以来Oslo和全国都下跌1.8%；和去年同期相比，Oslo下跌3%，全国下跌2.3%。11月Oslo卖出314套，比去年同期少9%。",
+  "优先购买权：OBOS会员的优先购买权（forkjøpsrett）在Oslo成交中被使用的比例降到17%，10月是21%，去年11月是23%。这说明抢房的人比以前少了。",
+  "怎么看：OBOS首席经济学家 Sissel Monsvold 预计，按往年规律12月价格还会下跌，1月再回升，Oslo今年的房价很可能低于年初。OBOS房产经纪公司负责人 Hans Anders Skjølberg 表示，跌幅基本在预期之内，大多数房子还能卖出去，只是需要更长时间。",
+  "利率因素：OBOS引用NBBL的调查说，约65%的家庭预计一年后房贷利率会更高。挪威房产经纪人协会（NEF）负责人 Carl Olav Geving 认为买方市场还会持续相当一段时间，原因之一是专业出租房东的被迫出售可能延续到2027年；他也提到，新年后竞争通常会变激烈，但利率不确定性让今年的走势比往常更难预测。",
+  "本文只整理公开信息，不构成买卖房产或投资建议。"
+ ],
+ sources: [
+  ["OBOS（NTB新闻稿）：OBOS价格11月下跌", "https://kommunikasjon.ntb.no/pressemelding/19160511/obos-prisene-falt-i-november?publisherId=10510398&lang=no"],
+  ["Bygg.no（NTB）：全国房价11月下跌0.8%（含NEF评论）", "https://www.bygg.no/bolig/boligprisene-i-norge-falt-08-prosent-i-november/2979684"]
+ ]
+},
+{
  slug: "guide-permanent-residence-norway",
  cat: "yimin",
  date: "2026-12-08",
