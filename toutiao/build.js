@@ -124,8 +124,11 @@ const bambooArt = ({ name, hook = "", quotes = [], label = "古書一頁", no, s
  const [a, b, c, d, e0, f0] = S.m, M = `matrix(${a},${b},${c},${d},${e0},${f0})`;
  const t = S.t, dy = t / (d - b * c / a), dx = -c / a * dy; // 屏幕上向下 t 像素的厚度，换算到平面坐标
  const segs = []; for (const seg of String(hook).split(/[，,、；;：:。！？?!]/).map(strip).filter(x => x.length)) { let k = seg; while (k.length > 9) { segs.push(k.slice(0, 8)); k = k.slice(8); } segs.push(k); }
- const cols = [{ t: [...name], big: true }, null]; // 竹简上只刻书名和古书原文，不放现代文字（钩子句不上竹简）
- for (const q of quotes.map(strip).filter(q => q.length)) { let k = q; while (k.length && cols.length < N - 1) { const n = k.length <= 14 ? k.length : Math.ceil(k.length / Math.ceil(k.length / 12)); cols.push({ t: k.slice(0, n) }); k = k.slice(n); } }
+ // 竹简是示意图：每根竹片从头到尾写满古文。书名在最右一根，接着是本书名句，再用《千字文》开头补满（只作装饰，正文内容在图下面）
+ const FILL = strip("天地玄黃宇宙洪荒日月盈昃辰宿列張寒來暑往秋收冬藏閏餘成歲律呂調陽雲騰致雨露結為霜金生麗水玉出崑岡劍號巨闕珠稱夜光果珍李柰菜重芥薑海鹹河淡鱗潛羽翔龍師火帝鳥官人皇始制文字乃服衣裳推位讓國有虞陶唐弔民伐罪周發殷湯坐朝問道垂拱平章愛育黎首臣伏戎羌遐邇一體率賓歸王鳴鳳在竹白駒食場化被草木賴及萬方蓋此身髮四大五常恭惟鞠養豈敢毀傷");
+ const PER = 13, stream = [...quotes.map(strip).flat(), ...FILL];
+ const cols = [{ t: [...name], big: true }]; let pos = 0; while (cols.length < N) { cols.push({ t: stream.slice(pos, pos + PER) }); pos += PER; if (pos >= stream.length) pos = 0; }
+
  let body = "";
  for (let i = N - 1; i >= 0; i--) {
   const x = RX + i * (W + G), h = H + (rnd(i) - .5) * 8, y = (rnd(i + 30) - .5) * 5;
@@ -135,7 +138,7 @@ const bambooArt = ({ name, hook = "", quotes = [], label = "古書一頁", no, s
   body += `<path d="M${x + 1.2} ${(y + 3).toFixed(1)} V${(y + h - 3).toFixed(1)}" stroke="#C49464" stroke-width="1.4" opacity=".55"/><path d="M${x + 3} ${(y + 1).toFixed(1)} H${x + W - 3}" stroke="#D4A777" stroke-width="1.2" opacity=".5"/>`;
   const nodeY = y + 70 + rnd(i + 99) * (h - 140);
   body += `<path d="M${x + 1} ${nodeY.toFixed(1)} H${x + W - 1}" stroke="#2A170B" stroke-width="2.2" opacity=".45"/><path d="M${x + 1} ${(nodeY + 2.5).toFixed(1)} H${x + W - 1}" stroke="#B88A5A" stroke-width="1" opacity=".4"/>`;
-  const col = cols[N - 1 - i]; if (col) { const fs = col.big ? Math.min(28, 200 / Math.max(3, col.t.length)) : Math.min(19, 205 / Math.max(7, col.t.length)), st = fs * (col.big ? 1.2 : 1.15); col.t.forEach((ch, k) => { const yy = y + 34 + fs + k * st; body += `<text x="${x + W / 2}" y="${(yy + 1.2).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="#0E0603" opacity="${S.ink ? 0 : .85}" font-family="${font}">${esc(ch)}</text><text x="${x + W / 2}" y="${yy.toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="${gold}" opacity="${col.dim ? .72 : .96}" font-family="${font}" ${col.big ? 'font-weight="700"' : ""}>${esc(ch)}</text>`; }); }
+  const col = cols[N - 1 - i]; if (col) { const span = h - 22, cnt = Math.max(col.t.length, col.big ? 4 : PER), st = span / cnt, fs = Math.min(col.big ? 34 : 18, st * (col.big ? .9 : .92)); col.t.forEach((ch, k) => { const yy = y + 11 + st * (k + .5) + fs * .36; body += `<text x="${x + W / 2}" y="${(yy + 1.2).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="#0E0603" opacity="${S.ink ? 0 : .85}" font-family="${font}">${esc(ch)}</text><text x="${x + W / 2}" y="${yy.toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="${gold}" opacity="${col.dim ? .72 : .96}" font-family="${font}" ${col.big ? 'font-weight="700"' : ""}>${esc(ch)}</text>`; }); }
  }
  const xe = RX + N * (W + G);
  const cord = yc => `<path d="M${RX - 8} ${yc} ${Array.from({ length: N }, (_, i) => `Q${RX + i * (W + G) + W / 2} ${yc + (i % 2 ? 2.5 : -2.5)} ${RX + (i + 1) * (W + G)} ${yc}`).join(" ")} L${xe + 12} ${yc + 4}" stroke="#2A1608" stroke-width="4.2" fill="none" opacity=".55" transform="translate(0,2)"/><path d="M${RX - 8} ${yc} ${Array.from({ length: N }, (_, i) => `Q${RX + i * (W + G) + W / 2} ${yc + (i % 2 ? 2.5 : -2.5)} ${RX + (i + 1) * (W + G)} ${yc}`).join(" ")} L${xe + 12} ${yc + 4}" stroke="#CDAA6E" stroke-width="3" fill="none"/>`;
