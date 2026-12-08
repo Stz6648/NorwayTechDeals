@@ -7,7 +7,7 @@ fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive:
 
 const CATS = [
  ["yaowen", "挪威要闻"], ["yimin", "移民签证"], ["qian", "税务和钱"], ["jingji", "经济房产"],
- ["jiaotong", "交通出行"], ["shenghuo", "生活服务"], ["zhongbei", "中国与北欧"]
+ ["jiaotong", "交通出行"], ["shenghuo", "生活服务"], ["zhongbei", "中国与北欧"], ["guxue", "古书一页"]
 ];
 const catName = id => (CATS.find(c => c[0] === id) || [id, id])[1];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -71,12 +71,12 @@ ${cfg.fuel ? `<div class="el"><div class="meta">油价 · 全国参考价（每�
 // 首页
 const top = posts[0];
 const ticker = posts.slice(0, 4).map(p => `${p.date.slice(5).replace("-", "/")} ${esc(p.title)}`).join(" · ");
-page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政策、移民签证、税务、经济房产、生活服务和华人社区资讯，每篇注明原文出处。",
+page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政策、移民签证、税务、经济房产、生活服务、华人社区资讯和古书导读，每篇注明原文出处。",
 `<div class="tick"><span class="tag">快讯</span><span>${ticker}</span></div>
 <div class="main"><div class="col">
 <div class="box hero"><a href="${link(top)}"><h2>${esc(top.title)}</h2><p>${esc(top.lead)}</p><div class="meta" style="margin-top:8px">${catName(top.cat)} · ${cn(top.date)}</div></a>
 <div><div class="bt">今日要闻</div><div class="list">${posts.slice(1, 7).map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">更多新闻即将上线</p>'}</div></div></div>
-<div class="cats">${CATS.slice(1, 7).map(([id, n]) => { const ps = posts.filter(p => p.cat === id).slice(0, 3); return `<section class="box"><div class="bt"><a href="${id}.html">${n}</a></div><div class="list">${ps.map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">本栏目文章即将上线</p>'}</div></section>`; }).join("")}</div>
+<div class="cats">${CATS.slice(1).map(([id, n]) => { const ps = posts.filter(p => p.cat === id).slice(0, 3); return `<section class="box"><div class="bt"><a href="${id}.html">${n}</a></div><div class="list">${ps.map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">本栏目文章即将上线</p>'}</div></section>`; }).join("")}</div>
 <section class="box"><div class="bt">最新文章</div>${posts.slice(0, 10).map(item).join("")}</section>
 </div>${side()}</div>`, { on: "home", ld: { "@context": "https://schema.org", "@type": "WebSite", name: cfg.brand, url: cfg.domain, inLanguage: "zh-CN" } });
 
