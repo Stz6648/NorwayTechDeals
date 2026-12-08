@@ -2,6 +2,106 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ slug: "private-kindergarten-strike-december-2026",
+ cat: "shenghuo",
+ date: "2026-12-08",
+ title: "私立幼儿园今天起罢工：Oslo等5地26家受影响，下周一可能扩大到Lillestrøm、Trondheim",
+ lead: "工会和雇主组织NHO Geneo的调解在12月7日深夜破裂，约300名员工从12月8日（周二）起罢工，涉及的主要是连锁幼儿园FUS。家里孩子上私立幼儿园的家长要留意园方通知。",
+ points: [
+  "受影响：Oslo、Haugesund、Sandnes、Stavanger、Holmestrand 共26家私立幼儿园，其中23家属于FUS",
+  "参加罢工的是 Fagforbundet、Utdanningsforbundet 和 Delta 三个工会的成员，人数约310–320人",
+  "争议核心是养老金：工会要保留终身发放的混合型养老金，雇主方想改成缴费确定型",
+  "工会已预告：如果谈不拢，12月14日（周一）起再增加30家幼儿园、337名员工，涉及 Lillestrøm、Trondheim、Tønsberg、Stord、Kristiansand、Haugesund"
+ ],
+ body: [
+  "发生了什么：据 Fagforbundet 通过NTB发布的新闻稿和工会刊物 Fagbladet 报道，三个工会与雇主组织 NHO Geneo 在国家调解员（Riksmekleren）主持下谈了一整天，12月7日午夜过后宣告破裂，罢工随即从12月8日开始。",
+  "哪些幼儿园：第一批罢工涉及26家私立幼儿园，分布在 Oslo、Haugesund、Sandnes、Stavanger 和 Holmestrand。工会12月2日的通报说，其中23家属于连锁品牌 FUS。罢工人数在不同通报中略有出入（311人、320人、321人），以工会最新公布为准。具体名单工会已经公布，家长也可以直接问自己孩子的幼儿园。",
+  "为什么罢工：争议主要在养老金。FUS员工目前享有一种终身发放的混合型养老金（hybridpensjon），工会说这是私立幼儿园行业的通行做法；NHO和FUS则希望改成缴费确定型养老金（innskuddspensjon），领取期限有限，风险更多由员工承担。工会还认为，FUS转投NHO Geneo时曾承诺员工待遇不会变差。NHO Geneo方面则表示，雇主应能自己选择养老金方案，并称其工资报价已高于行业基准（frontfag），工会对此不认同。",
+  "可能扩大：工会12月7日下午已预告第二批罢工：如果没有达成协议，从12月14日（周一）起再增加30家幼儿园的337名员工，地点包括 Lillestrøm、Trondheim、Tønsberg、Stord、Kristiansand 和 Haugesund。截至发稿，第二批是否实施尚未确认，以工会和园方通知为准。",
+  "家长怎么办：这次罢工针对的是签了 NHO Geneo 协议的私立幼儿园，罢工期间各园能否开放、开放多少，情况不同。建议今天就查看幼儿园发来的短信、邮件或App通知，提前安排接送和看护；罢工期间的收费如何处理，请直接问园方。",
+  "挪威头条会继续跟进罢工是否扩大或结束。"
+ ],
+ sources: [
+  ["Fagforbundet（NTB新闻稿）：FUS等私立幼儿园罢工", "https://kommunikasjon.ntb.no/pressemelding/19168745/streik-i-fus-og-andre-private-barnehager-nho-ville-ikke-sikre-de-ansattes-pensjon?lang=no"],
+  ["Fagforbundet（NTB新闻稿）：预告第二批337人罢工", "https://kommunikasjon.ntb.no/pressemelding/19168197/varsler-opptrapping-av-mulig-barnehagestreik-337-flere-kan-bli-tatt-ut?publisherId=8191471&lang=no"],
+  ["Fagbladet：私立幼儿园罢工", "https://www.fagbladet.no/nyheter/streik-i-private-barnehager/767058"],
+  ["Fagforbundet（NTB新闻稿）：26家幼儿园可能受罢工影响", "https://kommunikasjon.ntb.no/pressemelding/19162760/26-private-barnehager-i-fem-kommuner-kan-bli-ramma-av-streik?lang=no"]
+ ]
+},
+{
+ slug: "2027-budget-wallet-changes",
+ cat: "qian",
+ date: "2026-12-08",
+ title: "最新进展：预算通过后，2027年钱包里有哪些变化？个人免税额、电动车增值税、Norgespris都有调整",
+ lead: "2027年国家预算12月7日晚已在议会通过。除了大家关注的499 kr月票和老人看牙，最终协议还改动了个人所得税、电动车增值税、电价和生育补助等几项和日常开支直接相关的内容。",
+ points: [
+  "个人免税额（personfradrag）比政府10月方案再提高975 kr，达到121,155 kr",
+  "电动车增值税免征额从1月1日起由300,000 kr降到150,000 kr",
+  "Norgespris 明年继续，含税价从每度50 øre涨到56 øre",
+  "原计划削减的一次性生育补助（engangsstønad）取消削减，儿童补助维持每月2,012 kr"
+ ],
+ body: [
+  "新在哪里：挪威头条此前报道了预算协议的月票、看牙和幼儿园收费等内容。本文根据英文媒体 The Local 12月7日对最终协议的整理，补充其他几项和个人钱包相关的变化。The Local 的文章写于议会表决前，预算当晚已通过；各项具体执行细节以政府和主管部门公布为准。",
+  "所得税：政府10月提出的减税方案在最终协议中改了三处。个人免税额再提高975 kr，到121,155 kr；社保费（trygdeavgift）的下调幅度减半，只降0.1个百分点而不是0.2；最高两档阶梯税（trinnskatt）税率各上调0.1个百分点。对大多数中低收入者来说影响不大，明年的税卡会按新规则计算。",
+  "买电动车：电动车增值税免征额从2027年1月1日起由300,000 kr降到150,000 kr，超出部分按25%缴纳增值税。按 The Local 举的例子，一辆200,000 kr的电动车，超出的50,000 kr要交12,500 kr增值税。打算买车的人可以留意价格变化。",
+  "开车和用电：柴油的道路使用税临时下调每升1 kr。固定电价方案 Norgespris 明年继续，含增值税价格从每度50 øre提高到56 øre（不含税从40 øre到45 øre）。早上我们提醒过，明年想继续用 Norgespris 需要重新申请。",
+  "家庭：原计划从2027年7月起把一次性生育补助从92,648 kr降到67,100 kr，这一削减被取消。儿童补助（barnetrygd）维持每个孩子每月2,012 kr。原计划下调进口服装和纺织品关税的方案也被放弃。",
+  "其他：政府将在2027年9月前提出方案，让各市镇可以在全部或部分地区禁止 Airbnb 类短租；Posten 上门送信改为每周一次的计划照常推进。",
+  "提醒：本文只整理公开报道，不构成理财或购车建议，具体数字和生效日期以 Skatteetaten、NAV 等官方公布为准。"
+ ],
+ sources: [
+  ["The Local：2027年最终预算对日常生活的影响", "https://www.thelocal.no/20261207/how-norways-final-2027-budget-will-impact-your-daily-life"],
+  ["The Local：12月8日挪威新闻汇总（预算已通过）", "https://www.thelocal.no/20261208/today-in-norway-a-roundup-of-the-latest-news-on-tuesday-266"]
+ ]
+},
+{
+ slug: "nobel-peace-prize-2026-pillay-oslo",
+ cat: "yaowen",
+ date: "2026-12-08",
+ title: "诺贝尔和平奖本周四在Oslo颁发：85岁南非法官Navi Pillay今天抵达",
+ lead: "2026年诺贝尔和平奖得主、南非法官 Navi Pillay 预计12月8日抵达 Oslo，颁奖典礼在12月10日（周四）举行。今年的评选和委员会本身都引发了不少争议。",
+ points: [
+  "得主：85岁的南非法官 Navi Pillay，颁奖日为12月10日（周四）",
+  "她曾领导联合国关于加沙问题的独立国际调查委员会",
+  "获奖消息10月9日公布后，以色列方面强烈批评，美国总统特朗普也批评委员会",
+  "工党决定不再续任即将卸任的委员会主席"
+ ],
+ body: [
+  "据法新社消息、经英文媒体 The Local 12月8日转述，2026年诺贝尔和平奖得主 Navi Pillay 预计周二抵达 Oslo，并将在周四（12月10日）领奖。Pillay 今年85岁，是南非法官。",
+  "背景：Pillay 曾担任联合国独立国际调查委员会（COI）主席，该委员会去年指控以色列在加沙地带犯下种族灭绝罪行。10月9日获奖消息公布后，以色列总理内塔尼亚胡等以色列官方人士对她提出强烈批评。Pillay 在接受法新社采访时说，这些攻击令她感到“受伤和被冒犯”。",
+  "委员会风波：据 The Local 报道，美国总统特朗普上周在社交平台上批评了挪威诺贝尔委员会，质疑其独立性。另据 NewsInEnglish 12月初报道，工党决定不再让即将卸任的委员会主席续任。挪威诺贝尔委员会成员由议会任命。",
+  "对 Oslo 居民的影响：每年颁奖日前后，市中心市政厅（Oslo rådhus）一带通常会有安保措施和活动，可能影响交通。今年具体的活动安排和封路信息尚未查到官方公布，出行前请留意 Ruter 和警方的通知，以官方为准。",
+  "挪威头条只整理各方公开表态，不对争议作评价。"
+ ],
+ sources: [
+  ["The Local：12月8日挪威新闻汇总（含诺贝尔和平奖）", "https://www.thelocal.no/20261208/today-in-norway-a-roundup-of-the-latest-news-on-tuesday-266"],
+  ["NewsInEnglish：新闻首页（工党调整诺贝尔委员会）", "https://www.newsinenglish.no/"]
+ ]
+},
+{
+ slug: "oslo-trains-overcrowding-fainting",
+ cat: "jiaotong",
+ date: "2026-12-08",
+ title: "Oslo地区火车太挤：11月至少8起乘客晕倒，高峰车厢平时就超载约30%",
+ lead: "Oslo周边火车班次减少，高峰时段车厢严重拥挤。据报道，11月至少发生了8起乘客在车上晕倒的事件。周日（12月13日）火车换新时刻表，通勤族仍需做好准备。",
+ points: [
+  "11月至少登记了8起乘客在拥挤列车上晕倒的事件",
+  "即使在正常日子，高峰时段通勤列车载客量也比设计容量多约30%",
+  "11月取消和晚点增多，原因包括维修、线路故障以及10月底 Lillestrøm 车站火灾",
+  "Vy 发言人承认车厢过度拥挤“不舒服”"
+ ],
+ body: [
+  "这是一条12月5日的报道，挪威头条今天补充整理。据英文媒体 NewsInEnglish 报道，由于 Oslo 地区运行的火车班次太少，乘客被挤在车厢里，已经出现多起因空气不足而晕倒的情况，11月至少登记了8起。",
+  "为什么这么挤：11月火车取消和晚点比平时多，原因包括线路维修、信号和线路故障，以及10月底 Lillestrøm 车站发生的火灾。报道还提到，即使在一切正常的日子，高峰时段的通勤列车载客量也比设计容量高出约30%。",
+  "Vy 的回应：据 NewsInEnglish 援引电视二台（TV2）的报道，Vy 发言人 Kaya Running Moen 承认车厢过度拥挤让人不舒服。",
+  "给通勤族的建议：高峰时段尽量错峰出行；身体不适时尽早下车或告诉列车员，不要硬撑；出门前用 Vy 或 Entur App 查看实时信息。挪威头条早上介绍过，12月13日（周日）起火车换新时刻表，部分高峰班次继续停开，具体以 Vy 和 Bane NOR 公布为准。"
+ ],
+ sources: [
+  ["NewsInEnglish：拥挤列车上晕倒的乘客增多（12月5日）", "https://www.newsinenglish.no/2026/12/05/more-people-fainting-in-packed-trains/"],
+  ["Vy：Østlandet 11月2日起减少列车班次", "https://www.vy.no/en/news/faerre-tog-i-trafikk-pa-ostlandet-fra-2-november-2026"]
+ ]
+},
+{
  slug: "house-prices-november-2026",
  cat: "jingji",
  date: "2026-12-08",
