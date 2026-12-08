@@ -15,7 +15,7 @@ module.exports = [
  ],
  body: [
   "据挪威水资源和能源局（NVE）12月2日发布的每周电力形势报告，第48周（11月下旬到月底）全国大部分地区气温比正常低4到5度，用电增加，电价随之上涨。",
-  "按地区看，第48周东南部（NO1，含奥斯陆）平均约247欧尔/度，西南部（NO2）约255欧尔，西部（NO5）约251欧尔，中部（NO3）约184欧尔，北部（NO4）约79欧尔。各区比前一周每度上涨了约30到50欧尔。以上是电力交易所的现货价，不含电网费和税。",
+  "按地区看，第48周东南部（NO1，含Oslo）平均约247欧尔/度，西南部（NO2）约255欧尔，西部（NO5）约251欧尔，中部（NO3）约184欧尔，北部（NO4）约79欧尔。各区比前一周每度上涨了约30到50欧尔。以上是电力交易所的现货价，不含电网费和税。",
   "NVE还提到，这周流入水库的水量只有往年平均的约四分之一，预计明年春天水库蓄水会偏低。NVE同时宣布，打算从2027年1月起要求南部和西部（NO1、NO2、NO5）的部分水电站报告相关信息，具体以官方最终决定为准。",
   "对用Norgespris的家庭来说，更要紧的是明年的申请。据挪威能源监管局（RME）的说法，想在2027年继续用Norgespris的人都要重新申请，包括现在已经在用的用户，不会自动续上。",
   "申请从2027年1月5日开始。按报道，1月14日前申请好，Norgespris可以从1月1日开始生效；14日以后申请，就从登记那天起算。政府网站也发布了1月5日开放申请的消息。2027年的具体条件要等议会通过国家预算后才最终确定，请以电力公司和政府公布的为准。",
@@ -33,26 +33,26 @@ module.exports = [
  slug: "vy-new-timetable-december-13-2026",
  cat: "jiaotong",
  date: "2026-12-08",
- title: "12月13日火车换新时刻表：韦斯特福尔线更快，部分高峰班次继续停开",
+ title: "12月13日火车换新时刻表：Vestfoldbanen更快，部分高峰班次继续停开",
  lead: "挪威铁路公司Vy的新时刻表从本周日（12月13日）起生效。坐火车通勤的人，这周最好重新查一下自己常坐的车次。",
  points: [
   "新时刻表12月13日（周日）起生效，以Vy官方查询为准",
-  "RE11线德拉门到滕斯贝格之间缩短约5到6分钟，Horten站取代Skoppum站",
+  "RE11线Drammen到Tønsberg之间缩短约5到6分钟，Horten站取代Skoppum站",
   "L2x线Stabekk到Ski之间的高峰加班车继续停开，计划2027年秋天恢复",
-  "12月3日晚奥斯陆中央车站到利勒斯特罗姆的老线路曾因供电故障停运"
+  "12月3日晚Oslo S到Lillestrøm的老线路曾因供电故障停运"
  ],
  body: [
   "Vy在11月初公布了这次换时刻表的主要变化，新时刻表从2026年12月13日（周日）开始执行。",
-  "韦斯特福尔线（Vestfoldbanen）：RE11（希恩—艾兹沃尔）在德拉门和滕斯贝格之间的行车时间缩短约5到6分钟。新的Horten站启用，取代原来的Skoppum站。住在霍滕一带的乘客请留意上下车地点的变化。",
-  "奥斯陆周边：L2x线在Stabekk和Ski之间的高峰时段班次，从12月13日起继续停开，Vy计划在2027年秋天恢复。平时靠这几班车上下班的，可能要改坐L2或其他线路。",
-  "跨国线路：奥斯陆到斯德哥尔摩的行程时间缩短，奥斯陆到瑞典马尔默在工作日增加班次。",
-  "另外提醒：Vy表示，2027年1月罗梅里克隧道（Romeriksporten）将关闭16天施工，期间L1线（Spikkestad—利勒斯特罗姆）改用大巴替代。具体日期和替代方案请以Vy和挪威铁路局（Bane NOR）公布为准。",
-  "近期老线路也不太稳定：12月3日晚，一列火车撞上接触网后断电，奥斯陆中央车站到利勒斯特罗姆的老线路（Hovedbanen）一度停运，车上乘客被疏散。当时只影响L1线，走罗梅里克隧道的列车不受影响。",
+  "Vestfoldbanen：RE11（Skien—Eidsvoll）在Drammen和Tønsberg之间的行车时间缩短约5到6分钟。新的Horten站启用，取代原来的Skoppum站。住在Horten一带的乘客请留意上下车地点的变化。",
+  "Oslo周边：L2x线在Stabekk和Ski之间的高峰时段班次，从12月13日起继续停开，Vy计划在2027年秋天恢复。平时靠这几班车上下班的，可能要改坐L2或其他线路。",
+  "跨国线路：Oslo到Stockholm的行程时间缩短，Oslo到瑞典 Malmö在工作日增加班次。",
+  "另外提醒：Vy表示，2027年1月Romeriksporten 隧道将关闭16天施工，期间L1线（Spikkestad—Lillestrøm）改用大巴替代。具体日期和替代方案请以Vy和挪威铁路局（Bane NOR）公布为准。",
+  "近期老线路也不太稳定：12月3日晚，一列火车撞上接触网后断电，Oslo S到Lillestrøm的老线路 Hovedbanen一度停运，车上乘客被疏散。当时只影响L1线，走罗梅里克隧道的列车不受影响。",
   "实用建议：出行前用Vy或Entur的应用程序查实时车次，留意站台和取消通知。冬天天气多变，赶飞机或重要约会请多留时间。"
  ],
  sources: [
-  ["Vy：时刻表调整，韦斯特福尔线更快、马尔默班次增加", "https://www.vy.no/vygruppen/presse-og-nyheter/2026/3473646"],
-  ["Adresseavisen（NTB）：供电故障导致奥斯陆—利勒斯特罗姆本地火车停运", "https://www.adressa.no/nyheter/innenriks/i/pMAllE/stroemtroebbel-stanser-lokaltog-mellom-oslo-s-og-lillestroem"],
+  ["Vy：时刻表调整，Vestfoldbanen更快、Malmö班次增加", "https://www.vy.no/vygruppen/presse-og-nyheter/2026/3473646"],
+  ["Adresseavisen（NTB）：供电故障导致Oslo—Lillestrøm本地火车停运", "https://www.adressa.no/nyheter/innenriks/i/pMAllE/stroemtroebbel-stanser-lokaltog-mellom-oslo-s-og-lillestroem"],
   ["挪威铁路局：交通信息", "https://www.banenor.no/reise-og-trafikk/trafikkmeldinger/"]
  ]
 },
