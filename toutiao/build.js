@@ -124,8 +124,8 @@ const bambooArt = ({ name, hook = "", quotes = [], label = "古書一頁", no, s
  const [a, b, c, d, e0, f0] = S.m, M = `matrix(${a},${b},${c},${d},${e0},${f0})`;
  const t = S.t, dy = t / (d - b * c / a), dx = -c / a * dy; // 屏幕上向下 t 像素的厚度，换算到平面坐标
  const segs = []; for (const seg of String(hook).split(/[，,、；;：:。！？?!]/).map(strip).filter(x => x.length)) { let k = seg; while (k.length > 9) { segs.push(k.slice(0, 8)); k = k.slice(8); } segs.push(k); }
- const cols = [{ t: [...name], big: true }, null]; segs.slice(0, 3).forEach(s => cols.push({ t: s })); cols.push(null);
- for (const q of quotes.map(strip).filter(q => q.length)) { let k = q; while (k.length && cols.length < N - 1) { cols.push({ t: k.slice(0, 11), dim: true }); k = k.slice(11); } }
+ const cols = [{ t: [...name], big: true }, null]; // 竹简上只刻书名和古书原文，不放现代文字（钩子句不上竹简）
+ for (const q of quotes.map(strip).filter(q => q.length)) { let k = q; while (k.length && cols.length < N - 1) { const n = k.length <= 14 ? k.length : Math.ceil(k.length / Math.ceil(k.length / 12)); cols.push({ t: k.slice(0, n) }); k = k.slice(n); } }
  let body = "";
  for (let i = N - 1; i >= 0; i--) {
   const x = RX + i * (W + G), h = H + (rnd(i) - .5) * 8, y = (rnd(i + 30) - .5) * 5;
