@@ -197,7 +197,7 @@ for (const p of posts) {
  `<div class="main"><div class="col"><article class="box">
 <div class="meta"><a href="index.html">首页</a> › <a href="${p.cat}.html">${catName(p.cat)}</a></div>
 <h1>${esc(p.title)}</h1><div class="meta">${cn(p.date)} · 编辑：${esc(cfg.brand)}编辑部</div>
-${p.cat === "guxue" && bookName(p.title) ? guxueCover({ key: bookName(p.title), name: (p.fanti && p.fanti.name) || bookName(p.title), hook: (p.fanti && p.fanti.hook) || bookHook(p.title), quotes: (p.fanti && p.fanti.quotes) || bookQuotes(p.body) }) : ""}
+${p.cat === "guxue" && bookName(p.title) ? guxueCover({ key: p.book || bookName(p.title), name: (p.fanti && p.fanti.name) || bookName(p.title), hook: (p.fanti && p.fanti.hook) || bookHook(p.title), quotes: (p.fanti && p.fanti.quotes) || bookQuotes(p.body) }) : ""}
 <p class="lead">${esc(p.lead)}</p>
 ${p.points ? `<div class="pts"><strong>要点</strong><ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
 <div class="body">${p.body.map(x => `<p>${esc(x)}</p>`).join("")}</div>
