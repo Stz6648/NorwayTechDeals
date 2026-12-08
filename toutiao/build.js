@@ -56,6 +56,29 @@ function page(file, title, desc, body, opt = {}) {
  fs.writeFileSync(path.join(out, file), html);
 }
 
+// 古书一页：自动生成古色古香的题图（自绘 SVG：宣纸底、水墨远山、竖排书名、朱红印章）
+const guxueArt = (name, sub) => {
+ const ch = [...name], n = ch.length, vertical = n <= 8;
+ const step = Math.min(52, 220 / n), fs = Math.min(46, step * 0.88), y0 = 150 - (n - 1) * step / 2 + fs * 0.35;
+ const title = vertical ? ch.map((c, i) => `<text x="660" y="${(y0 + i * step).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="#2A2420">${esc(c)}</text>`).join("")
+  : `<text x="600" y="150" font-size="36" text-anchor="middle" fill="#2A2420">${esc(name)}</text>`;
+ const sc = [...sub], ss = 21, sy0 = 150 - (sc.length - 1) * ss / 2 + 7;
+ const subT = vertical ? sc.map((c, i) => `<text x="598" y="${(sy0 + i * ss).toFixed(1)}" font-size="18" text-anchor="middle" fill="#6B5A44">${esc(c)}</text>`).join("")
+  : `<text x="600" y="190" font-size="18" text-anchor="middle" fill="#6B5A44">${esc(sub)}</text>`;
+ return `<svg viewBox="0 0 800 300" role="img" aria-label="${esc(sub)} ${esc(name)}" style="display:block;width:100%;height:auto;margin:10px 0 18px" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="pz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6EEDC"/><stop offset="1" stop-color="#EBDDBF"/></linearGradient></defs>
+<rect width="800" height="300" fill="url(#pz)"/><rect x="10" y="10" width="780" height="280" fill="none" stroke="#B89B6A" stroke-width="2"/><rect x="17" y="17" width="766" height="266" fill="none" stroke="#B89B6A" stroke-width=".8"/>
+<circle cx="150" cy="92" r="38" fill="#B3122A" opacity=".18"/>
+<path d="M17 230 C90 170 140 150 205 190 C250 140 300 110 360 170 C400 135 450 150 490 195 C515 225 535 260 555 283 L17 283Z" fill="#3B3530" opacity=".13"/>
+<path d="M17 255 C80 215 130 205 190 235 C240 200 300 185 350 225 C395 205 435 215 470 240 C490 255 505 270 520 283 L17 283Z" fill="#3B3530" opacity=".22"/>
+<path d="M60 248 q10 -14 20 0 M250 232 q12 -16 24 0" stroke="#3B3530" stroke-width="1.5" fill="none" opacity=".35"/>
+<g font-family="'STKaiti','KaiTi','Kaiti SC','Kaiti TC','BiauKai','Noto Serif SC','Songti SC',serif">${title}${subT}
+<g transform="translate(705,212)"><rect width="56" height="56" rx="4" fill="#B3122A"/><rect x="4" y="4" width="48" height="48" rx="2" fill="none" stroke="#F6EEDC" stroke-width="1.5"/>
+<text x="28" y="25" font-size="17" text-anchor="middle" fill="#F6EEDC">古书</text><text x="28" y="45" font-size="17" text-anchor="middle" fill="#F6EEDC">一页</text></g>
+</g></svg>`;
+};
+const bookName = t => { const m = String(t).match(/《([^》]+)》/); return m ? m[1] : ""; };
+
 const link = p => `${p.slug}.html`;
 const item = p => `<div class="item"><a href="${link(p)}"><h3>${esc(p.title)}</h3></a><p>${esc(p.lead)}</p><div class="meta">${catName(p.cat)} · ${cn(p.date)}</div></div>`;
 const side = () => `<aside class="side">
@@ -84,7 +107,7 @@ page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政�
 for (const [id, n] of CATS) {
  const ps = posts.filter(p => p.cat === id);
  page(id + ".html", n, `挪威头条「${n}」栏目：用中文读懂挪威的${n}新闻。`,
- `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0 });
+ `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt("古书一页", "每天浓缩一部经典") : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0 });
 }
 
 // 文章页
@@ -94,6 +117,7 @@ for (const p of posts) {
  `<div class="main"><div class="col"><article class="box">
 <div class="meta"><a href="index.html">首页</a> › <a href="${p.cat}.html">${catName(p.cat)}</a></div>
 <h1>${esc(p.title)}</h1><div class="meta">${cn(p.date)} · 编辑：${esc(cfg.brand)}编辑部</div>
+${p.cat === "guxue" && bookName(p.title) ? guxueArt(bookName(p.title), "古书一页") : ""}
 <p class="lead">${esc(p.lead)}</p>
 ${p.points ? `<div class="pts"><strong>要点</strong><ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
 <div class="body">${p.body.map(x => `<p>${esc(x)}</p>`).join("")}</div>
