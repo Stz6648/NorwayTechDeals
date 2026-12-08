@@ -61,7 +61,7 @@ const GX_THEMES = {
  "蒙学": "#9A7B4C", "四书五经": "#26364F", "诸子百家": "#6A3B28", "史书": "#4C2D22",
  "诗文与文学": "#38524F", "古典小说": "#652828", "家训与处世": "#5A4A33", "科技、地理与杂著": "#3B4A57", "补充": "#3A3836"
 };
-const GX_BOOKS = (() => { const m = {}; let sec = "补充"; try { for (const l of fs.readFileSync(path.join(__dirname, "guxue-booklist.md"), "utf8").split("\n")) { const h = l.match(/^##\s*[一二三四五六七八九十]+、(.+)$/); if (h) sec = h[1].trim(); const b = l.match(/^(\d+)\.\s*([^｜|]+)[｜|]/); if (b) m[b[2].trim()] = { sec, no: +b[1] }; } } catch (e) {} return m; })();
+const GX_BOOKS = (() => { const m = {}; let sec = "补充"; try { for (const l of fs.readFileSync(path.join(__dirname, "guxue-booklist.md"), "utf8").split("\n")) { const h = l.match(/^##\s*[一二三四五六七八九十]+、(.+)$/); if (h) sec = h[1].trim(); const b = l.match(/^(\d+)\.\s*([^｜|]+)[｜|]([^｜|]*)[｜|]?(.*)$/); if (b) m[b[2].trim()] = { sec, no: +b[1], era: (b[4] || "").trim() }; } } catch (e) {} return m; })();
 let GX_N = 0;
 const guxueArt = ({ name, hook = "", label = "古书一页", sec }) => {
  const u = ++GX_N, info = GX_BOOKS[name] || {}, cover = GX_THEMES[sec || info.sec] || GX_THEMES["补充"];
@@ -98,6 +98,43 @@ ${hookV}
 <text x="700" y="372" font-size="15" text-anchor="end" fill="${paper}" opacity=".6">${esc(label)}${info.no ? " · 第" + info.no + "部" : ""}</text>
 </g></svg>`;
 };
+// 竹简版题图（自绘 SVG）：深色木案上一卷展开的竹简，两道编绳，墨书竖排，从右往左读
+let GB_N = 0;
+const bambooArt = ({ name, hook = "", label = "古书一页", no }) => {
+ const u = ++GB_N, ink = "#1F150D", serif = "'STKaiti','KaiTi','Kaiti SC','Kaiti TC','BiauKai','Songti SC','STSong','SimSun','Noto Serif SC',serif";
+ const W = 38, gap = 3, x0 = 40, N = 18, top = 34, H = 332;
+ const rnd = i => { const v = Math.sin(i * 12.9898 + u * 78.233) * 43758.5453; return v - Math.floor(v); };
+ // 列内容：从右往左：书名、空、钩子各段、空、标注
+ const segs = []; for (let seg of String(hook).split(/[，,、；;：:。]/).map(x => x.trim()).filter(Boolean)) { let c = [...seg]; while (c.length > 10) { segs.push(c.slice(0, 9)); c = c.slice(9); } segs.push(c); }
+ const cn = k => { const d = "零一二三四五六七八九"; if (k < 10) return d[k]; if (k < 20) return "十" + (k % 10 ? d[k % 10] : ""); if (k < 100) return d[Math.floor(k / 10)] + "十" + (k % 10 ? d[k % 10] : ""); return String(k); };
+ const fit = (len, big) => Math.min(big ? 34 : 21, 186 / (len * (big ? 1.25 : 1.18)));
+ const cols = {}; const R = N - 2; cols[R] = { t: [...name], fs: fit([...name].length, true), big: true };
+ segs.slice(0, 6).forEach((s, j) => { cols[R - 2 - j] = { t: s, fs: fit(s.length) }; });
+ { const t = [...(label + (no ? "第" + cn(no) + "部" : ""))]; cols[2] = { t, fs: Math.min(14, 186 / (t.length * 1.18)), dim: true }; }
+ let slips = "", text = "";
+ for (let i = 0; i < N; i++) {
+  const x = x0 + i * (W + gap), dy = (rnd(i) - .5) * 8, h = H + (rnd(i + 50) - .5) * 10, node = top + 60 + rnd(i + 99) * (H - 120);
+  slips += `<g transform="translate(${x},${(top + dy).toFixed(1)})"><rect width="${W}" height="${h.toFixed(1)}" rx="3" fill="url(#bs${u})"/><rect width="${W}" height="${h.toFixed(1)}" rx="3" fill="#B48A4E" filter="url(#bf${u})"/><path d="M2 ${(node - top).toFixed(1)} H${W - 2}" stroke="#7A5A2E" stroke-width="1.6" opacity=".55"/><path d="M2 ${(node - top + 2.5).toFixed(1)} H${W - 2}" stroke="#E9D3A0" stroke-width="1" opacity=".5"/></g>`;
+  const c = cols[i]; if (c) { const step = c.fs * (c.big ? 1.25 : 1.18), y = 104 + c.fs; text += c.t.map((ch, k) => `<text x="${(x + W / 2).toFixed(1)}" y="${(y + k * step).toFixed(1)}" font-size="${c.fs.toFixed(1)}" text-anchor="middle" fill="${ink}" opacity="${c.dim ? .6 : .92}" ${c.big ? 'font-weight="700"' : ""}>${esc(ch)}</text>`).join(""); }
+ }
+ const cord = y => `<path d="M${x0 - 14} ${y} ${Array.from({ length: N }, (_, i) => `Q${x0 + i * (W + gap) + W / 2} ${y + (i % 2 ? 3 : -3)} ${x0 + (i + 1) * (W + gap)} ${y}`).join(" ")} L${x0 + N * (W + gap) + 12} ${y + 2}" stroke="#5B3A1E" stroke-width="3.2" fill="none"/>`;
+ return `<svg viewBox="0 0 800 400" role="img" aria-label="${esc(label)}：${esc(name)}${hook ? "，" + esc(hook) : ""}" style="display:block;width:100%;height:auto;margin:10px 0 18px" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="bs${u}" x1="0" x2="1"><stop offset="0" stop-color="#A9824A"/><stop offset=".25" stop-color="#D8BC85"/><stop offset=".6" stop-color="#D2B47A"/><stop offset="1" stop-color="#9C7541"/></linearGradient>
+<filter id="bf${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.4 .02" numOctaves="2" seed="${u + 5}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 .35  0 0 0 0 .24  0 0 0 0 .1  0 0 0 .5 -.12"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="bw${u}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .3" numOctaves="3" seed="${u + 9}" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<filter id="bd${u}"><feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity=".55"/></filter>
+<radialGradient id="bv${u}" cx=".5" cy=".5" r=".7"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+</defs>
+<rect width="800" height="400" fill="#3A2416"/><rect width="800" height="400" fill="#3A2416" filter="url(#bw${u})"/><rect width="800" height="400" fill="url(#bv${u})"/>
+<g filter="url(#bd${u})">${slips}</g>
+${cord(92)}${cord(312)}
+<g font-family="${serif}">${text}
+<g transform="translate(${x0 + 4},${top + H - 70})"><rect width="30" height="30" rx="2" fill="#A8231C" opacity=".85"/><text x="15" y="13.5" font-size="10" text-anchor="middle" fill="#F3E3C0">古书</text><text x="15" y="25" font-size="10" text-anchor="middle" fill="#F3E3C0">一页</text></g>
+</g></svg>`;
+};
+// 先秦两汉的书用竹简，之后的用线装书封面
+const guxueCover = o => { const info = GX_BOOKS[o.name] || {}; return /(上古|西周|春秋|战国|先秦|秦|汉)/.test(info.era || "") ? bambooArt({ ...o, no: info.no }) : guxueArt(o); };
 const bookName = t => { const m = String(t).match(/《([^》]+)》/); return m ? m[1] : ""; };
 const bookHook = t => { const s = String(t).replace(/^.*?《[^》]+》[：:]\s*/, ""); return s === String(t) ? "" : s; };
 
@@ -139,7 +176,7 @@ for (const p of posts) {
  `<div class="main"><div class="col"><article class="box">
 <div class="meta"><a href="index.html">首页</a> › <a href="${p.cat}.html">${catName(p.cat)}</a></div>
 <h1>${esc(p.title)}</h1><div class="meta">${cn(p.date)} · 编辑：${esc(cfg.brand)}编辑部</div>
-${p.cat === "guxue" && bookName(p.title) ? guxueArt({ name: bookName(p.title), hook: bookHook(p.title) }) : ""}
+${p.cat === "guxue" && bookName(p.title) ? guxueCover({ name: bookName(p.title), hook: bookHook(p.title) }) : ""}
 <p class="lead">${esc(p.lead)}</p>
 ${p.points ? `<div class="pts"><strong>要点</strong><ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
 <div class="body">${p.body.map(x => `<p>${esc(x)}</p>`).join("")}</div>
