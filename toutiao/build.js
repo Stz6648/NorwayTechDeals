@@ -56,48 +56,60 @@ function page(file, title, desc, body, opt = {}) {
  fs.writeFileSync(path.join(out, file), html);
 }
 
-// 古书一页：自动生成古色古香的题图（自绘 SVG：宣纸底、水墨远山、松树、持卷古人、竖排书名、朱红印章）
-const guxueArt = (name, sub) => {
- const ch = [...name], n = ch.length, vertical = n <= 8;
- const step = Math.min(52, 220 / n), fs = Math.min(46, step * 0.88), y0 = 150 - (n - 1) * step / 2 + fs * 0.35;
- const title = vertical ? ch.map((c, i) => `<text x="660" y="${(y0 + i * step).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="#2A2420">${esc(c)}</text>`).join("")
-  : `<text x="600" y="150" font-size="36" text-anchor="middle" fill="#2A2420">${esc(name)}</text>`;
- const sc = [...sub], ss = 21, sy0 = 150 - (sc.length - 1) * ss / 2 + 7;
- const subT = vertical ? sc.map((c, i) => `<text x="598" y="${(sy0 + i * ss).toFixed(1)}" font-size="18" text-anchor="middle" fill="#6B5A44">${esc(c)}</text>`).join("")
-  : `<text x="600" y="190" font-size="18" text-anchor="middle" fill="#6B5A44">${esc(sub)}</text>`;
- return `<svg viewBox="0 0 800 300" role="img" aria-label="${esc(sub)} ${esc(name)}" style="display:block;width:100%;height:auto;margin:10px 0 18px" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="pz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6EEDC"/><stop offset="1" stop-color="#EBDDBF"/></linearGradient></defs>
-<rect width="800" height="300" fill="url(#pz)"/><rect x="10" y="10" width="780" height="280" fill="none" stroke="#B89B6A" stroke-width="2"/><rect x="17" y="17" width="766" height="266" fill="none" stroke="#B89B6A" stroke-width=".8"/>
-<circle cx="150" cy="92" r="38" fill="#B3122A" opacity=".18"/>
-<path d="M17 230 C90 170 140 150 205 190 C250 140 300 110 360 170 C400 135 450 150 490 195 C515 225 535 260 555 283 L17 283Z" fill="#3B3530" opacity=".13"/>
-<path d="M17 255 C80 215 130 205 190 235 C240 200 300 185 350 225 C395 205 435 215 470 240 C490 255 505 270 520 283 L17 283Z" fill="#3B3530" opacity=".22"/>
-<!-- 松树 -->
-<g transform="translate(462,283)" fill="#3B3530">
-<path d="M-3 0 C0 -22 -6 -44 2 -66 C6 -78 4 -90 10 -104 L14 -103 C9 -89 11 -77 7 -64 C1 -44 7 -22 5 0Z" opacity=".8"/>
-<path d="M6 -78 C16 -84 26 -86 36 -84 M4 -58 C-6 -64 -16 -66 -26 -64 M9 -98 C0 -104 -10 -106 -18 -104" stroke="#3B3530" stroke-width="2.2" fill="none" opacity=".75"/>
-<g opacity=".72"><ellipse cx="12" cy="-106" rx="22" ry="6"/><ellipse cx="-16" cy="-106" rx="16" ry="5"/><ellipse cx="38" cy="-87" rx="22" ry="6"/><ellipse cx="18" cy="-90" rx="12" ry="5"/><ellipse cx="-28" cy="-67" rx="20" ry="5.5"/><ellipse cx="-8" cy="-70" rx="10" ry="4"/></g>
-<g opacity=".35"><ellipse cx="14" cy="-110" rx="15" ry="3.5"/><ellipse cx="40" cy="-91" rx="15" ry="3.5"/><ellipse cx="-26" cy="-71" rx="13" ry="3.5"/></g>
+// 古书一页：自动生成封面式题图（自绘 SVG）。深色底+金色大书名+钩子标题条+远山、松树、持卷古人+朱红印章，按书的类别换配色
+const GX_THEMES = {
+ "蒙学": ["#0F3D3A", "#072221"], "四书五经": ["#5A1616", "#2A0909"], "诸子百家": ["#1D2747", "#0C1126"],
+ "史书": ["#45291A", "#1F120A"], "诗文与文学": ["#123A4A", "#071C25"], "古典小说": ["#3A1F48", "#1A0C22"],
+ "家训与处世": ["#33391F", "#171A0C"], "科技、地理与杂著": ["#16304A", "#08162A"], "补充": ["#2E2E33", "#141417"]
+};
+const GX_BOOKS = (() => { const m = {}; let sec = "补充"; try { for (const l of fs.readFileSync(path.join(__dirname, "guxue-booklist.md"), "utf8").split("\n")) { const h = l.match(/^##\s*[一二三四五六七八九十]+、(.+)$/); if (h) sec = h[1].trim(); const b = l.match(/^(\d+)\.\s*([^｜|]+)[｜|]/); if (b) m[b[2].trim()] = { sec, no: +b[1] }; } } catch (e) {} return m; })();
+let GX_N = 0;
+const guxueArt = ({ name, hook = "", label = "古书一页", sec }) => {
+ const u = ++GX_N;
+ const info = GX_BOOKS[name] || {}; const [c1, c2] = GX_THEMES[sec || info.sec] || GX_THEMES["补充"];
+ const gold = "#F2C14E", cream = "#F3E6C8";
+ const ch = [...name], n = ch.length, vertical = n <= 6;
+ const step = Math.min(78, 250 / n), fs = Math.min(72, step * 0.92), y0 = 175 - (n - 1) * step / 2 + fs * 0.36;
+ const title = vertical ? ch.map((c, i) => `<text x="672" y="${(y0 + i * step).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="middle" fill="${gold}" stroke="#1A0E05" stroke-width="2" paint-order="stroke" font-weight="700">${esc(c)}</text>`).join("")
+  : `<text x="600" y="190" font-size="${Math.min(64, 420 / n).toFixed(1)}" text-anchor="middle" fill="${gold}" stroke="#1A0E05" stroke-width="2" paint-order="stroke" font-weight="700">${esc(name)}</text>`;
+ const hk = [...hook].length, hfs = hk ? Math.min(34, 700 / hk) : 0;
+ const hookBar = hk ? `<rect x="0" y="338" width="800" height="62" fill="#B3122A"/><rect x="0" y="338" width="800" height="3" fill="${gold}"/><text x="400" y="${(369 + hfs * 0.36).toFixed(1)}" font-size="${hfs.toFixed(1)}" text-anchor="middle" fill="#FFF3C4" font-weight="900" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">${esc(hook)}</text>` : "";
+ const H = hk ? 400 : 340;
+ return `<svg viewBox="0 0 800 ${H}" role="img" aria-label="${esc(label)}：${esc(name)}${hook ? "，" + esc(hook) : ""}" style="display:block;width:100%;height:auto;margin:10px 0 18px;border-radius:4px" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gb${u}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient><radialGradient id="gs${u}"><stop offset="0" stop-color="${gold}" stop-opacity=".95"/><stop offset=".55" stop-color="${gold}" stop-opacity=".55"/><stop offset="1" stop-color="${gold}" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="${H}" fill="url(#gb${u})"/>
+<circle cx="170" cy="110" r="95" fill="url(#gs${u})" opacity=".55"/><circle cx="170" cy="110" r="46" fill="${gold}" opacity=".9"/>
+<path d="M0 250 C80 180 140 160 215 205 C260 150 320 120 380 185 C420 150 470 165 515 215 C545 250 560 300 575 338 L0 338Z" fill="${cream}" opacity=".10"/>
+<path d="M0 285 C80 240 135 230 200 262 C255 225 320 210 370 252 C415 230 455 240 495 270 C515 290 530 315 540 338 L0 338Z" fill="${cream}" opacity=".18"/>
+<path d="M70 280 q12 -16 24 0 M275 258 q14 -18 28 0" stroke="${cream}" stroke-width="1.8" fill="none" opacity=".4"/>
+<g transform="translate(415,338) scale(1.35)" fill="#0B0604">
+<path d="M-3 0 C0 -22 -6 -44 2 -66 C6 -78 4 -90 10 -104 L14 -103 C9 -89 11 -77 7 -64 C1 -44 7 -22 5 0Z" opacity=".85"/>
+<path d="M6 -78 C16 -84 26 -86 36 -84 M4 -58 C-6 -64 -16 -66 -26 -64 M9 -98 C0 -104 -10 -106 -18 -104" stroke="#0B0604" stroke-width="2.2" fill="none" opacity=".8"/>
+<g opacity=".8"><ellipse cx="12" cy="-106" rx="22" ry="6"/><ellipse cx="-16" cy="-106" rx="16" ry="5"/><ellipse cx="38" cy="-87" rx="22" ry="6"/><ellipse cx="18" cy="-90" rx="12" ry="5"/><ellipse cx="-28" cy="-67" rx="20" ry="5.5"/><ellipse cx="-8" cy="-70" rx="10" ry="4"/></g>
 </g>
-<!-- 石头 -->
-<path d="M488 283 C490 266 500 258 515 257 C530 256 545 262 552 272 C556 278 557 281 558 283Z" fill="#3B3530" opacity=".55"/>
-<!-- 古人：长袍书生，手持书卷，面向远山 -->
-<g transform="translate(522,258)">
-<path d="M-4 -47 C-9 -34 -13 -16 -17 0 L15 0 C12 -14 9 -32 5 -47Z" fill="#2A2420" opacity=".85"/>
-<path d="M-4 -44 C-12 -38 -19 -30 -21 -24 C-18 -22 -13 -24 -9 -27 C-6 -30 -3 -34 -1 -38Z" fill="#2A2420" opacity=".85"/>
-<rect x="-31" y="-31" width="14" height="5" rx="2" fill="#F6EEDC" stroke="#2A2420" stroke-width="1" transform="rotate(-18 -24 -28)"/>
-<path d="M5 -44 C11 -36 14 -26 18 -16 C14 -17 11 -20 8 -25Z" fill="#2A2420" opacity=".75"/>
-<path d="M-3 -30 C-1 -22 0 -12 -1 0 M3 -28 C6 -18 7 -8 8 0" stroke="#F6EEDC" stroke-width=".7" fill="none" opacity=".35"/>
-<circle cx="0" cy="-53" r="5.5" fill="#2A2420" opacity=".9"/>
-<path d="M-3 -58 L3 -58 L2 -63 L-2 -63Z" fill="#2A2420"/>
-<path d="M3 -60 C10 -58 14 -54 17 -49" stroke="#2A2420" stroke-width="1" fill="none" opacity=".7"/>
+<path d="M455 338 C458 316 472 304 492 302 C514 300 536 308 548 322 C553 329 556 334 558 338Z" fill="#0B0604" opacity=".7"/>
+<g transform="translate(506,304) scale(1.6)">
+<path d="M-4 -47 C-9 -34 -13 -16 -17 0 L15 0 C12 -14 9 -32 5 -47Z" fill="#C23B2E"/>
+<path d="M-4 -47 C-9 -34 -13 -16 -17 0 L-12 0 C-9 -16 -6 -32 -1 -46Z" fill="#8E2219"/>
+<path d="M-6 -30 L8 -30" stroke="${gold}" stroke-width="2.2"/>
+<path d="M-4 -44 C-12 -38 -19 -30 -21 -24 C-18 -22 -13 -24 -9 -27 C-6 -30 -3 -34 -1 -38Z" fill="#A82E23"/>
+<rect x="-31" y="-31" width="14" height="5" rx="2" fill="${cream}" stroke="#5A3A12" stroke-width="1" transform="rotate(-18 -24 -28)"/>
+<path d="M5 -44 C11 -36 14 -26 18 -16 C14 -17 11 -20 8 -25Z" fill="#8E2219"/>
+<circle cx="0" cy="-53" r="5.5" fill="#F0D2B0"/>
+<path d="M-5 -55 C-4 -60 4 -60 5 -55 C3 -57 -3 -57 -5 -55Z" fill="#1A0E05"/>
+<path d="M-3 -58 L3 -58 L2 -64 L-2 -64Z" fill="#1A0E05"/>
+<path d="M3 -61 C10 -59 14 -55 17 -50" stroke="#1A0E05" stroke-width="1" fill="none"/>
 </g>
-<path d="M60 248 q10 -14 20 0 M250 232 q12 -16 24 0" stroke="#3B3530" stroke-width="1.5" fill="none" opacity=".35"/>
-<g font-family="'STKaiti','KaiTi','Kaiti SC','Kaiti TC','BiauKai','Noto Serif SC','Songti SC',serif">${title}${subT}
-<g transform="translate(705,212)"><rect width="56" height="56" rx="4" fill="#B3122A"/><rect x="4" y="4" width="48" height="48" rx="2" fill="none" stroke="#F6EEDC" stroke-width="1.5"/>
-<text x="28" y="25" font-size="17" text-anchor="middle" fill="#F6EEDC">古书</text><text x="28" y="45" font-size="17" text-anchor="middle" fill="#F6EEDC">一页</text></g>
+${hookBar}
+<text x="28" y="40" font-size="17" fill="${cream}" opacity=".9" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" letter-spacing="2">${esc(label)}${info.no ? " · 第" + info.no + "部" : ""}</text>
+<rect x="12" y="12" width="776" height="${H - 24}" fill="none" stroke="${gold}" stroke-width="1.2" opacity=".55"/>
+<g font-family="'STKaiti','KaiTi','Kaiti SC','Kaiti TC','BiauKai','Noto Serif SC','Songti SC',serif">${title}
+<g transform="translate(722,${vertical ? 262 : 230})"><rect width="50" height="50" rx="4" fill="#B3122A" stroke="${gold}" stroke-width="1"/><rect x="4" y="4" width="42" height="42" rx="2" fill="none" stroke="#F6EEDC" stroke-width="1.3"/>
+<text x="25" y="22" font-size="15" text-anchor="middle" fill="#F6EEDC">古书</text><text x="25" y="40" font-size="15" text-anchor="middle" fill="#F6EEDC">一页</text></g>
 </g></svg>`;
 };
 const bookName = t => { const m = String(t).match(/《([^》]+)》/); return m ? m[1] : ""; };
+const bookHook = t => { const s = String(t).replace(/^.*?《[^》]+》[：:]\s*/, ""); return s === String(t) ? "" : s; };
 
 const link = p => `${p.slug}.html`;
 const item = p => `<div class="item"><a href="${link(p)}"><h3>${esc(p.title)}</h3></a><p>${esc(p.lead)}</p><div class="meta">${catName(p.cat)} · ${cn(p.date)}</div></div>`;
@@ -127,7 +139,7 @@ page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政�
 for (const [id, n] of CATS) {
  const ps = posts.filter(p => p.cat === id);
  page(id + ".html", n, `挪威头条「${n}」栏目：用中文读懂挪威的${n}新闻。`,
- `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt("古书一页", "每天浓缩一部经典") : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0 });
+ `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古书一页", hook: "每天浓缩一部经典", label: cfg.brand, sec: "四书五经" }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0 });
 }
 
 // 文章页
@@ -137,7 +149,7 @@ for (const p of posts) {
  `<div class="main"><div class="col"><article class="box">
 <div class="meta"><a href="index.html">首页</a> › <a href="${p.cat}.html">${catName(p.cat)}</a></div>
 <h1>${esc(p.title)}</h1><div class="meta">${cn(p.date)} · 编辑：${esc(cfg.brand)}编辑部</div>
-${p.cat === "guxue" && bookName(p.title) ? guxueArt(bookName(p.title), "古书一页") : ""}
+${p.cat === "guxue" && bookName(p.title) ? guxueArt({ name: bookName(p.title), hook: bookHook(p.title) }) : ""}
 <p class="lead">${esc(p.lead)}</p>
 ${p.points ? `<div class="pts"><strong>要点</strong><ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
 <div class="body">${p.body.map(x => `<p>${esc(x)}</p>`).join("")}</div>
