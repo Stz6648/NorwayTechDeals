@@ -2,6 +2,104 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ slug: "icy-roads-weather-outlook-weekend-dec-2026",
+ cat: "shenghuo",
+ date: "2026-12-09",
+ title: "今天多地路滑出事故，周末天气转晴：Østlandet、Midt-Norge和Nordland迎来干冷好天",
+ lead: "降雪让周三的路面很滑，气象部门提醒开车注意安全。好消息是，从周五起中部和北部转晴，Østlandet周末到周一也以晴和干燥为主。",
+ points: [
+  "周三因降雪多地路面湿滑，道路交通信息中心提醒司机做好防护措施",
+  "从周五起，Midt-Norge和Nordland在连日雨夹雪之后迎来晴朗冬日",
+  "Østlandet周末到周一以晴天、干燥为主；Vestlandet和Sørlandet周日又有雨夹雪或雪",
+  "Troms和Finnmark处于极夜，最冷处可到零下20度"
+ ],
+ body: [
+  "今天的路况：据The Local当天上午的新闻汇总，气象人员提醒周三因降雪行车困难，道路交通信息中心（Vegtrafikksentralen）也对媒体表示司机要多加小心。挪威语里“glatte veier”就是“路面很滑”，看到这个词就要放慢车速、拉开车距。",
+  "周末天气：NTB周三下午的报道引用挪威气象研究所（Meteorologisk institutt）气象员Unni Nilssen的说法，从周五开始，Midt-Norge和Nordland在几天雨夹雪和降雪之后会迎来阳光和不错的冬季天气，Trøndelag和Nordland降水很少。她还提到，即使太阳没有真正升起，Nordland南边天空也可能出现漂亮的红色。",
+  "Østlandet：最近的降雪之后，从周末到周一转为晴天和干燥天气。气温大多仍在零度以下，尤其是地势较高的地方，雪可能会融化一点。",
+  "Vestlandet和Sørlandet：Sørlandet到周末前以晴天为主，气温0到4度，周日转为雪和雨夹雪；Vestlandet周日也会再次出现雨夹雪和雪。",
+  "北部和Svalbard：Troms和Finnmark已进入极夜，每天只有一两个小时的天光，云量多变，气温在零下10度到0度之间，最冷的地方可到零下20度。Svalbard多云并有阵雪。",
+  "实用提醒：路面结冰时，步行也要注意防滑，可以考虑给鞋子加防滑钉（brodder）；开车前查看Statens vegvesen的路况信息（vegvesen.no/trafikk）。具体天气以yr.no和气象研究所的最新预报为准。"
+ ],
+ sources: [
+  ["Adressa（NTB）：Sol og vintervær i vente – kan gi vakker himmel i nord", "https://www.adressa.no/nyheter/innenriks/i/dJlWJJ/sol-og-vintervaer-i-vente-kan-gi-vakker-himmel-i-nord"],
+  ["The Local：Today in Norway, Wednesday", "https://www.thelocal.no/20261209/today-in-norway-a-roundup-of-the-latest-news-on-wednesday-267"]
+ ]
+},
+{
+ slug: "eu-return-regulation-consultation-norway",
+ cat: "yimin",
+ date: "2026-12-09",
+ title: "挪威开始落实欧盟遣返条例：司法部提出修改移民法，扩大年龄评估，征求意见到1月12日",
+ lead: "挪威司法和公共安全部12月8日就修改《移民法》（utlendingsloven）启动公开征求意见，目的是把欧盟新通过的遣返条例（returforordningen）落实到挪威法律中。",
+ points: [
+  "征求意见于12月8日启动，截止日期是2027年1月12日",
+  "提议之一：对需要离开申根/欧盟区域的人，扩大年龄评估的使用范围",
+  "改动计划分两个阶段落实",
+  "主要涉及被要求离境的人，持有合法居留的人不在这次修改的核心范围内"
+ ],
+ body: [
+  "发生了什么：据The Local 12月9日的新闻汇总，挪威司法和公共安全部（Justis- og beredskapsdepartementet）周二（12月8日）公布了一份修改《移民法》的征求意见稿，用来在挪威落实欧盟的遣返条例。挪威不是欧盟成员，但作为申根国家，需要跟进申根相关的欧盟规则。",
+  "欧盟这边：报道说，欧盟在10月7日通过了这项遣返条例。条例的核心是统一和加快对没有合法居留权的人的遣返程序。",
+  "挪威打算怎么改：报道提到的一项具体提议，是扩大对需要离开申根/欧盟区域人员的年龄评估。年龄评估通常用于判断当事人是否未成年，这会影响其适用的程序。修改将分两个阶段落实，这次征求意见针对的是第一部分。",
+  "时间表：征求意见截止到2027年1月12日。之后政府会整理意见、向议会提交法案，具体生效时间以官方公布为准。",
+  "和普通华人有什么关系：这次修改针对的是被要求离境、没有合法居留的人。持有有效工作、学习或家庭团聚居留的人，日常生活不会因此直接改变。但如果居留申请被拒、正在上诉，或居留即将到期，建议密切关注UDI和政府网站的后续规定。",
+  "需要说明：本文根据媒体对政府新闻稿的报道整理，具体条文和细节以政府征求意见文件为准。"
+ ],
+ sources: [
+  ["The Local：Today in Norway, Wednesday（含政府新闻稿链接）", "https://www.thelocal.no/20261209/today-in-norway-a-roundup-of-the-latest-news-on-wednesday-267"],
+  ["挪威政府：Høring om gjennomføring av returforordningen i norsk rett", "https://www.regjeringen.no/no/aktuelt/horing-om-gjennomforing-av-returforordningen-i-norsk-rett/id3196468/"]
+ ]
+},
+{
+ slug: "cruise-fee-50-kr-from-2027",
+ cat: "jingji",
+ date: "2026-12-09",
+ title: "明年起旅游热点可收邮轮费：每名乘客每24小时50 kr，比原方案减半",
+ lead: "挪威贸易和工业部12月4日宣布，旅游压力特别大的市可以从2027年1月1日起向邮轮乘客收费，标准是每人每开始一个24小时收50 kr。",
+ points: [
+  "收费标准：每名乘客每个开始的24小时50 kr，是征求意见时提议金额的一半",
+  "规定2027年1月1日生效；想从2027年开始收费的市，要在2027年1月31日前把收入使用计划交给贸易和工业部",
+  "Kystruten（Hurtigruten）和挪威与外国之间的固定航线渡轮不收",
+  "钱只能用于厕所、步道、垃圾处理等旅游相关公共设施"
+ ],
+ body: [
+  "原消息：挪威贸易和工业部（Nærings- og fiskeridepartementet）12月4日通过NTB发布新闻稿，宣布《邮轮费规定》（cruiseavgiftsforskriften）已经确定。这是近期公布、明年1月1日起生效的新安排。",
+  "怎么收：邮轮停靠在某个市的港口、或在该市让乘客上岸时，按每名乘客每个开始的24小时收50 kr。行业媒体Cruise Industry News报道说，成人和儿童都要收，不管乘客是否下船。最初征求意见时提议的金额是现在的两倍。",
+  "什么算邮轮：新闻稿定义为长度超过100米、执行至少24小时游览行程的客船。固定航线的客船不算，比如Kystruten（Hurtigruten）以及挪威和外国之间的固定航线渡轮。",
+  "哪些地方会收：规定针对旅游压力特别大的市，新闻稿没有列出具体名单。每个市要先提交收入使用计划，经贸易和工业部批准后才能开始收费，计划还要让当地受影响的企业参与。想从2027年就收费的市，必须在2027年1月31日前提交计划。",
+  "钱用在哪里：只能用于和旅游相关的公共设施和服务，例如公共厕所、步道建设、垃圾处理，以及自然和文化环境、基础设施等。由市政府负责收费，也可以在一定条件下委托港口代收；船东、运营方和代理共同承担付款责任。",
+  "相关背景：另一项“过夜税”（overnattingsavgift）也将从2027年起允许各市征收。在旅游业、港口或餐饮行业工作的读者可以留意所在市的决定。具体哪些市收费、何时开始，以官方公布为准。本文不构成投资建议。"
+ ],
+ sources: [
+  ["挪威贸易和工业部（NTB新闻稿）：Kommunene kan innføre cruiseavgift", "https://kommunikasjon.ntb.no/pressemelding/19165554/kommunene-kan-innfore-cruiseavgift?publisherId=14943704"],
+  ["Cruise Industry News：Norway Approves Cruise Tax", "https://cruiseindustrynews.com/cruise-news/2026/12/norway-approves-cruise-tax/"]
+ ]
+},
+{
+ slug: "northeast-passage-record-traffic-russian-oil",
+ cat: "yaowen",
+ date: "2026-12-09",
+ title: "运俄罗斯石油去亚洲，北方海航线今年船只创纪录：175艘，货运量翻倍超过600万吨",
+ lead: "经过挪威北部沿海、穿越北极的北方海航线（Nordøstpassasjen）今年航运量创下纪录。挪威北方物流研究中心说，主要原因是往东开的油轮增多。",
+ points: [
+  "今年通过北方海航线的船只从103艘增加到175艘",
+  "货运量超过600万吨，是去年的两倍",
+  "亚洲国家购买更多俄罗斯石油和液化天然气，西方国家则在减少对俄能源依赖",
+  "所谓“影子船队”的旧船也沿挪威海岸航行，挪威专家担心环境风险"
+ ],
+ body: [
+  "发生了什么：NTB周三上午援引NRK的报道说，今年航行北方海航线的船只数量从103艘增加到175艘。数据来自挪威北方物流研究中心（Senter for nordområdelogistikk），负责人是Kjell Stokvik。",
+  "为什么增加：报道说，往东开的油轮是主要推动力。随着西方国家减少对俄罗斯能源的依赖，亚洲国家买入了更多俄罗斯石油和液化天然气（LNG）。经过这条航线的货物超过600万吨，是去年的两倍。",
+  "这条航线的意义：北方海航线是西欧到亚洲最短的海路。气温升高让这条航线无冰的时间变长，俄罗斯计划实现全年通航，正在建造新的破冰船和能破冰的LNG运输船。报道配图说明提到，破冰船Leningrad在12月初下水。",
+  "和挪威的关系：报道提到，为绕开西方制裁而运营的“影子船队”船只常常船龄老、维护差，也会沿挪威海岸航行。Stokvik认为这是很大的环境隐患。",
+  "需要说明：报道没有给出各国具体买了多少，本文也不对相关国家的政策作评论。后续数据以研究中心和官方发布为准。"
+ ],
+ sources: [
+  ["Adressa（NTB）：Frakt av russisk olje fører til rekordtrafikk gjennom Nordøstpassasjen", "https://www.adressa.no/nyheter/innenriks/i/9BOwGW/frakt-av-russisk-olje-foerer-til-rekordtrafikk-gjennom-nordoestpassasjen"]
+ ]
+},
+{
  slug: "eu-strategic-status-fensfeltet-vianodes",
  cat: "jingji",
  date: "2026-12-09",
