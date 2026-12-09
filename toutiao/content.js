@@ -2,6 +2,100 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ slug: "snow-warning-trondelag-dec-9-10-2026",
+ cat: "jiaotong",
+ date: "2026-12-09",
+ title: "今晚到明早Trøndelag大雪黄色预警：一天可能下25–35厘米，航班和公交或延误",
+ lead: "气象研究所对Trøndelag和Møre og Romsdal北部发布降雪黄色预警，时间是周三晚上到周四。明早要开车、坐车或从Værnes出发的人，最好提前查看路况和航班。",
+ points: [
+  "预警范围：Trøndelag和Møre og Romsdal北部，海拔200米以上地区，山区局部更多",
+  "时间：12月9日（周三）晚上到12月10日（周四）早上，低地间歇降雪",
+  "一天内可能积雪25–35厘米，预警提示航空和公共交通可能延误",
+  "周五起中部转晴，此前报道的周末好天气不变，具体以yr.no为准"
+ ],
+ body: [
+  "发生了什么：据NTB 12月8日下午的报道（Adresseavisen转载），挪威气象研究所（Meteorologisk institutt）对Trøndelag和Nordvestlandet部分地区发布了降雪黄色预警（gult farevarsel），一天之内可能下25到35厘米的雪。",
+  "范围和时间：预警覆盖Trøndelag和Møre og Romsdal北部，主要针对海拔200米以上的地方，山区局部雪量可能更大。降雪从周三晚上开始，持续到周四早上，低地也会间歇下雪。",
+  "对出行的影响：预警文本明确提到，航空和公共交通可能出现延误。明早从Trondheim Værnes出发的旅客，建议出门前在Avinor网站或航空公司App查看航班状态；开车的人留意Statens vegvesen的路况（vegvesen.no/trafikk），山路可能需要跟车队通过或临时关闭。",
+  "另外，Trøndelag部分地区周三白天还有一个结冰黄色预警：天气转暖、降水落在冰冷地面上容易冻成冰。周三白天这一预警已到期，但夜里再降温时路面仍可能湿滑。",
+  "后面几天：本站今天下午报道过，从周五起Midt-Norge和Nordland会转为晴朗干冷的冬季天气。今晚这场雪是转晴前的最后一轮，最新预报请以yr.no和气象研究所为准。"
+ ],
+ sources: [
+  ["Adresseavisen（NTB）：Store snømengder på vei til Midt-Norge", "https://www.adressa.no/nyheter/innenriks/i/9BO4Ol/store-snoemengder-paa-vei-til-midt-norge"]
+ ]
+},
+{
+ slug: "nobel-peace-prize-ceremony-december-10-2026",
+ cat: "yaowen",
+ date: "2026-12-09",
+ title: "最新进展：诺贝尔和平奖明天下午1点颁奖，委员会主席被撤换引发关注",
+ lead: "Navi Pillay已抵达Oslo，颁奖典礼12月10日（周四）13点举行，晚上有火炬游行。新进展是：现任委员会主席Jørgen Watne Frydnes被换下，委员会明年1月要重新选主席。",
+ points: [
+  "周四上午诺贝尔和平中心外有活动，13点颁奖典礼，之后火炬游行从和平中心走到Grand Hotel",
+  "据NewsInEnglish，Frydnes是和平奖125年来首位在任期中被换下的委员会主席，新成员1月1日上任",
+  "以色列驻Oslo使馆和基督教人民党（KrF）部分人士表示不出席典礼",
+  "周五（12月11日）Pillay访问议会，并与首相Støre和议长Gharahkhani会面"
+ ],
+ body: [
+  "本站12月8日已报道Pillay抵达Oslo。今晚的新消息主要有两条：明天的具体日程，以及诺贝尔委员会的人事变动。",
+  "颁奖日程：据NewsInEnglish 12月9日报道，周四上午诺贝尔和平中心（Nobels Fredssenter）外有活动，13点举行颁奖典礼，之后是从和平中心到Grand Hotel的火炬游行，晚上是诺贝尔晚宴。85岁的Pillay周三下午已在Grand Hotel举行记者会。",
+  "委员会变动：同一报道说，现任委员会主席Jørgen Watne Frydnes这次没有获得续任，这是和平奖125年来首次出现在任主席被换下的情况。接替他的是一位地方牧师兼社会活动人士，1月1日上任，委员会将在1月重新选出主席。挪威诺贝尔委员会成员由议会任命。",
+  "抵制与争议：以色列驻Oslo使馆和基督教人民党（KrF）部分成员表示将不出席周四的典礼。Pillay本人也对挪威的武器出口管制提出了批评。挪威头条只整理各方公开表态，不作评价。",
+  "周五安排：Pillay周五（12月11日）访问议会，并与首相Jonas Gahr Støre、议长Masud Gharahkhani会面；当天和平中心有新展览开幕，Oslo大学礼堂（Aula）还有纪念125周年的和平奖论坛。",
+  "出行提醒：颁奖日Oslo市中心Rådhusplassen、Karl Johans gate一带通常会有安保和人流，晚上火炬游行时段附近交通可能受影响。具体封路和改线以警方和Ruter通知为准。"
+ ],
+ sources: [
+  ["NewsInEnglish：Nobel Days off to a noble start, for both winner and committee", "https://www.newsinenglish.no/2026/12/09/nobel-days-off-to-a-noble-start-for-both-winner-and-committee/"],
+  ["Adresseavisen（NTB）：Dette skjer i dag（12月9日）", "https://www.adressa.no/nyheter/innenriks/i/9BO1ww/dette-skjer-i-dag"]
+ ]
+},
+{
+ slug: "fed-rate-hike-december-2026-norway",
+ cat: "jingji",
+ date: "2026-12-09",
+ title: "美联储今晚加息0.25个百分点，暗示明年还要加；挪威央行12月17日公布利率决定",
+ lead: "美国联邦储备委员会在挪威时间周三晚上宣布加息四分之一个百分点，关键利率升到约4.1%。对在挪威的人来说，下一个要看的是一周后挪威央行的决定。",
+ points: [
+  "美联储一致决定加息0.25个百分点，关键利率约4.1%，主席为Kevin Warsh",
+  "原因：10月核心PCE通胀升到3.3%，为三年来最高",
+  "委员们预测明年底利率约4.6%，意味着明年至少再加两次",
+  "挪威央行（Norges Bank）12月17日公布利率决定，目前政策利率为4.5%"
+ ],
+ body: [
+  "发生了什么：据美联社12月9日报道，美联储在挪威时间周三晚上20点宣布加息0.25个百分点，把关键利率提高到约4.1%，投票结果一致。这是现任主席Kevin Warsh主持下的决定，他在半小时后举行了记者会。",
+  "为什么加息：报道说，剔除食品和能源的核心PCE通胀在10月升到3.3%，是三年来最高水平。美联储声明说通胀仍然偏高。",
+  "接下来：19名委员的预测显示，明年底关键利率约为4.6%，也就是明年至少还要加息两次。其中8人预计明年至少加三次，9人预计加两次，1人预计降息两次。",
+  "和挪威有什么关系：美国利率变化会影响美元和挪威货币的汇率，也会影响全球市场利率，但挪威的房贷利率主要跟着挪威央行的政策利率走。本站此前报道过，挪威央行将在12月17日公布本年最后一次利率决定，目前政策利率是4.5%。结果如何以央行公布为准，本站不作预测。",
+  "本文只整理公开信息，不构成投资建议。"
+ ],
+ sources: [
+  ["WECT（AP）：Federal Reserve lifts key interest rate, signals more hikes to come", "https://www.wect.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/"]
+ ]
+},
+{
+ slug: "andoya-spaceport-state-zoning-plan",
+ cat: "yaowen",
+ date: "2026-12-09",
+ title: "政府接手Andøya Spaceport规划：用国家规划建新发射台，渔民关切将一并考虑",
+ lead: "政府决定，Nordland的Andøya Spaceport扩建由国家直接做区划规划（statlig reguleringsplan），不再由财政吃紧的Andøy kommune承担。",
+ points: [
+  "政府12月9日公布：Andøya Spaceport的规划改为国家规划，主管部门是地方与区域发展部",
+  "规划为新发射台和发射场进一步发展铺路，Forsvarsbygg负责具体规划工作",
+  "地方与区域发展大臣Bjørnar Skjæran说，这对挪威航天、国防和欧洲安全有战略意义",
+  "每年约30次火箭发射，发射时附近海域要封闭，渔业受影响"
+ ],
+ body: [
+  "发生了什么：据Byggeindustrien和Kyst og Fjord 12月9日报道，政府决定把Andøya Spaceport的区划规划改为国家规划。规划机关是地方与区域发展部（Kommunal- og distriktsdepartementet），具体规划工作由Forsvarsbygg负责，目的是让发射场能建新的火箭发射台并继续发展。",
+  "为什么由国家接手：地方与区域发展大臣Bjørnar Skjæran（工党）表示，Andøya的航天活动对挪威航天、国防和欧洲安全都有战略意义。Kyst og Fjord的报道指出，Andøy kommune财政压力很大，曾多次请求国家帮忙，认为自己无法单独承担这个项目。根据规划与建筑法（plan- og bygningsloven），涉及重要国家利益时，国家可以接手规划。",
+  "渔民的担心：发射场每年约有30次火箭发射，发射前后附近海域要封闭，警方曾临时封闭部分海域，渔场因此受影响。挪威渔民协会（Norges Fiskarlag）、Andøya当地渔民组织和Andøya Space此前都要求政府出面。Skjæran表示，当局会和包括渔民在内的各方认真合作，并希望规划完成后其他行业也能发展。",
+  "还不清楚的：报道没有给出规划完成时间和费用，以政府后续公布为准。"
+ ],
+ sources: [
+  ["Kyst og Fjord：Staten tar over ansvaret på Andøya", "https://www.kystogfjord.no/nyheter/n/WmOM9Q/staten-tar-over-ansvaret-paa-andoeya"],
+  ["Byggeindustrien：Gjennomfører planarbeid for romhavn som statlig reguleringsplan", "https://www.bygg.no/nord-norge-nordland/gjennomforer-planarbeid-for-romhavn-som-statlig-reguleringsplan/2981091"]
+ ]
+},
+{
  slug: "icy-roads-weather-outlook-weekend-dec-2026",
  cat: "shenghuo",
  date: "2026-12-09",
