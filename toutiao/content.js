@@ -2,6 +2,99 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ slug: "avalanche-orange-warning-midt-norge-dec-10-11-2026",
+ cat: "jiaotong",
+ date: "2026-12-10",
+ title: "雪崩橙色预警持续到周五：Trollheimen、Romsdal、Sunnmøre和Indre Fjordane别进山坡地形",
+ lead: "挪威水资源与能源局（NVE）对Midt-Norge和Vestlandet北部四个地区发布雪崩橙色预警，危险等级3级，周四和周五风险都较高。周末打算去这些山区滑雪、徒步或开山路的要特别注意。",
+ points: [
+  "预警地区：Trollheimen、Romsdal、Sunnmøre、Indre Fjordane，橙色预警、危险等级3级（betydelig）",
+  "原因：西风和西北风带来大量阵雪，山上大风把雪吹成厚雪板，堆在背风坡，可能自然崩落",
+  "据预警内容，雪崩规模可能大到能埋住一辆车或毁掉小房子；Indre Fjordane的雪崩可能埋人致死",
+  "NVE的建议很简单：避开雪崩地形（unngå skredterreng），出发前查 varsom.no"
+ ],
+ body: [
+  "发生了什么：据NTB 12月10日早上的报道（Adresseavisen、Møre-Nytt转载），NVE说Midt-Norge多地周四和周五雪崩危险明显，并对Trollheimen、Romsdal、Sunnmøre和Indre Fjordane发布橙色预警，危险等级为五级中的第3级。危险从周三夜里开始上升，周四早上起最高。",
+  "为什么危险：这几天有来自西面和西北面的强阵雪。山区风力足以把新雪吹成大块的“风板”，堆积在背风坡上，天气持续期间可能不需要人触发就自己崩落，部分雪崩规模可能较大。",
+  "影响多大：预警说，这些地区的雪崩可能大到能掩埋一辆汽车或毁坏一栋小房子；Indre Fjordane的雪崩可能把人埋住并致命。目前报道里没有提到具体封路，但山区公路在雪崩风险高时可能临时封闭，开车前请查 Statens vegvesen 的路况（vegvesen.no 或电话175）。",
+  "对谁有影响：周末打算去 Sunnmøre、Romsdal 一带滑野雪、登山或住山间小屋的，以及要走山区公路的人。即使是熟悉路线的人，也建议这两天避开陡坡和坡下区域。",
+  "持续多久：报道只说周四和周五风险较高，周末是否解除尚未确认。雪崩预警每天更新，以 varsom.no 和 NVE 最新发布为准。"
+ ],
+ sources: [
+  ["Adresseavisen（NTB）：NVE advarer mot snøskredfare i Midt-Norge", "https://www.adressa.no/nyheter/innenriks/i/nLAELQ/nve-advarer-mot-snoeskredfare-i-midt-norge"],
+  ["Møre-Nytt（NPK-NTB）：NVE åtvarar mot snøskredfare i Midt-Noreg", "https://www.morenytt.no/nyheiter/n/BrlQLw/nve-aatvarar-mot-snoeskredfare-i-midt-noreg"]
+ ]
+},
+{
+ slug: "nobel-peace-prize-ceremony-pillay-speech-december-10-2026",
+ cat: "yaowen",
+ date: "2026-12-10",
+ title: "最新进展：Pillay今天在Oslo领取和平奖，演讲强调法治、批评对国际刑事法院的施压",
+ lead: "诺贝尔和平奖颁奖典礼今天下午在Oslo市政厅举行，85岁的南非法官Navi Pillay领奖。比起昨天的预告，新消息是演讲内容和现场出席情况；明天（周五）她将访问议会并会见首相Støre。",
+ points: [
+  "典礼在Oslo市政厅举行，约1,000名来宾，往届得主Malala Yousafzai、Tawakkol Karman和Denis Mukwege在场",
+  "Pillay演讲的核心是法治和国际司法，她批评了针对国际刑事法院（ICC）的制裁和施压，同时承认ICC并不完美",
+  "国王Haakon和王储Ingrid Alexandra出席；以色列使馆外交官和新任美国大使没有出席",
+  "周五（12月11日）Pillay访问议会并会见首相Jonas Gahr Støre，据报道可能谈到挪威武器出口问题"
+ ],
+ body: [
+  "本站昨晚预告了颁奖日程，今晚补上典礼本身的情况。据NewsInEnglish 12月10日报道，典礼在Oslo市政厅（Oslo rådhus）举行，约1,000名来宾出席，其中包括2011年得主Tawakkol Karman、2014年得主Malala Yousafzai和2018年得主Denis Mukwege。",
+  "演讲要点：Pillay长期从事国际法工作，曾任联合国人权事务高级专员。她在演讲中把法治放在中心位置，原话大意是没有法治人类就没有出路。她批评了美国对国际刑事法院的制裁，提到俄罗斯曾缺席审判ICC法官，也提到美、俄、中三国上个月对ICC的谴责；她认为没有ICC的世界不会更和平、更公正，但也承认这个法院并不完美。",
+  "出席情况：国王Haakon和王储Ingrid Alexandra出席典礼；Sonja王后和Mette-Marit王后因病取消出席。以色列驻挪威使馆的外交官没有到场，新任美国大使也没有出席，由临时代办出席。挪威头条只整理公开报道，对各方立场不作评价。",
+  "今晚和明天：典礼后有从诺贝尔和平中心到Grand Hotel的火炬游行，晚上是诺贝尔晚宴。周五（12月11日）Pillay将访问议会并与首相Støre会面，据NewsInEnglish报道，她可能就挪威的武器销售提出批评。",
+  "出行提醒：周五议会（Stortinget）和市中心一带可能仍有安保措施，具体交通安排以警方和Ruter通知为准。"
+ ],
+ sources: [
+  ["NewsInEnglish：Nobel Peace Prize ceremony delivered powerful appeals", "https://www.newsinenglish.no/2026/12/10/nobel-peace-prize-ceremony-delivered-powerful-appeals/"]
+ ]
+},
+{
+ slug: "citizenship-rules-tightening-consultation-criticism",
+ cat: "yimin",
+ date: "2026-12-10",
+ title: "入籍规则可能收紧：拟要求连续住满8年、决定时必须已有永居，多家机构提出批评",
+ lead: "政府提出修改国籍法，打算把入籍的居住要求改成“连续8年”，并要求入籍决定时申请人已经拿到永居。征求意见已在10月结束，共收到77份意见，UNE、UDI、NTNU、Oslo市等都提出了疑虑。目前仍只是提案，尚未通过。",
+ points: [
+  "现行：过去11年里住满8年即可；提案：要求连续住满8年，在国外时间过长可能让居住年限“归零”",
+  "提案还要求入籍决定时必须已持有获批的永居，这意味着要先后交两笔申请费",
+  "无国籍人士：居住要求从3年提高到7年，挪威语要求从A2提高到B1",
+  "征求意见10月19日截止，收到77份意见；据The Local报道，新规若经议会通过，可能2027年生效，以官方为准"
+ ],
+ body: [
+  "这是什么：据The Local 12月9日报道，挪威政府提出了一套修改国籍法（statsborgerloven）的方案，目的之一是让规则更简单、便于UDI自动化处理案件，但多处条件比现在更严格。征求意见期已于10月19日结束，主管部门收到77份意见，正在评估。",
+  "居住年限：现在的规定是过去11年里在挪威住满8年即可申请。提案改成要求连续住满8年。政府没有在提案里写明出国多久算中断，但免费法律援助组织JURK和移民上诉委员会UNE在意见中提到，如果按每个日历年出国超过6个月计算，已经累积的居住时间可能被清零。",
+  "必须先有永居：提案要求在UDI作出入籍决定时，申请人已经拿到获批的永久居留。学生法律援助组织Jussbuss指出，这意味着申请人要先后交永居和入籍两笔费用（目前分别是成人4,000 kr和6,500 kr）。UDI总体支持提案，但提醒没有过渡规则，并称实际有9%的入籍者在决定时没有永居，高于部委估计的4%。",
+  "其他批评：NTNU支持简化规则，但希望给在国外做研究、读书的人更多弹性；UNE质疑收紧是否有充分理由；高等教育与技能局HK-dir说，没有证据显示提高语言要求能让更多人达到该水平；IMDi认为被迫滞留国外的人保护不够；Oslo市担心无国籍人士受到影响，建议设置灵活的豁免并在几年后评估。",
+  "对在挪威的华人意味着什么：打算几年后申请入籍的人，可以留意自己每年在国外的时间，并考虑先把永居办下来。不过这些都还是提案，最终内容、生效日期以及有没有过渡安排，要等政府向议会提交并通过后才确定，一切以UDI和政府官方公布为准。本站“移民规则”系列已介绍现行入籍条件，可对照阅读。"
+ ],
+ sources: [
+  ["The Local Norway：Groups unite to criticise Norway's plan to tighten citizenship rules", "https://www.thelocal.no/20261209/more-uncertainty-groups-unite-to-criticise-norways-plan-to-tighten-citizenship-rules"]
+ ]
+},
+{
+ slug: "ssb-family-immigration-2025-nationalities",
+ cat: "yimin",
+ date: "2026-12-10",
+ title: "SSB：2025年有12,995人以家庭团聚移居挪威，叙利亚人最多，印度、美国人也排前列",
+ lead: "挪威统计局（SSB）公布2025年家庭移民数据：全年12,995人因家庭原因移居挪威，比2024年多890人。叙利亚人数量几乎翻倍，美国人增加了200多人。",
+ points: [
+  "2025年家庭移民12,995人，比2024年增加890人（不含按集体保护来挪的乌克兰人）",
+  "人数最多的国籍：叙利亚1,625、印度639、菲律宾582、巴基斯坦581、美国529",
+  "37%的人是来和没有移民背景的挪威人团聚，只有21%（2,747人）是来和以难民身份入境的人团聚",
+  "女性约占家庭移民的三分之二，成年人中占70%"
+ ],
+ body: [
+  "新数据：据The Local 12月10日报道，SSB最新统计显示，2025年共有12,995人因家庭原因移居挪威，比2024年多890人。本站昨天报道的OECD数据也显示家庭团聚重新成为最大的移民类别，SSB这次补充了按国籍和对象划分的细节。",
+  "哪些国家：叙利亚人最多，有1,625人，是2017年以来最高，比2024年的861人几乎翻倍，主要是2023年前后来挪威的难民接家人团聚。其后是印度639人、菲律宾582人、巴基斯坦581人和美国529人；美国人比2024年的315人多了200多人。报道没有单独提到中国的数字。",
+  "和谁团聚：2025年有37%的家庭移民是来和没有移民背景的挪威人团聚，6%是来和父母是移民、本人在挪威出生的人团聚，其余是和其他移民团聚。来和难民团聚的只占21%，即2,747人。从1990年以来的累计看，69%是家庭团聚（familiegjenforening），31%是组建新家庭（familieetablering）。",
+  "性别差异：女性接近家庭移民的三分之二，成年人中占70%。来自泰国的成年家庭移民93%是女性，印度、菲律宾和叙利亚的成年来者也有八成以上是女性；英国则相反，成年人中56%是男性。乌克兰人因为走的是集体保护通道，不计入这组数据。",
+  "相关规则：家庭团聚的收入要求、申请费等，可参考本站“移民规则”系列，具体以UDI官网为准。"
+ ],
+ sources: [
+  ["The Local Norway：Indians and Americans among top groups moving to Norway for family reasons", "https://www.thelocal.no/20261210/indians-and-americans-among-top-groups-moving-to-norway-for-family-reasons"]
+ ]
+},
+{
  slug: "kpi-november-2026-inflation-3-3",
  cat: "jingji",
  date: "2026-12-10",
