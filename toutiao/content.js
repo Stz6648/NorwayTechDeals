@@ -2,6 +2,105 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ slug: "kpi-november-2026-inflation-3-3",
+ cat: "jingji",
+ date: "2026-12-10",
+ title: "最新进展：11月通胀降到3.3%，但核心通胀升到3.0%，食品价格一个月涨0.7%",
+ lead: "早上本站预告的11月消费价格指数（KPI）已经公布：统计局SSB今天数据显示，KPI同比上涨3.3%，比10月的3.6%回落；但剔除能源和税费的核心通胀KPI-JAE反而升到3.0%。",
+ points: [
+  "KPI同比3.3%（10月3.6%），环比下降0.1%",
+  "核心通胀KPI-JAE同比3.0%，比10月高0.3个百分点；KPI-JAE-XADM为2.9%",
+  "电价（含电网费）环比涨3.5%，远低于去年同期的10.9%；燃油环比降5.7%，但仍比一年前贵19.1%",
+  "食品和非酒精饮料环比涨0.7%，同比3.1%；咖啡一个月涨4.5%"
+ ],
+ body: [
+  "这是对本站今天早上报道的跟进：早上发稿时11月数据还没公布，现在SSB已经发布了完整数字。12月10日，SSB公布11月KPI比去年11月高3.3%，比10月的3.6%低0.3个百分点；从10月到11月，物价整体下降0.1%。",
+  "拉低整体通胀的主要是能源。SSB说，包含电网费的电价11月比10月上涨3.5%，而去年同期涨了10.9%，涨幅明显小于去年。SSB的经济学家Espen Kristiansen提到，原因之一是今年更多家庭签了国家固定电价Norgespris。燃油和润滑油价格一个月下降5.7%，不过仍比一年前高19.1%。",
+  "值得注意的是，央行最看重的核心通胀反而上升。剔除税费变化和能源的KPI-JAE同比上涨3.0%，比10月高0.3个百分点，环比持平；再剔除政府管理价格的KPI-JAE-XADM为2.9%，比10月高0.4个百分点。",
+  "推高核心通胀的是食品饮料和电子产品。食品和非酒精饮料11月环比上涨0.7%，同比3.1%；其中单纯食品的同比涨幅从10月的1.5%跳到3.0%。新鲜浆果一个月涨20.7%，羊肉涨12.9%，咖啡涨4.5%；柑橘和根茎类蔬菜则降了将近19%。电子产品价格11月持平，而去年同期降了7.2%。",
+  "交通方面，客运服务价格一个月下降8.4%，SSB说部分和国家临时补贴有关：郡政府可以用这笔钱降低公交月票价格。SSB还表示，黑色星期五对11月KPI没有明显影响。",
+  "挪威央行将在12月17日（周四）10:00公布利率决定，目前政策利率4.5%。核心通胀上升和整体通胀回落如何影响决定，以央行公布为准。本文只介绍公开数据，不构成投资建议。"
+ ],
+ sources: [
+  ["SSB：Energiprisene dempet prisveksten i november（2026年12月10日）", "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen/artikler/energiprisene-dempet-prisveksten-i-november"],
+  ["SSB：Konsumprisindeksen", "https://www.ssb.no/priser-og-prisindekser/konsumpriser/statistikk/konsumprisindeksen"]
+ ]
+},
+{
+ slug: "regional-network-4-2026-slower-growth",
+ cat: "jingji",
+ date: "2026-12-10",
+ title: "央行企业调查：企业预计增长放缓、明年工资涨4.0%，经济学家估计下周利率不变",
+ lead: "挪威央行今天上午发布今年最后一期“地区网络”企业调查。企业预计产出增长略有放缓，招工难的比例也降了下来。有银行经济学家据此认为，央行下周大概率维持利率不变。",
+ points: [
+  "企业预计今年第4季度产出增长0.3%，明年第1季度0.2%",
+  "预计工资今年涨4.4%，明年涨4.0%",
+  "反映招工困难的企业比例降到16%",
+  "建筑业不振拖累前景，国防、能源供应和数据中心投资带来增量"
+ ],
+ body: [
+  "12月10日上午10点，挪威央行发布《地区网络》（Regionalt nettverk）2026年第4期报告。这项调查每年四次，访谈全国400多家企业和机构，询问它们对产量、用工、工资和价格的看法。",
+  "据NTB报道，受访企业预计今年第4季度产出增长0.3%，明年第1季度放缓到0.2%。建筑活动偏少压低了整体前景，而国防、能源供应和数据存储（数据中心）方面的投资带来了一些增长。",
+  "工资方面，企业预计今年工资增长4.4%，明年4.0%。报告招工困难的企业比例下降到16%，说明劳动力市场比之前宽松一些。",
+  "Sparebank 1 Sør-Norge首席经济学家Kyrre Knudsen对NTB表示，这份报告会把利率路径往下拉，抵消了今天早上SSB通胀数据高于预期的影响。他预计央行下次会议维持利率不变，并认为央行可能会暗示明年秋天降息。这只是个别经济学家的看法，实际决定以央行公布为准。",
+  "另一份调查也显示企业情绪偏弱：雇主组织NHO 12月4日公布的会员调查中，29%的企业预计未来半年情况变差，只有12%预计变好；建筑业的情况最差。",
+  "挪威央行12月17日（周四）10:00公布利率决定和新一期货币政策报告，目前政策利率4.5%。本文只介绍公开信息，不构成投资建议。"
+ ],
+ sources: [
+  ["Adresseavisen/NTB：Norske bedrifter tror på svakere vekst – kan bety uendret rente（2026年12月10日）", "https://www.adressa.no/nyheter/innenriks/i/6PzOLr/norske-bedrifter-tror-paa-svakere-vekst-kan-bety-uendret-rente"],
+  ["Norges Bank：Regional network – Report 4/2026（日程页）", "https://www.norges-bank.no/en/news-events/calendar/26-12-10-regional-network/"],
+  ["NHO：Svakere stemning blant NHO-bedriftene i desember（2026年12月4日）", "https://www.nho.no/tema/okonomisk-politikk-og-analyse/artikler/2026/svakere-stemning-blant-nho-bedriftene-i-desember/"]
+ ]
+},
+{
+ slug: "monster-energy-recall-expanded-l-carnitine",
+ cat: "shenghuo",
+ date: "2026-12-10",
+ title: "Monster能量饮料召回再扩大：含L-karnitin-L-tartrat的口味都要退，先看配料表",
+ lead: "食品安全局Mattilsynet今天下午再次扩大Monster能量饮料的召回范围：凡是配料中含有L-karnitin-L-tartrat（左旋肉碱酒石酸盐）的Monster饮料都在召回之列。",
+ points: [
+  "原因：含有在挪威不允许添加的物质L-karnitin-L-tartrat",
+  "Mattilsynet表示没有急性健康危险，但大量饮用可能引起恶心、腹痛和腹泻",
+  "这些产品曾在超市、小卖部、加油站、健身房和网店销售",
+  "问题产品和挪威合法销售的Monster外观几乎一样，买过的请查看配料表，含该成分的扔掉或退回"
+ ],
+ body: [
+  "据NTB 12月10日下午报道，Mattilsynet再次扩大了Monster能量饮料的召回。原因是部分Monster饮料含有L-karnitin-L-tartrat，这种物质在挪威不允许加入这类饮料，但在其他一些欧洲国家是允许的。",
+  "这次的说法是：所有含有这种物质的Monster口味都要召回。报道没有列出具体口味、批号或保质期，具体名单以Mattilsynet网站公布为准。",
+  "麻烦在于，被召回的产品和在挪威合法销售、不含这种物质的Monster几乎长得一模一样，单看外包装很难区分。这些饮料曾在超市、Kiosk便利店、加油站、健身房和网店出售。",
+  "Mattilsynet表示，饮用这些饮料没有急性健康危险，但摄入量大时可能出现恶心、肚子痛和腹泻等肠胃症状。",
+  "建议：家里或公司冰箱里有Monster的，请翻到罐子背面看配料表（ingredienser），如果写着L-karnitin-L-tartrat，就扔掉或拿回购买的商店退货。家里有青少年爱喝能量饮料的，也可以提醒一下。"
+ ],
+ sources: [
+  ["Adresseavisen/NTB：Mattilsynet utvider Monster-tilbakekalling – ber folk sjekke ingredienslisten（2026年12月10日）", "https://www.adressa.no/nyheter/innenriks/i/wdeWEd/mattilsynet-utvider-monster-tilbakekalling-ber-folk-sjekke-ingredienslisten"],
+  ["Mattilsynet：Tilbakekalling av Monster med innhold av stoffet L-karnitin-L-tartrat", "https://www.mattilsynet.no/tilbakekallinger/tilbakekalling-av-monster-med-innhold-av-stoffet-l-karnitin-l-tartrat"]
+ ]
+},
+{
+ slug: "konkurransetilsynet-telia-lyse-network-sharing",
+ cat: "qian",
+ date: "2026-12-10",
+ title: "竞争局拟叫停Telia和Lyse（Ice）共建移动网络：担心全国三张网变两张",
+ lead: "竞争管理局Konkurransetilsynet今天通知Telia和Lyse，正在考虑作出临时决定，要求两家在调查期间不得推进共享和共建全国移动网络的合作。",
+ points: [
+  "Telia和Lyse今年2月宣布成立合资公司，共享并共建一张全国移动网络",
+  "竞争局担心合作会让挪威三张独立的全国网络变成两张，对竞争造成长期、无法挽回的损害",
+  "目前只是“预告”（varsel），还不是最终结论，竞争局也没有公布决定期限",
+  "对现有手机用户暂时没有直接影响，套餐和网络照常使用"
+ ],
+ body: [
+  "据NTB 12月10日报道，Konkurransetilsynet当天向Telia Norge和Lyse发出预告，表示正在考虑作出临时决定（midlertidig vedtak），在调查期间禁止双方实施计划中的网络合作。竞争局要调查的是，这项合作是否违反竞争法中禁止限制竞争合作的规定。",
+  "这项合作是Telia和Lyse在2026年2月宣布的：双方计划成立共同持股的公司，共享网络，并建设一张共同的全国移动网络。Lyse旗下的移动品牌是Ice。目前挪威有Telenor、Telia和Ice三张独立的全国网络，竞争局认为合作一旦落实，就只剩两张。",
+  "竞争局担心这会对竞争造成“长期且无法挽回”的损害。竞争局局长Mads Magnussen在新闻稿中表示，评估这件事对竞争的影响是很自然的。",
+  "Telia和Ice表示注意到了这份预告，期待和竞争局进一步沟通。Telia Norge总裁Bjørn Ivar Moen说，他们仍然认为网络共享对挪威手机用户的竞争有利；Lyse电信业务负责人Kristin Dahle Larsen希望主管部门优先处理此案。Telia也强调，预告只是办案流程的一部分，不代表竞争局已经下结论。",
+  "对普通用户来说，目前的手机套餐和网络都不受影响。最终是否叫停、何时作出决定，目前尚未确认，以Konkurransetilsynet公布为准。"
+ ],
+ sources: [
+  ["digi.no/NTB：Konkurransetilsynet stanser midlertidig Telia og Lyses samarbeid（2026年12月10日）", "https://www.digi.no/telekom/konkurransetilsynet-stanser-midlertidig-telia-og-lyses-samarbeid/7193285"],
+  ["Radio Haugaland/NTB：Konkurransetilsynet stanser midlertidig Telia og Lyses samarbeid", "https://radioh.no/konkurransetilsynet-stanser-midlertidig-telia-og-lyses-samarbeid/"]
+ ]
+},
+{
  slug: "kpi-regional-network-december-10-2026",
  cat: "jingji",
  date: "2026-12-10",
