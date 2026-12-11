@@ -2,6 +2,120 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "snow-warning-agder-vestlandet-sunday-dec-13-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-11",
+ "title": "周日（Lucia节）南部和西部下雪：Agder一天可能10–20厘米，Vestlandet 5–15厘米，开车要小心",
+ "lead": "Meteorologisk institutt对周日（12月13日）发布雪和雨夹雪黄色预警，范围从南边的Kristiansand一直到西边Førde以北。周末要开车出门，特别是走山口公路的，出发前先查路况。",
+ "points": [
+  "黄色预警：Agder 一天内可能下雪 10–20 厘米，Vestlandet 南部 5–15 厘米",
+  "Haugesund 一带预警时段为周日 04:00 到周一 04:00；沿海可能是雨夹雪",
+  "山口可能因吹雪看不清，需要车队通行（kolonne）或临时封路，走 Haukelifjell 要留意路况",
+  "Østlandet 雪不多；周一起西部转暖下雨，路面可能更滑"
+ ],
+ "body": [
+  "据NTB周五傍晚的报道，挪威气象研究所（Meteorologisk institutt）已对周日，也就是瑞典和北欧的Lucia节当天，发布雪和雨夹雪的黄色预警。预警覆盖面很广，从南部的Kristiansand一路到西部Førde以北。",
+  "降雪量方面，Agder 一天内可能有 10 到 20 厘米新雪，Vestlandet 一带约 5 到 15 厘米。地方电台 Radio Haugaland 报道，雪从周六夜里到周日开始下，Haugalandet、Sunnhordland 和 Hardanger 开车可能会比较困难；Haugesund 地区的预警时段是周日凌晨4点到周一凌晨4点。",
+  "沿海地区气温在零度上下，Haugesund 和 Karmøy 也可能下雪，但不同地方差别会很大，周日晚上起部分地区会转成雨夹雪。山口地区可能出现吹雪、能见度很低，届时可能要排队跟车队通行，甚至临时封路，翻越 Haukelifjell 的司机要随时关注路况通报。",
+  "其他地区：Trøndelag 的阵雪大致持续到周六早上；Møre og Romsdal 以雨和雨夹雪为主，周日晚上雨量增加；Østlandet 下雪不多。",
+  "从周一开始西部气温回升并转为下雨，Radio Haugaland 提到 Haugesund 周二可能升到 8 度左右。新雪加上雨水，路面和人行道可能特别滑，步行出门也要注意防滑。",
+  "顺带一提：周日晚上本来是双子座流星雨（Geminidene）的高峰，夜里每小时可能多达150颗，但气象部门提醒云层可能会挡住视线。",
+  "建议：出发前查看 Statens vegvesen 的路况网站（vegvesen.no/trafikk）或拨打 175，并在 yr.no 查看最新预警。预警范围和时间可能调整，以 Meteorologisk institutt 最新公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Snø og glatt på Lucia-dagen",
+   "https://www.adressa.no/nyheter/innenriks/i/9BO5Rl/snoe-og-glatt-paa-lucia-dagen"
+  ],
+  [
+   "Radio Haugaland：Varsler opptil 15 centimeter snø på Vestlandet",
+   "https://radioh.no/varsler-opptil-15-centimeter-sno-pa-vestlandet"
+  ]
+ ]
+},
+{
+ "slug": "fus-kindergarten-strike-escalation-monday-dec-14",
+ "cat": "shenghuo",
+ "date": "2026-12-11",
+ "title": "最新进展：私立幼儿园罢工周一（12月14日）扩大，Lillestrøm、Trondheim、Kristiansand、Stord的家长注意",
+ "lead": "FUS等私立幼儿园的罢工已进入第二周前夕。截至目前，三个工会都没有公布新的谈判安排，事先预告的第二批罢工计划从下周一开始，罢工人数将大约翻倍。",
+ "points": [
+  "Utdanningsforbundet：周一起再增加 23 家幼儿园的 127 名会员罢工",
+  "新增地点包括 Lillestrøm、Stord、Kristiansand 和 Trondheim",
+  "Fagforbundet 和 Delta 也将在同一天增加罢工人数；各工会公布的数字口径不同",
+  "争议焦点仍是养老金；家长请以自家幼儿园的通知为准"
+ ],
+ "body": [
+  "挪威头条12月8日报道过，Utdanningsforbundet、Fagforbundet 和 Delta 三个工会与雇主组织 NHO Geneo 的调解在12月7日深夜破裂，第一批约300名员工从12月8日起在 Oslo、Haugesund、Sandnes 等地的私立幼儿园罢工，大部分是连锁品牌 FUS 的幼儿园。",
+  "新在哪里：工会当时预告的第二批罢工，现在已有更具体的名单。教师工会 Utdanningsforbundet 在官网上说，从12月14日（周一）起再增加 23 家幼儿园的 127 名会员，地点是 Lillestrøm、Stord、Kristiansand 和 Trondheim，相关会员已收到短信通知。",
+  "按 Utdanningsforbundet 的说法，Fagforbundet 和 Delta 同一天还会再增加 191 人；Delta 自己的页面则写的是第二批共 30 家幼儿园、337 名员工。两种说法口径不同，挪威头条暂时无法核对一个准确的总人数，只能说罢工规模大约会翻倍，最终以工会和幼儿园公布为准。",
+  "争议的核心仍是养老金。工会说，FUS 员工现在享有终身、不分性别的混合型养老金（hybridpensjon），而 NHO Geneo 想改为缴费型养老金；工会还认为 FUS 换雇主组织时曾承诺员工条件不会变差。Delta 在页面上表示，他们并不希望在圣诞节前罢工，也对给家长带来的不便表示歉意。",
+  "截至本文发稿，我们查到的工会页面都没有提到新的谈判或调解日期。罢工可能随时因达成协议而结束，也可能继续扩大。",
+  "家长怎么办：如果孩子在上述地区的私立幼儿园，这个周末请留意幼儿园发来的短信、邮件或App通知，确认下周一是否开放、开放多少；Utdanningsforbundet 官网上有完整的罢工幼儿园名单。必要时提前安排接送和照看，也可以问雇主能否灵活安排工作时间。"
+ ],
+ "sources": [
+  [
+   "Utdanningsforbundet：Opptrapping i FUS-streiken fra mandag 14. desember",
+   "https://www.utdanningsforbundet.no/nyheter/2026/varsler-opptrapping-ved-streik-i-fus-barnehagene"
+  ],
+  [
+   "Delta：Streik i FUS-barnehagene",
+   "https://www.delta.no/lonn-og-avtaler/nho/2026-2028-nho/26-fus-barnehager-kan-bli-rammet-av-streik/streik-i-fus-barnehagene"
+  ]
+ ]
+},
+{
+ "slug": "building-application-deadline-rules-bill-december-2026",
+ "cat": "jingji",
+ "date": "2026-12-11",
+ "title": "建房审批提速：政府提议建筑申请的处理期限从市政府收到申请当天开始算",
+ "lead": "政府今天向议会（Stortinget）提交法案，修改建筑申请（byggesak）处理期限的计算方式。目前市政府要等认定申请材料“齐全”后才开始计时，新规则想让期限更清楚、审批更快。",
+ "points": [
+  "处理期限从市政府收到申请当天起算，而不是材料被认定齐全那天",
+  "申请人补材料、改错所用的时间，会加到期限里",
+  "材料有严重缺陷、没按时补交，或其他机关已做出最终拒绝时，市政府可直接驳回",
+  "法案12月11日提交议会，生效日期尚未公布"
+ ],
+ "body": [
+  "据政府网站发布的新闻稿，地方与区域发展部（Kommunal- og distriktsdepartementet）部长 Bjørnar Selnes Skjæran 主管的这项法案，在12月11日的国务会议上正式提交议会。",
+  "现在的问题是：建筑申请的法定处理期限，要从市政府认为材料“完整”的时候才开始算，而什么时候算完整常常说不清，申请人很难知道自己到底要等多久。新提案改为从市政府收到申请当天就开始计时。",
+  "如果申请有缺陷、需要补交资料，申请人补充所花的时间会延长处理期限。另外，市政府在三种情况下可以直接驳回申请：申请有严重缺陷；要求补交的资料没有按时交；或者其他主管机关已经对项目做出最终拒绝。提案中，只有最后一种情况的驳回可以上诉。",
+  "政府表示，这是为了让建房更快、更容易预期。背景是政府提出到2030年开工建设13万套住房的目标，此前一个工作组去年提出了72条简化建议。",
+  "对读者意味着什么：打算加建、改建房屋或在自家地块上盖房的人，今后可能更容易知道市政府的处理时限；但申请材料不完整的，被直接驳回的风险也可能更大。法案还需要议会审议通过，具体生效时间以政府和议会正式公布为准。本文不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Tydeleggjer reglar for saksbehandlingsfristar i byggesaker",
+   "https://www.regjeringen.no/no/aktuelt/tydeleggjer-reglar-for-saksbehandlingsfristar-i-byggesaker/id3196682/"
+  ]
+ ]
+},
+{
+ "slug": "byfjordtunnelen-e39-night-pilot-car-dec-14-16",
+ "cat": "jiaotong",
+ "date": "2026-12-11",
+ "title": "Stavanger北边E39 Byfjordtunnelen：下周一、周二晚上19点到次日6点要跟引导车通行",
+ "lead": "Statens vegvesen 今天通知，E39 Byfjordtunnelen 将在12月14日和15日两个晚上做排水系统工程，夜间车辆要排队跟引导车（ledebil）通过。",
+ "points": [
+  "12月14日 19:00 至 15日 06:00",
+  "12月15日 19:00 至 16日 06:00",
+  "期间连续用引导车带车通过，等待时间可能比平时长",
+  "工程目标是在圣诞出行高峰前完成"
+ ],
+ "body": [
+  "Byfjordtunnelen 位于 Rogaland，是 Stavanger 北边 E39 上的一条隧道，从 Stavanger 一带沿 E39 往北走的车辆都要经过这里。",
+  "据 Statens vegvesen 12月11日发布的消息，隧道要做排水系统工程，范围比平时例行的夜间封闭维护更大。工程安排在两个晚上：12月14日（周一）19:00 到15日（周二）早上 06:00，以及12月15日（周二）19:00 到16日（周三）早上 06:00。",
+  "工程期间，车辆不会完全不能走，而是由引导车连续带领车辆通过。也就是说要在隧道口排队，等待时间可能比平时长，赶飞机、赶渡轮或夜班通勤的人要预留时间。",
+  "Statens vegvesen 表示，希望在圣诞节交通高峰开始前完成这项工作。施工时间可能因天气或工程进度调整，出发前请查看 vegvesen.no/trafikk 或拨打 175，以官方最新通知为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen：Nattarbeid med ledebil i Byfjordtunnelen",
+   "https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/utvidet-nattestenging-i-byfjordtunnelen"
+  ]
+ ]
+},
+{
  "slug": "ostlandet-train-cuts-bus-replacement-january-2027",
  "cat": "jiaotong",
  "date": "2026-12-11",
