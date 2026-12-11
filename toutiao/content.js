@@ -2,6 +2,167 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ slug: "trondheim-spektrum-fire-december-2026",
+ cat: "yaowen",
+ date: "2026-12-11",
+ title: "Trondheim Spektrum大火：近一半建筑烧毁，其余因水和烟损暂时无法使用",
+ lead: "Trondheim最大的体育和活动场馆Trondheim Spektrum周四晚上起火，火势一度失控，部分建筑倒塌。据消防部门估计，近一半建筑已经全毁，剩下部分也因严重的水渍和烟熏损坏而无法使用。目前没有人员受伤的报告，起火原因不明。",
+ points: [
+  "12月10日（周四）晚上8点自动火警响起，火从场馆南侧较老的部分（包括F栋）烧起，部分建筑倒塌",
+  "消防出动约13辆车组；到周五凌晨大部分明火已被扑灭，警方认为楼里没有人",
+  "目前没有受伤报告，起火原因不明，警方将约谈两名目击者",
+  "Trondheim市长Kent Ranum（H）已成立危机小组；附近居民曾被要求关好窗户"
+ ],
+ body: [
+  "发生了什么：据NTB报道，12月10日（周四）晚上8点，Trondheim Spektrum的自动火灾报警传到110报警中心，警方8点07分发布消息并开始疏散。消防员到场后发现场馆南侧火势很大，烟潜队员进入搜索。晚上8点49分，警方通报建筑部分结构已经倒塌。",
+  "损失有多大：火主要烧在南侧较老的建筑部分，包括F栋。据NTB周五凌晨的报道，消防部门估计近一半建筑已经全毁，其余部分因大量灭火用水和浓烟，严重受损、暂时无法使用。周五夜里大部分火已被压下去。",
+  "人员情况：起火时场馆内正在进行一场室内曲棍球（innebandy）比赛，人员已撤离。目前没有受伤或失踪的报告，警方表示没有理由认为还有人在楼里。起火原因仍不清楚，警方说现在判断火从哪里烧起还太早，将约谈两名目击者。",
+  "市政府反应：Trondheim市长Kent Ranum（H）对媒体说，现场看起来“非常令人难过”，市里已成立危机小组。火灾当晚，附近居民被要求关好门窗，以免浓烟进入，警方当时认为不需要疏散周边地区。",
+  "对市民的影响：Trondheim Spektrum是当地举办手球比赛、音乐会和各类活动的主要场馆。哪些比赛、演出和训练要取消或换场地，目前还没有统一公布，已经买票或有活动安排的人，请留意主办方和场馆的通知。",
+  "后续：消防和警方会继续现场工作并调查起火原因。最新情况以Trøndelag警区和Trondheim市政府发布为准。"
+ ],
+ sources: [
+  ["Brønnøysunds Avis（NTB）：Kraftig brann i Trondheim Spektrum", "https://www.banett.no/nyheter/n/VxqmPW/kraftig-brann-i-trondheim-spektrum-ingen-grunn-til-aa-tro-at-noen-er-inne"],
+  ["Gauldalsposten（NTB）：Det meste av Trondheim Spektrum totalskadet i brann", "https://www.gauldalsposten.no/norgeogverden/n/9BORod/nesten-halvparten-av-trondheim-spektrum-er-skadet-anslaar-brannvesenet-overfor-nidaros"],
+  ["Gauldalsposten（NTB）：Nattens viktigste nyheter（12月11日）", "https://www.gauldalsposten.no/norgeogverden/n/R19Lpa/nattens-viktigste-nyheter"],
+  ["Politiloggen：Brann, Trondheim Spektrum", "https://www.politiet.no/politiloggen/hendelse/26xdm0/trondelag-politidistrikt-brann-trondheim-trondheim-spektrum"]
+ ]
+},
+{
+ slug: "global-stock-fall-asia-nscale-december-11-2026",
+ cat: "jingji",
+ date: "2026-12-11",
+ title: "全球股市下跌蔓延到亚洲：日股跌3.2%、台股跌5%，Aker持股的Nscale暂停美国数据中心",
+ lead: "美国股市周四三大指数都跌了约3%，周五亚洲股市开盘继续大跌。除了美联储加息并暗示明年再加两次，由挪威Aker集团担任最大股东的AI公司Nscale暂停建设一座美国数据中心，也加重了市场担忧。",
+ points: [
+  "周五早盘：东京Nikkei跌3.2%，韩国Kospi跌4%，台湾Taiex开盘后跌5%，台积电（TSMC）跌幅相近",
+  "周四纽约三大股指都下跌约3%",
+  "原因之一：美联储周三加息，并暗示明年还会再加两次",
+  "另一个因素：Kjell Inge Røkke的Aker是Nscale最大股东，Nscale暂停建设一座美国数据中心，引发对AI相关公司的担心"
+ ],
+ body: [
+  "发生了什么：据NTB周五凌晨的报道，前一天美国股市大跌的势头延续到了亚洲。周五早盘，日本Nikkei指数下跌3.2%，韩国Kospi下跌4%，台湾Taiex开盘后跌了5%，芯片巨头台积电跌幅差不多。",
+  "美国那边：周四纽约的三大股指都跌了约3%。本站12月9日报道过，美联储当晚把利率上调0.25个百分点，并暗示明年还要继续加息，借贷成本上升让股市承压。",
+  "和挪威有关的地方：报道提到，Nscale出现问题也让美国市场更加不安。Nscale是一家做AI算力和数据中心的公司，Kjell Inge Røkke的Aker是它的最大股东。Nscale已经暂停在美国建设一座数据中心，市场担心AI相关公司的扩张计划会放慢。",
+  "对普通人意味着什么：不少在挪威生活的人通过基金、养老金账户（如IPS、股票储蓄账户ASK）间接持有全球股票，短期内账户数字可能波动较大。Oslo Børs周五的表现、克朗汇率是否受影响，以当天收盘数据为准。",
+  "接下来要关注：挪威央行12月17日（下周四）公布利率决定。昨天公布的11月核心通胀升到3.0%，高于预期，经济学家普遍认为下周利率维持4.5%不变，具体以央行公布为准。",
+  "以上内容只是新闻信息，不构成投资建议。"
+ ],
+ sources: [
+  ["Radio Haugaland（NTB）：Børsnedturen sprer seg til Asia", "https://radioh.no/borsnedturen-sprer-seg-til-asia/"],
+  ["Gauldalsposten（NTB）：Nattens viktigste nyheter（12月11日）", "https://www.gauldalsposten.no/norgeogverden/n/R19Lpa/nattens-viktigste-nyheter"],
+  ["iNyheter：Norsk økonomi i dag: Prisene opp og optimismen ned", "https://inyheter.no/11/12/2026/norsk-okonomi-i-dag-prisene-opp-og-optimismen-ned/"]
+ ]
+},
+{
+ slug: "north-sea-fisheries-agreement-2027-cod-cut",
+ cat: "yaowen",
+ date: "2026-12-11",
+ title: "挪威与欧盟、英国谈妥2027年北海渔业配额：鳕鱼大砍32.5%，鲱鱼增加21%",
+ lead: "挪威、欧盟和英国12月10日就2027年北海主要鱼种的配额达成一致，北海鳕鱼总配额再砍三分之一；当天晚上挪威和欧盟又签下双边协议，欧盟在Barentshavet获得9,235吨鳕鱼配额。",
+ points: [
+  "北海鳕鱼总配额9,467吨，比2026年减少32.5%，挪威分到1,280吨；产卵场禁渔区明年继续",
+  "北海鲱鱼总配额396,680吨，增加21%，挪威分到109,880吨",
+  "绿青鳕（sei）和黑线鳕（hyse）总配额都减少19%",
+  "挪欧双边协议：欧盟在Barentshavet获得9,235吨鳕鱼配额，挪威渔船换得格陵兰海域虾、格陵兰比目鱼、平鲉以及欧盟海域蓝鳕配额"
+ ],
+ body: [
+  "发生了什么：据挪威贸工渔业部（Nærings- og fiskeridepartementet）12月10日的新闻稿，挪威、欧盟和英国当天就2027年北海共享鱼类资源的配额达成了三方协议。渔业部长Marianne Sivertsen Næss表示，这意味着三方在配额上已经谈妥。",
+  "鳕鱼大幅减少：北海鳕鱼（torsk）的总配额定为9,467吨，比今年减少32.5%，其中北海部分7,531吨，挪威配额1,280吨。2027年继续沿用今年把北海鳕鱼分成三个子种群管理的办法，产卵场的禁渔措施也会延续。",
+  "其他鱼种：北海鲱鱼（nordsjøsild）总配额396,680吨，比今年增加21%，挪威可捕109,880吨。绿青鳕（sei）总配额48,320吨，减少19%，挪威22,765吨；明年还会研究调整挪威的禁渔区和渔具选择性规定。黑线鳕（hyse）总配额87,366吨，同样减少19%，挪威17,132吨。",
+  "挪欧双边协议：同一天晚上，挪威和欧盟又谈妥了2027年的双边渔业协议，涵盖配额交换、互相进入对方海域捕鱼，以及Skagerrak海域和与瑞典相关的配额安排。欧盟获得Barentshavet鳕鱼配额9,235吨；挪威渔船则可以在格陵兰海域捕虾、格陵兰比目鱼（blåkveite）和平鲉（uer），并在欧盟海域捕蓝鳕（kolmule）。",
+  "背景：这类谈判每年秋冬进行，决定第二年的捕捞上限。北海鳕鱼资源近年状况不好，配额连续削减。超市里的鱼价会不会因此变化，目前没有官方说法，本站不作预测。",
+  "更详细的配额表以挪威政府网站regjeringen.no公布的协议文本为准。"
+ ],
+ sources: [
+  ["Regjeringen.no：Norge og EU er enige om bilaterale fiskeriavtaler for 2027", "https://www.regjeringen.no/no/aktuelt/norge-og-eu-er-enige-om-bilaterale-fiskeriavtaler-for-2027-for-nordsjoen-skagerrak-og-sverige-avtalen/id3196809/"],
+  ["NTB Kommunikasjon（贸工渔业部）：Norge, EU og Storbritannia enige om fiskeriavtale", "https://kommunikasjon.ntb.no/pressemelding/19172217/norge-eu-og-storbritannia-enige-om-fiskeriavtale?lang=no"],
+  ["Adresseavisen（NTB）：Norge og EU er enige om fiskeriavtaler", "https://www.adressa.no/nyheter/innenriks/i/nLAd1x/norge-og-eu-er-enige-om-fiskeriavtaler"]
+ ]
+},
+{
+ slug: "guide-student-permit-work-hours",
+ cat: "yimin",
+ date: "2026-12-11",
+ title: "移民规则｜学生居留能打工吗？每周最多20小时，寒暑假可以全职",
+ lead: "持挪威学生居留的人自动获得打工许可，不用另外申请：上学期间每周最多20小时，暑假、圣诞和复活节假期可以全职。申请学生居留还要证明每年至少有170,368 kr生活费。",
+ points: [
+  "首次获得学生居留时，自动附带兼职打工许可，每周最多20小时（包括远程工作）",
+  "暑假、圣诞假、复活节假期可以全职工作；不能自雇或开自己的公司",
+  "学期中想全职工作，只有在工作属于教学计划一部分时才行，需要书面申请",
+  "生活费要求：每年170,368 kr（每月15,488 kr），学费另算；学习居留申请费5,400 kr（18岁以上）"
+ ],
+ body: [
+  "打工许可怎么来：据UDI官网，第一次获批学生居留时，会自动同时获得兼职工作许可，不需要另外递交工作申请。这一许可允许每周最多工作20小时，UDI特别写明远程工作也算在内。",
+  "假期可以多做：在普通假期，也就是暑假、圣诞假和复活节假期，可以全职工作。UDI还说明，如果在这些假期开始前已经考完所有考试、上完所有课程，也可以提前全职工作。",
+  "不能做的事：学生居留附带的打工许可不允许自雇，也不能经营自己的公司。学期中如果想全职工作，只有当这份工作属于教育计划的一部分时才可能获批，需要在申请时或之后书面提出。",
+  "申请学生居留的基本条件：已被挪威的大学或学院录取，学校在NOKUT认可的名单上；全日制学习；有住处；学成后有现实的回国前景。",
+  "生活费要求：需要证明每月至少15,488 kr，也就是整个学年170,368 kr。只读一个学期的，2026年秋季学期要证明77,440 kr，2027年春季学期要证明92,928 kr。可以用助学贷款、奖学金、自己在挪威银行账户里的钱，或存到学校的保证金账户，也可以组合使用；如果要交学费，学费需要另外准备。",
+  "申请费：据UDI现行收费标准，18岁以上学习居留申请费为5,400 kr，18岁以下2,700 kr。收费可能每年调整。",
+  "提醒：打工时间超过规定可能影响居留续签。本文根据UDI官网当前页面整理，具体规定以UDI官网为准。"
+ ],
+ sources: [
+  ["UDI：Can I work while I am studying in Norway?", "https://www.udi.no/en/answer-pages/answers-study-permits/can-i-work-while-i-am-studying-in-norway/"],
+  ["UDI：Student på høyskole eller universitet", "https://www.udi.no/skal-soke/studier1/studier/student-pa-hoyskole-eller-universitet/"],
+  ["UDI：Can I work?（获批学生居留后）", "https://udi.no/en/received-an-answer/student-permit/your-application-for-a-study-permit-has-been-granted/can-i-work"]
+ ]
+},
+{
+ slug: "button-battery-warning-christmas-2026",
+ cat: "shenghuo",
+ date: "2026-12-11",
+ title: "圣诞装饰和玩具里的纽扣电池：用过的也危险，孩子误吞立刻打113",
+ lead: "圣诞季家里多了电子蜡烛、会发光的装饰和带电池的玩具。挪威公共卫生研究院（FHI）提醒：纽扣电池一旦卡在孩子食道里，可能造成严重甚至危及生命的伤害，就算是用过的旧电池也一样。",
+ points: [
+  "纽扣电池卡在食道里会很快造成严重损伤，即使电池已经“没电”",
+  "一开始症状可能很轻，怀疑误吞就马上打113，不要催吐，不要给吃喝",
+  "1岁以上的孩子，在去医院路上可以喂流动的蜂蜜：每10分钟2茶匙，最多6次，但不能因此耽误送医",
+  "进口商品的电池盒不一定用螺丝固定，检查玩具、电子蜡烛等，新旧电池都放在孩子够不着的地方"
+ ],
+ body: [
+  "提醒内容：FHI在11月30日发布消息，挪威中毒信息中心（Giftinformasjonen）的高级顾问Stine Jevnehagen Moe说，如果孩子吞下纽扣电池并卡在食道里，可能造成严重、甚至危及生命的损伤。很多人以为旧电池没电就没事，但用过的电池同样危险。12月10日，挪威伤害预防论坛（Skadeforebyggende forum）也再次发出提醒。",
+  "为什么要警惕：误吞后孩子一开始可能看起来没什么异常，症状很轻，家长容易耽误。电池卡住的位置可以通过X光确认，所以怀疑误吞就要尽快去医院。",
+  "该怎么做：立刻拨打113急救电话；不要让孩子呕吐；不要给孩子吃东西或喝水。对1岁以上的孩子，FHI说在前往医生或医院的路上可以喂流动状的蜂蜜，每10分钟2茶匙，最多6次，前提是不能因此耽误送医。",
+  "家里检查一下：Skadeforebyggende forum的Eva Vaagland提醒，一些进口商品的电池盒没有用螺丝固定，孩子很容易打开。圣诞期间常见的电子蜡烛、发光装饰、遥控器、音乐贺卡和带电池的玩具都值得检查一遍。",
+  "存放建议：新电池和换下来的旧电池都要放在孩子拿不到的地方，旧电池及时拿去回收，不要随手放在桌上或抽屉里。",
+  "不确定情况时可以联系Giftinformasjonen咨询（电话见FHI网站）；紧急情况一律先打113。"
+ ],
+ sources: [
+  ["FHI：Også brukte knappcellebatterier kan gi alvorlig skade ved svelging", "https://www.fhi.no/nyheter/2026/knappcellebatterier/"],
+  ["NTB Kommunikasjon（Skadeforebyggende forum）：Knappcellebatterier kan gi alvorlige skader hos små barn", "https://kommunikasjon.ntb.no/pressemelding/19141325/knappcellebatterier-kan-gi-alvorlige-skader-hos-sma-barn"]
+ ]
+},
+{
+ slug: "guxue-shijing",
+ book: "诗经",
+ fanti: { name: "詩經", hook: "三千年前的歌，今天還掛在嘴邊？", quotes: ["關關雎鳩，在河之洲。窈窕淑女，君子好逑。", "蒹葭蒼蒼，白露為霜。所謂伊人，在水一方。", "昔我往矣，楊柳依依。今我來思，雨雪霏霏。", "他山之石，可以攻玉。", "靡不有初，鮮克有終。"] },
+ cat: "guxue",
+ date: "2026-12-11",
+ title: "古书一页｜《诗经》：三千年前的歌，今天还挂在嘴边？",
+ lead: "《诗经》是中国最早的诗歌总集，先秦时只叫《诗》或“诗三百”，汉代被尊为儒家经典后才称《诗经》。里面的诗原本大多是可以配乐歌唱的歌词，有民歌，也有宫廷宴会和祭祀用的乐歌。一句话概括：周代各地百姓和贵族的歌，唱的是爱情、劳作、战争、思乡和祭祖。",
+ points: [
+  "作者大多不知名，收录西周初年到春秋中叶约五百年间的诗；传说孔子从三千多篇中删定，这一说法自古就有人怀疑",
+  "共305篇（另有6篇只有题目没有文字的“笙诗”），分风、雅、颂三部分：国风160篇、雅105篇（小雅74、大雅31）、颂40篇",
+  "汉代传《诗》的有齐、鲁、韩、毛四家，今天流传的是毛亨、毛苌所传的《毛诗》；常用写法被概括为“赋、比、兴”",
+  "最有名的一句：关关雎鸠，在河之洲。窈窕淑女，君子好逑"
+ ],
+ body: [
+  "【浓缩成五句话】一、“风”是各地民歌，写恋爱、婚嫁、种地、服役，最贴近普通人的生活。二、“雅”多是贵族宴会和朝廷上的乐歌，也有不少讽刺时政、感叹世道的作品。三、“颂”是宗庙祭祀时唱的颂歌，赞美祖先和神灵。四、写法上常常先说眼前的景物，再引出想说的事，这就是“兴”；打比方叫“比”，直接铺陈叫“赋”。五、孔子说读诗能让人会说话、懂人情，所以《诗经》两千多年来一直是读书人的必修课。",
+  "【名句】关关雎鸠，在河之洲。窈窕淑女，君子好逑。——（《周南·关雎》）河中小洲上，雎鸠鸟一声声地叫；那位美好的姑娘，是君子理想的伴侣。这是《诗经》的第一篇，从鸟的和鸣联想到人的爱慕。",
+  "【名句】蒹葭苍苍，白露为霜。所谓伊人，在水一方。——（《秦风·蒹葭》）芦苇青青，露水凝成了霜；我想念的那个人，在河水的另一边。想见又见不到，写尽了追寻和怅惘。",
+  "【名句】昔我往矣，杨柳依依。今我来思，雨雪霏霏。——（《小雅·采薇》）当年出征的时候，杨柳轻轻飘动；如今回家的路上，大雪纷纷落下。一去一回之间，几年的军旅辛苦都在景色变化里了。",
+  "【名句】他山之石，可以攻玉。——（《小雅·鹤鸣》）别的山上的石头，可以用来打磨玉器。比喻借助别人的长处来改进自己，今天仍是常用成语。",
+  "【名句】靡不有初，鲜克有终。——（《大雅·荡》）做事没有不开个好头的，但很少有人能坚持到最后。原诗是借古讽今的警告，后来常用来提醒人善始善终。",
+  "【书里的小故事】《论语》里记着一件事：孔子的儿子孔鲤（字伯鱼）从院子里快步走过，孔子叫住他问：“学诗了吗？”孔鲤说还没有。孔子告诉他：“不学诗，无以言”，意思是不学《诗》，就不会好好说话。孔鲤回去就开始读《诗》。后人把这段父亲在庭院里教子的故事称为“庭训”。在春秋时代，外交场合常常引一句诗来表达意思，不熟《诗》的人，连别人话里的意思都听不懂。",
+  "【适合谁读、怎么读】不用从头读到尾。建议先读“国风”，篇幅短、意思直白，像《关雎》《桃夭》《蒹葭》《木瓜》都好懂；有兴趣再读《小雅》里的《采薇》《鹿鸣》。找一本带注音和白话翻译的版本，大声读出来，最能感受它原本是歌的节奏。给孩子起名、写贺卡找好词，也常常能在这里找到灵感。"
+ ],
+ sources: [
+  ["维基百科：诗经", "https://zh.wikipedia.org/wiki/%E8%A9%A9%E7%B6%93"],
+  ["维基文库：诗经·关雎", "https://zh.wikisource.org/zh-hans/%E8%A9%A9%E7%B6%93/%E9%97%9C%E9%9B%8E"],
+  ["中国哲学书电子化计划：诗经", "https://ctext.org/book-of-poetry/zhs"]
+ ]
+},
+{
  slug: "avalanche-orange-warning-midt-norge-dec-10-11-2026",
  cat: "jiaotong",
  date: "2026-12-10",
