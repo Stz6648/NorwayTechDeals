@@ -2,6 +2,114 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "ostlandet-train-cuts-bus-replacement-january-2027",
+ "cat": "jiaotong",
+ "date": "2026-12-11",
+ "title": "东部火车紧急减班：1月下旬起R22全线改大巴，R12、R13、R14缩短，L1和L2非高峰半小时一班",
+ "lead": "因为可用列车严重不足，交通部今天宣布一揽子“紧急措施”：从2027年1月下旬起，Østlandet多条线路由大巴替代部分或全部火车，预计持续到明年夏天，甚至可能到2027年12月。",
+ "points": [
+  "R22 Oslo–Mysen–Rakkestad取消全部火车，全程改坐大巴；据The Local报道从1月25日开始",
+  "R12缩短为Mjøndalen–Eidsvoll，R13缩短为Drammen–Jessheim，R14缩短为Asker–Årnes，被砍掉的路段用大巴替代",
+  "L1（Spikkestad–Lillestrøm）和L2（Stabekk–Ski）非高峰从15分钟一班改为30分钟一班，高峰保持并用双编组",
+  "约12,000名每天坐火车的乘客要改坐大巴；具体时刻以Vy和Entur公布为准"
+ ],
+ "body": [
+  "交通部（Samferdselsdepartementet）12月11日发布新闻稿，交通部长Kamzy Gunaratnam表示，Jernbanedirektoratet和Vy将在2027年1月底前后实施一批紧急措施，目标是让“尽可能多的人得到尽可能好的火车服务”。措施预计持续到2027年夏天，如有需要可能延续到2027年12月新线路R28开通，铁路局会边执行边评估。",
+  "具体变化：R22（Oslo–Mysen–Rakkestad）所有火车班次取消，全程由大巴替代。R12缩短为Mjøndalen–Eidsvoll，Kongsberg到Mjøndalen改坐大巴；R13缩短为Drammen–Jessheim，Dal到Jessheim改坐大巴；R14缩短为Asker–Årnes，Årnes到Kongsvinger改坐大巴。L1和L2在非高峰时段从每15分钟一班改为每30分钟一班，高峰时段维持原班次并使用双编组列车。",
+  "原因是车辆不够用。政府新闻稿提到，本地列车车龄老，10月25日一列区域列车起火（原因尚未查明），另一列区域列车出故障后，跑Halden方向的六组列车被停运检查。The Local援引报道称，Vy目前缺少约35组列车，运力几乎减半，车厢经常超载。",
+  "按The Local的报道，这些调整意味着每天约12,000名火车乘客要改坐大巴，但另有超过50,000名乘客会得到更稳定、更可预测的火车服务。各方也考虑过让普通乘客搭乘Flytoget，但认为短期内不可行，因为机场快线的车门设计应付不了普通通勤列车的上下客量。",
+  "长期方面，政府说已订购85列新的本地、区域和长途列车，2027和2028年陆续投入使用，本地列车优先；到2027年底前后，Vy和Flytoget的服务将合并为统一的区域列车产品，一张票可以坐所有火车。政府还提到2027年预算中安排了14 mrd. kr用于铁路运营、维护和更新。",
+  "对住在Mysen、Rakkestad、Kongsberg、Jessheim、Kongsvinger一带、每天坐火车进Oslo的读者来说，明年1月下旬起通勤时间可能变长，建议提前查看Vy和Entur的新时刻表，规划换乘。具体开始日期、大巴站点和班次以Vy、Jernbanedirektoratet官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Strakstiltak skal gjøre togtilbudet best mulig for flest mulig",
+   "https://www.regjeringen.no/no/aktuelt/strakstiltak-skal-gjore-togtilbudet-best-mulig-for-flest-mulig/id3196829/"
+  ],
+  [
+   "The Local：Trains replaced by buses until summer on several routes in Eastern Norway",
+   "https://www.thelocal.no/20261211/trains-replaced-by-buses-until-summer-on-several-routes-in-eastern-norway"
+  ]
+ ]
+},
+{
+ "slug": "cash-payment-ban-over-10000-kr-proposal",
+ "cat": "qian",
+ "date": "2026-12-11",
+ "title": "政府提议：商家今后不得收超过10,000 kr的现金，消费者付现金的权利也统一到10,000 kr",
+ "lead": "财政部今天向议会提交反洗钱法修改案，核心之一是把现在几套不同的现金上限统一为10,000 kr，商家卖商品或服务时不能再收超过这个数的现金。",
+ "points": [
+  "商家收取商品或服务的现金付款，上限拟统一为10,000 kr",
+  "现在规定不一：商品经销商上限40,000 kr，消费者付现金权利20,000 kr，税务规则10,000 kr",
+  "消费者仍有权用现金支付10,000 kr以内的款项",
+  "法案还未通过，生效时间未公布，以议会决定和官方公布为准"
+ ],
+ "body": [
+  "财政部（Finansdepartementet）12月11日发布新闻稿，财政大臣Jens Stoltenberg提交法案Prop. 37 L (2026–2027)，修改反洗钱法（hvitvaskingsloven）、金融合同法和金融企业法，政府称其中包括多项简化措施。",
+  "对普通人最直观的变化是现金上限。按现行规定，卖货商家收现金最多40,000 kr，消费者有权用现金付款的上限是20,000 kr，税务和增值税规则里又是10,000 kr。新提案把这些统一为10,000 kr：商家收取商品或服务的现金不能超过10,000 kr，消费者在10,000 kr以内仍可坚持付现金。",
+  "法案的其他内容包括：银行不再需要对账户的“授权使用人”（disponent）做客户尽职调查，比如不必再查对方是否政治敏感人物；财产险等非寿险业务不再受反洗钱法约束，但可自愿向Økokrim的金融情报单位报告可疑情况；允许银行等机构之间更多共享调查信息；明确税务咨询属于反洗钱法监管范围；并授权用法规管理在挪威经营的外国电子货币机构和加密资产服务商。",
+  "政府说约有10,000家企业受反洗钱法约束。这份法案被定位为“第一步”，可以早于欧盟新反洗钱一揽子规则生效；欧盟规则一般从2027年7月10日起适用，其中也包括超过10,000欧元现金付款的禁令，各国可以定得更低。政府计划2027年初再就整套欧盟规则提交议案。",
+  "对习惯用现金买车、买二手大件、付装修款的读者来说，如果法案通过，大额交易就需要改用银行转账等方式。目前这只是政府提案，还要经议会审议，生效日期尚未公布，以议会决定和财政部公告为准。本文不构成法律或理财建议。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Foreslår forenklinger i hvitvaskingsreglene og forbud mot kontantbetaling over 10 000 kroner",
+   "https://www.regjeringen.no/no/aktuelt/foreslar-forenklinger-i-hvitvaskingsreglene-og-forbud-mot-kontantbetaling-over-10-000-kroner/id3196891/"
+  ]
+ ]
+},
+{
+ "slug": "cinema-sunday-morning-screenings-proposal",
+ "cat": "shenghuo",
+ "date": "2026-12-11",
+ "title": "周日上午也能看电影？政府提议电影院不再需要警察特批就能在下午1点前放映",
+ "lead": "按挪威的节假日安宁法，电影院周日下午1点前放电影要向警察申请豁免。文化部今天提交法案，拟把电影放映整体排除在这条禁令之外。",
+ "points": [
+  "现行规定：周日13点前放电影，电影院要向警察局长申请豁免",
+  "政府提案Prop. 34 L拟让电影放映不再受周日禁令限制",
+  "文化部说这能减少电影院和警察的行政负担，方便家庭观众",
+  "法案还要议会审议，生效日期尚未公布"
+ ],
+ "body": [
+  "文化和平等部（Kultur- og likestillingsdepartementet）12月11日宣布，政府已向议会提交法案Prop. 34 L (2026–2027)，修改节假日和节日安宁法（lov om helligdager og helligdagsfred），让电影放映不再受周日上午的限制。",
+  "挪威法律规定周日和节假日上午要保持“安宁”，很多公开活动在13点前受限。目前电影院如果想在周日13点前放电影，必须向当地警察局长申请豁免。政府认为这给电影院和警察都带来不必要的行政成本。",
+  "文化部长Lubna Jaffery表示，修改后电影院可以自行安排周日上午的场次。对有孩子的家庭来说，周日上午看儿童电影会更方便；对电影院来说，排片也更灵活。",
+  "需要注意的是，这只涉及电影放映，并不改变商店周日营业等其他规定。法案还要经过议会审议，什么时候生效尚未公布，以议会决定和官方公告为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Opnar for kino søndag føremiddag",
+   "https://www.regjeringen.no/no/aktuelt/opnar-for-kino-sondag-foremiddag/id3196764/"
+  ]
+ ]
+},
+{
+ "slug": "pst-preventive-powers-sabotage-export-control-bill",
+ "cat": "yaowen",
+ "date": "2026-12-11",
+ "title": "政府提议扩大PST预防权力：为防范间谍、破坏和违反出口管制，可秘密搜查住宅和读取数据",
+ "lead": "司法部今天提交警察法修改案，拟允许挪威警察安全局（PST）在预防非法情报活动、破坏行为和违反出口管制时使用更多秘密强制手段。",
+ "points": [
+  "可为预防违反出口管制和严重破坏行为使用秘密强制手段",
+  "为预防非法情报活动和破坏，可秘密搜查私人住宅或侵入设备读取数据",
+  "相比征求意见稿，可适用的破坏类罪名已缩小，只针对最严重的情况",
+  "2027年预算提议给PST增加250 mill. kr"
+ ],
+ "body": [
+  "司法和应急部（Justis- og beredskapsdepartementet）12月11日宣布，政府向议会提交法案Prop. 36 L (2026–2027)，修改警察法中关于以预防为目的使用秘密强制手段的规定。司法大臣是Astri Aas-Hansen。",
+  "根据提案，PST今后可以为了预防违反出口管制规定、以及以破坏为目的的特定刑事犯罪，使用秘密强制手段；为预防非法情报活动和破坏行为，还可以秘密搜查私人住宅，或通过“数据读取”方式侵入电子设备获取信息。PST在这些案件中的紧急决定权也将扩大。",
+  "政府说，与之前公开征求意见的版本相比，可以作为破坏类预防措施依据的刑法条款已经缩小，只涵盖最严重的破坏行为。新闻稿也表示，起草时权衡了言论自由、隐私和法律保障等权利。",
+  "政府同时提到，2027年国家预算提议给PST额外增加250 mill. kr。出口管制涉及敏感技术和两用物品，近年挪威和其他北欧国家都在加强这方面的执法，从事相关科研、贸易的读者可关注后续细则。",
+  "法案还需议会审议，生效日期尚未公布，以议会决定和官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Styrker PSTs evne til å forebygge ulovlig etterretningsvirksomhet, sabotasje og brudd på eksportkontrollregelverket",
+   "https://www.regjeringen.no/no/aktuelt/styrker-psts-evne-til-a-forebygge-ulovlig-etterretningsvirksomhet-sabotasje-og-brudd-pa-eksportkontrollregelverket/id3196877/"
+  ]
+ ]
+},
+{
  slug: "trondheim-spektrum-fire-december-2026",
  cat: "yaowen",
  date: "2026-12-11",
