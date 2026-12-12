@@ -185,7 +185,7 @@ const side = () => `<aside class="side">
 ${cfg.fuel ? `<div class="el"><div class="meta">油价 · 全国参考价（每升）</div><div style="display:flex;gap:18px;flex-wrap:wrap"><div><div class="meta">95号汽油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.bensin)} kr</div></div><div><div class="meta">柴油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.diesel)} kr</div></div></div><div class="meta">更新：${esc(cfg.fuel.updated)} · 来源：<a href="${esc(cfg.fuel.url)}" rel="noopener" style="display:inline;color:${A}">${esc(cfg.fuel.source)}</a>，各加油站价格差别很大</div></div>` : ""}
 <a href="https://ruter.no/" rel="noopener">Oslo公交实时查询（Ruter）</a><a href="https://www.vy.no/" rel="noopener">火车时刻和晚点（Vy）</a><a href="https://entur.no/" rel="noopener">全国公交火车查询（Entur）</a><a href="https://www.vegvesen.no/trafikk/" rel="noopener">路况和封路（公路局）</a><a href="https://www.yr.no/" rel="noopener">天气预报（Yr）</a><a href="https://www.hvakosterstrommen.no/" rel="noopener">全天电价走势</a><a href="https://www.drivstoffappen.no/" rel="noopener">附近加油站油价（DrivstoffAppen）</a><a href="https://eiendomnorge.no/boligprisstatistikk/" rel="noopener">每月房价统计（Eiendom Norge）</a></div>
 <div class="box tools"><div class="bt">常用官网</div><a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/" rel="noopener">挪威克朗汇率（央行）</a><a href="https://www.udi.no/" rel="noopener">移民局（UDI）</a><a href="https://www.skatteetaten.no/" rel="noopener">税务局</a><a href="https://www.nav.no/" rel="noopener">福利局（NAV）</a></div>
-<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div>${ads.length ? `<div class="list">${ads.slice(0, 4).map(a => `<a href="canting.html#${esc(a.id)}">【${esc(a.type)}】${esc(a.title)}<span class="meta"> · ${esc(a.city)}</span></a>`).join("")}</div>` : '<p style="font-size:15px;color:#4A4A4A">餐馆、外卖店出售转让，求购合伙，欢迎卖家自己投稿。</p>'}<p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 / 我要登广告 ›</a></p></div>
+<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div>${ads.length ? `<div class="list">${ads.slice(0, 4).map(a => `<a href="canting.html#${esc(a.id)}">【${esc(a.type)}】${esc(a.title)}<span class="meta"> · ${esc(a.city)}</span></a>`).join("")}</div>` : '<p style="font-size:15px;color:#4A4A4A">餐馆、外卖店出售转让，求购合伙，欢迎卖家自己投稿：${cfg.adsEmail || cfg.contactEmail}</p>'}<p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 / 我要登广告 ›</a></p></div>
 <div class="box"><div class="bt">投稿爆料</div><p style="font-size:15px;color:#4A4A4A">身边有新鲜事、华人活动或商家开业？欢迎来信：<a href="mailto:${cfg.contactEmail}" style="color:${A}">${cfg.contactEmail}</a></p></div>
 </aside>`;
 
@@ -219,7 +219,7 @@ ${ads.map(adCard).join("") || '<p class="empty">目前还没有广告。想出�
 </section>
 <section class="box"><div class="bt">我要登广告</div><div class="how"><ol>
 <li>写好以下信息：类型（出售 / 转让 / 求购 / 出租 / 合伙）、标题、所在城市、价格、介绍（面积、座位、租金和租约、营业额、转让原因等），以及愿意公开的联系方式。</li>
-<li>发邮件到 <a href="mailto:${cfg.contactEmail}?subject=${adSubject}&body=${adBody}" style="color:${A}">${cfg.contactEmail}</a>，邮件标题写「餐馆买卖广告投稿」。</li>
+<li>发邮件到 <a href="mailto:${cfg.adsEmail || cfg.contactEmail}?subject=${adSubject}&body=${adBody}" style="color:${A}">${cfg.adsEmail || cfg.contactEmail}</a>，邮件标题写「餐馆买卖广告投稿」。</li>
 <li>编辑审核后上线，有效期${AD_DAYS}天。成交了或想修改、提前撤下，来信写明广告编号即可。</li></ol>
 <p style="margin-top:8px">投稿即表示您同意本站公开您填写的联系方式。请不要在广告里写身份证号、银行账号等个人敏感信息。</p></div></section>
 <p class="disc">本栏广告由投稿人提供，${cfg.brand}只做基本审核，不核实经营数据，也不参与交易。买卖前请自己实地查看，核对 Brønnøysundregistrene 公司登记、租约和账目，必要时请会计或律师把关；不要在见面和签约前付定金，谨防诈骗。</p>
