@@ -9,12 +9,9 @@ const CATS = [
  ["yaowen", "挪威要闻"], ["yimin", "移民签证"], ["qian", "税务和钱"], ["jingji", "经济房产"],
  ["jiaotong", "交通出行"], ["shenghuo", "生活服务"], ["zhongbei", "中国与北欧"], ["guxue", "古书一页"]
 ];
-// 餐馆买卖广告（ads.js），过期（date + days，默认60天）自动不显示
+// 餐馆买卖：客户自助登广告
 const ADS_ON = cfg.adsEnabled !== false; // site.config.json 里 adsEnabled: false 时整个栏目不显示
 const AD_DAYS = 60;
-const adEnd = a => { const d = new Date(a.date + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + (a.days || AD_DAYS)); return d.toISOString().slice(0, 10); };
-const todayISO = new Date().toISOString().slice(0, 10);
-const ads = (() => { try { return require("./ads.js"); } catch (e) { return []; } })().filter(a => adEnd(a) >= todayISO).sort((a, b) => b.date.localeCompare(a.date));
 const catName = id => (CATS.find(c => c[0] === id) || [id, id])[1];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const WEEK = ["日", "一", "二", "三", "四", "五", "六"];
@@ -23,7 +20,7 @@ const today = new Date();
 const todayStr = `${today.getFullYear()}年${today.getMonth() + 1}月${today.getDate()}日 星期${WEEK[today.getDay()]}`;
 const A = cfg.accent;
 
-const css = `*{box-sizing:border-box}body{margin:0;background:#F4F2EF;color:#1F1F1F;font:16px/1.7 "PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+const css = `*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#F4F2EF;color:#1F1F1F;font:16px/1.7 "PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
 a{color:#1F1F1F;text-decoration:none}a:hover{color:${A}}h1,h2,h3,p{margin:0}
 .w{max-width:1200px;margin:0 auto;padding:0 20px}
 .top{background:#1F1F1F;color:#D9D9D9;font-size:13px}.top .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:7px 20px}.top a{color:#D9D9D9}
@@ -45,6 +42,14 @@ article.box{padding:28px}article h1{font-size:30px;line-height:1.4;font-weight:9
 .lead{font-size:18px;color:#3D3D3D;margin:14px 0}.pts{background:#FBF3F4;border-left:0;padding:14px 18px;margin:16px 0}.pts ul{margin:6px 0 0;padding-left:20px}
 article .body p{margin:0 0 16px;font-size:17px}.src{background:#F4F2EF;padding:14px 18px;margin-top:20px;font-size:14px}.src a{color:${A};text-decoration:underline}.src ul{margin:6px 0 0;padding-left:20px}
 .ad{padding:16px 0;border-bottom:1px solid #ECE8E3}.ad:last-child{border-bottom:0}.ad h3{font-size:18px;line-height:1.5}.ad p{color:#3D3D3D;font-size:15px;margin:4px 0}.adt{display:inline-block;background:${A};color:#fff;font-size:13px;padding:1px 8px;margin-right:8px;vertical-align:2px}.adp{font-weight:700;color:${A}}.how{background:#FBF3F4;padding:14px 18px;font-size:15px}.how ol{margin:6px 0 0;padding-left:20px}
+.btn,.btn2{font:inherit;font-size:15px;padding:8px 16px;cursor:pointer;border:1px solid ${A}}.btn{background:${A};color:#fff;font-weight:700}.btn2{background:#fff;color:${A}}.btn:disabled{opacity:.5}
+.abtn{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.fbox{background:#FBF3F4;padding:16px;margin:12px 0}.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;position:relative}.fgrid label{display:flex;flex-direction:column;font-size:14px;color:#4A4A4A;gap:3px}.fgrid .full{grid-column:1/-1}.fgrid .chk{flex-direction:row;align-items:flex-start;gap:8px}
+.fgrid input,.fgrid select,.fgrid textarea,.frow input,.frow select{font:inherit;font-size:16px;padding:7px 9px;border:1px solid #CFC8C0;background:#fff;width:100%;min-width:0}.fgrid .chk input{width:auto;margin-top:5px}
+.fmsg{font-size:15px;margin-top:6px}.fmsg.ok{color:#1E6B34;font-weight:700}.fmsg.bad{color:${A};font-weight:700}
+.filt{margin:16px 0 4px;padding-top:12px;border-top:1px solid #ECE8E3}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{font:inherit;font-size:14px;padding:4px 12px;border:1px solid #CFC8C0;background:#fff;cursor:pointer}.chip.on{background:${A};border-color:${A};color:#fff}
+.frow{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}.frow select{width:auto;flex:0 1 160px}.frow input{flex:1 1 160px;width:auto}
+.adc{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;margin-top:6px}.adc a{color:${A}}.ad.hl{background:#FFF8E5}#adminbox .ad .ad{border:0;padding:0}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 .disc{font-size:13px;color:#6B6B6B;margin-top:16px}
 footer{background:#1F1F1F;color:#D9D9D9;font-size:13px}footer .w{padding:26px 20px;display:flex;flex-direction:column;gap:8px}footer a{color:#fff;margin-right:18px}
 @media(max-width:760px){.hero,.cats{grid-template-columns:minmax(0,1fr)}.logo{font-size:30px}nav a{padding:10px 11px;font-size:15px}article.box{padding:18px}article h1{font-size:24px}}`;
@@ -59,7 +64,7 @@ function page(file, title, desc, body, opt = {}) {
 <div class="w">${body}</div>
 <footer><div class="w"><div><a href="about.html">关于我们</a><a href="corrections.html">更正声明</a><a href="privacy.html">隐私政策</a><a href="mailto:${cfg.contactEmail}">联系编辑</a></div><p>本站新闻由编辑根据挪威公开报道和官方信息，用中文撰写的摘要与解读，每篇均注明原文出处。${(cfg.editors || [["责任编辑", cfg.editor]]).map(([r, n]) => `${r}：${esc(n)}`).join(" · ")} · 联系邮箱：${cfg.contactEmail}</p><p>© ${today.getFullYear()} ${cfg.brand}</p></div></footer>
 <script>if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js").catch(function(){})}window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window._ip=e;var b=document.getElementById("ib");if(b)b.style.display="inline-block"});</script><script>try{var t=new Date(),w="日一二三四五六";document.getElementById("d").textContent=t.getFullYear()+"年"+(t.getMonth()+1)+"月"+t.getDate()+"日 星期"+w[t.getDay()]}catch(e){}</script><script>(function(){var el=document.getElementById("ep");if(!el)return;function z(n){return(n<10?"0":"")+n}var d=new Date(),u="https://www.hvakosterstrommen.no/api/v1/prices/"+d.getFullYear()+"/"+z(d.getMonth()+1)+"-"+z(d.getDate())+"_NO1.json";fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){var now=Date.now(),c=null,lo=1e9,hi=-1e9;a.forEach(function(x){var s=new Date(x.time_start).getTime(),e=new Date(x.time_end).getTime();if(now>=s&&now<e)c=x;lo=Math.min(lo,x.NOK_per_kWh);hi=Math.max(hi,x.NOK_per_kWh)});if(!c)throw 0;el.textContent=(c.NOK_per_kWh*100).toFixed(0)+" øre";document.getElementById("epn").textContent="现在 · 今天最低 "+(lo*100).toFixed(0)+" / 最高 "+(hi*100).toFixed(0)+" øre/kWh，不含增值税和电网费"}).catch(function(){el.innerHTML='<a href="https://www.hvakosterstrommen.no/" rel="noopener" style="font-size:15px">点此查看今日电价</a>'})})()</script>
-</body></html>`;
+${ADS_ON ? '<script src="canting.js" defer></script>' : ""}</body></html>`;
  fs.writeFileSync(path.join(out, file), html);
 }
 
@@ -186,7 +191,7 @@ const side = () => `<aside class="side">
 ${cfg.fuel ? `<div class="el"><div class="meta">油价 · 全国参考价（每升）</div><div style="display:flex;gap:18px;flex-wrap:wrap"><div><div class="meta">95号汽油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.bensin)} kr</div></div><div><div class="meta">柴油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.diesel)} kr</div></div></div><div class="meta">更新：${esc(cfg.fuel.updated)} · 来源：<a href="${esc(cfg.fuel.url)}" rel="noopener" style="display:inline;color:${A}">${esc(cfg.fuel.source)}</a>，各加油站价格差别很大</div></div>` : ""}
 <a href="https://ruter.no/" rel="noopener">Oslo公交实时查询（Ruter）</a><a href="https://www.vy.no/" rel="noopener">火车时刻和晚点（Vy）</a><a href="https://entur.no/" rel="noopener">全国公交火车查询（Entur）</a><a href="https://www.vegvesen.no/trafikk/" rel="noopener">路况和封路（公路局）</a><a href="https://www.yr.no/" rel="noopener">天气预报（Yr）</a><a href="https://www.hvakosterstrommen.no/" rel="noopener">全天电价走势</a><a href="https://www.drivstoffappen.no/" rel="noopener">附近加油站油价（DrivstoffAppen）</a><a href="https://eiendomnorge.no/boligprisstatistikk/" rel="noopener">每月房价统计（Eiendom Norge）</a></div>
 <div class="box tools"><div class="bt">常用官网</div><a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/" rel="noopener">挪威克朗汇率（央行）</a><a href="https://www.udi.no/" rel="noopener">移民局（UDI）</a><a href="https://www.skatteetaten.no/" rel="noopener">税务局</a><a href="https://www.nav.no/" rel="noopener">福利局（NAV）</a></div>
-${!ADS_ON ? "" : `<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div>${ads.length ? `<div class="list">${ads.slice(0, 4).map(a => `<a href="canting.html#${esc(a.id)}">【${esc(a.type)}】${esc(a.title)}<span class="meta"> · ${esc(a.city)}</span></a>`).join("")}</div>` : '<p style="font-size:15px;color:#4A4A4A">餐馆、外卖店出售转让，求购合伙，欢迎卖家自己投稿：${cfg.adsEmail || cfg.contactEmail}</p>'}<p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 / 我要登广告 ›</a></p></div>`}
+${!ADS_ON ? "" : `<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div><div class="list" id="sideads"><p class="empty">正在读取…</p></div><p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 / 免费登广告 ›</a></p></div>`}
 <div class="box"><div class="bt">投稿爆料</div><p style="font-size:15px;color:#4A4A4A">身边有新鲜事、华人活动或商家开业？欢迎来信：<a href="mailto:${cfg.contactEmail}" style="color:${A}">${cfg.contactEmail}</a></p></div>
 </aside>`;
 
@@ -209,21 +214,40 @@ for (const [id, n] of CATS) {
  `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古書一頁", hook: "每天濃縮一部經典", quotes: ["人之初性本善", "玉不琢不成器人不學不知義", "勤有功戲無益"] }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0, serif: id === "guxue" });
 }
 
-// 餐馆买卖栏目
-const adCard = a => `<div class="ad" id="${esc(a.id)}"><h3><span class="adt">${esc(a.type)}</span>${esc(a.title)}</h3><div class="meta">${esc(a.city)} · 上线 ${cn(a.date)} · 有效至 ${cn(adEnd(a))} · 编号 ${esc(a.id)}</div>${a.price ? `<p>价格：<span class="adp">${esc(a.price)}</span></p>` : ""}${(Array.isArray(a.desc) ? a.desc : [a.desc || ""]).filter(Boolean).map(x => `<p>${esc(x)}</p>`).join("")}<p>联系：${esc(a.contact)}</p></div>`;
-const adSubject = encodeURIComponent("餐馆买卖广告投稿");
-const adBody = encodeURIComponent("类型（出售/转让/求购/出租/合伙）：\n标题：\n地点（城市）：\n价格：\n介绍（面积、座位、租金和租约、营业额、转让原因等）：\n公开联系方式（电话/邮箱/微信）：\n我同意在挪威头条公开以上联系方式：是\n");
-if (ADS_ON) page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙信息，卖家自己投稿，编辑审核后刊登。",
+// 餐馆买卖栏目：客户自己登广告（数据在 Cloudflare KV，接口 functions/api/ads.js，前端 static/canting.js）
+const adFields = (pfx) => `<label>类型<select name="type" required><option value="">请选择</option>${["出售", "转让", "求购", "出租", "合伙", "招聘", "求职"].map(t => `<option>${t}</option>`).join("")}</select></label>
+<label>城市<input name="city" maxlength="40" required placeholder="如 Oslo、Bergen、Drammen"></label>
+<label class="full">标题<input name="title" maxlength="60" required placeholder="如：Drammen市中心中餐馆转让，60座"></label>
+<label>价格<input name="price" maxlength="40" placeholder="如 1,200,000 kr 或 面议"></label>
+<label>联系人<input name="name" maxlength="40" placeholder="称呼，如 王先生"></label>
+<label class="full">介绍<textarea name="desc" rows="6" maxlength="2000" required placeholder="面积、座位、租金和租约、营业额、设备、转让原因等"></textarea></label>
+<label>电话<input name="phone" maxlength="30" inputmode="tel"></label>
+<label>邮箱<input name="email" type="email" maxlength="80"></label>
+<label>微信<input name="wechat" maxlength="40"></label>`;
+if (ADS_ON) page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙、招聘求职信息，客户自己免费登广告，马上显示。",
 `<div class="main"><div class="col"><section class="box"><div class="bt">餐馆买卖</div>
-<p style="color:#4A4A4A;font-size:15px;margin-bottom:12px">挪威各地餐馆、外卖店、亚洲超市的出售、转让、求购和合伙信息，由卖家或买家本人投稿，编辑审核后刊登，有效期${AD_DAYS}天。</p>
-${ads.map(adCard).join("") || '<p class="empty">目前还没有广告。想出售或转让餐馆？按下面的方法投稿，审核后就会出现在这里。</p>'}
+<p style="color:#4A4A4A;font-size:15px">挪威各地餐馆、外卖店、亚洲超市的出售、转让、求购、出租、合伙，以及餐馆招聘求职。客户自己免费登广告，提交后马上显示，有效期${AD_DAYS}天，可随时修改、续期或删除。</p>
+<div class="abtn"><button type="button" class="btn" data-show="postbox">免费登广告</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button></div>
+<div id="postbox" class="fbox" hidden><div class="bt">免费登广告</div><form id="postform" class="fgrid">${adFields()}
+<label>管理密码<input name="password" type="password" minlength="6" required placeholder="至少6位，修改删除时用"></label>
+<label>再输一次密码<input name="password2" type="password" minlength="6" required></label>
+<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<label class="full chk"><input type="checkbox" name="agree" required> 我同意在${cfg.brand}公开以上联系方式，内容真实，并遵守本页下方的使用说明</label>
+<div class="full"><button type="submit" class="btn">提交并发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
+<div id="managebox" class="fbox" hidden><div class="bt">管理我的广告</div><form id="manageform" class="fgrid" onsubmit="return false">
+<label>广告编号<input name="id" inputmode="numeric" placeholder="6位数字"></label><label>管理密码<input name="password" type="password"></label>
+<div class="full abtn"><button type="button" class="btn" id="mget">修改</button><button type="button" class="btn2" id="mrenew">续期${AD_DAYS}天</button><button type="button" class="btn2" id="mdel">删除</button></div></form>
+<form id="editform" class="fgrid" hidden>${adFields()}<div class="full"><button type="submit" class="btn">保存修改</button></div></form><p id="managemsg" class="fmsg"></p></div>
+<div class="filt"><div id="ftypes" class="chips"></div><div class="frow"><select id="fcity"><option value="">全部城市</option></select><input id="fkw" type="search" placeholder="搜索关键词"><span id="adcount" class="meta"></span></div></div>
+<div id="adlist"><p class="empty">正在读取…</p></div>
 </section>
-<section class="box"><div class="bt">我要登广告</div><div class="how"><ol>
-<li>写好以下信息：类型（出售 / 转让 / 求购 / 出租 / 合伙）、标题、所在城市、价格、介绍（面积、座位、租金和租约、营业额、转让原因等），以及愿意公开的联系方式。</li>
-<li>发邮件到 <a href="mailto:${cfg.adsEmail || cfg.contactEmail}?subject=${adSubject}&body=${adBody}" style="color:${A}">${cfg.adsEmail || cfg.contactEmail}</a>，邮件标题写「餐馆买卖广告投稿」。</li>
-<li>编辑审核后上线，有效期${AD_DAYS}天。成交了或想修改、提前撤下，来信写明广告编号即可。</li></ol>
-<p style="margin-top:8px">投稿即表示您同意本站公开您填写的联系方式。请不要在广告里写身份证号、银行账号等个人敏感信息。</p></div></section>
-<p class="disc">本栏广告由投稿人提供，${cfg.brand}只做基本审核，不核实经营数据，也不参与交易。买卖前请自己实地查看，核对 Brønnøysundregistrene 公司登记、租约和账目，必要时请会计或律师把关；不要在见面和签约前付定金，谨防诈骗。</p>
+<section class="box" id="adminbox" hidden><div class="bt">管理员</div><div class="frow"><input id="apw" type="password" placeholder="管理员密码"><button type="button" class="btn" id="aload">读取全部广告</button></div><div id="alist"></div></section>
+<section class="box"><div class="bt">使用说明</div><div class="how"><ol>
+<li>登广告免费，不用注册。填好表格、设一个管理密码，提交后马上显示，并给您一个6位数的广告编号。</li>
+<li>请记下编号和密码。以后点「管理我的广告」，输入编号和密码就能修改、续期或删除。密码忘了请来信 ${cfg.contactEmail}。</li>
+<li>每条广告有效${AD_DAYS}天，到期自动下线；到期前可以续期。</li>
+<li>只能登真实的餐馆买卖、租赁、合伙和招聘求职信息。不要写身份证号、银行账号等敏感信息，不要放网址。虚假、诈骗、违法或重复的广告，本站会直接删除。</li></ol></div>
+<p class="disc">本栏广告由客户自己发布，${cfg.brand}不核实内容，也不参与交易。买卖前请实地查看，核对 Brønnøysundregistrene 公司登记、租约和账目，必要时请会计或律师把关；见面和签约前不要付定金，谨防诈骗。发现可疑广告请来信 ${cfg.contactEmail} 并写明编号。</p></section>
 </div>${side()}</div>`, { on: "canting" });
 
 // 文章页
@@ -248,7 +272,7 @@ ${rel.length ? `<section class="box"><div class="bt">相关阅读</div>${rel.map
 const simple = (f, t, d, h) => page(f, t, d, `<div class="main"><div class="col"><article class="box"><h1>${t}</h1><div class="body">${h}</div></article></div>${side()}</div>`);
 simple("about.html", "关于我们", "挪威头条是用中文报道挪威新闻的独立网站。", `<p>${cfg.brand}是一个用中文报道挪威新闻的独立网站，读者是在挪威生活、学习和工作的华人，以及关心挪威的中文读者。</p><p>我们的做法：编辑阅读挪威媒体报道和政府、央行、移民局等官方信息，用自己的话写成中文摘要和解读，每篇文章都注明原文出处和链接，方便读者核对。我们不复制原文，也不使用未经授权的图片。</p><p>本站内容只供参考，涉及法律、税务、移民和理财的问题，请以官方信息或专业人士意见为准。</p><p>${(cfg.editors || [["责任编辑", cfg.editor]]).map(([r, n]) => `${r}：${esc(n)}`).join("<br>")}<br>联系邮箱：${cfg.contactEmail}</p>`);
 simple("corrections.html", "更正声明", "挪威头条的更正政策。", `<p>我们尽力保证内容准确。如果您发现文章有事实错误、翻译错误或过时信息，请发邮件到 ${cfg.contactEmail}，写明文章标题和问题所在。</p><p>核实后，我们会尽快修改，并在文章中注明更正内容和日期。</p>`);
-simple("privacy.html", "隐私政策", "挪威头条隐私政策。", `<p>${cfg.brand}目前不要求注册账号，也不通过表单收集您的个人信息。</p><p>网站由第三方服务商托管，服务商可能为运行和安全需要处理IP地址等技术数据。日后如果加入访问统计、广告或邮件订阅，我们会更新本政策，并在需要时请求您的同意。</p><p>如有疑问，请联系 ${cfg.contactEmail}。</p>`);
+simple("privacy.html", "隐私政策", "挪威头条隐私政策。", `<p>${cfg.brand}不要求注册账号。新闻栏目不收集您的个人信息。</p><p>「餐馆买卖」栏目：您自己登广告时填写的联系人、电话、邮箱、微信会按您的同意公开显示在广告里；管理密码只保存加密后的结果；为防止滥发，我们会临时记录加密处理后的IP地址，一天后自动删除。广告到期30天后自动彻底删除，您也可以随时用编号和密码自己删除，或来信要求删除。</p><p>网站由第三方服务商托管，服务商可能为运行和安全需要处理IP地址等技术数据。日后如果加入访问统计、广告或邮件订阅，我们会更新本政策，并在需要时请求您的同意。</p><p>如有疑问，请联系 ${cfg.contactEmail}。</p>`);
 simple("install.html", "把挪威头条装到手机上", "一步一步教你把挪威头条安装到苹果或安卓手机桌面。", `<p class="lead">装好以后，手机桌面上会有一个红色的「挪威头条」图标，点开就能看新闻，和普通App一样，不占多少空间，完全免费。</p>
 <p><button id="ib" onclick="window._ip&&window._ip.prompt()" style="display:none;background:${A};color:#fff;border:0;padding:12px 22px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit">一键安装到手机</button></p>
 <h2 style="font-size:20px;margin:18px 0 8px">苹果手机（iPhone）</h2><ol style="font-size:17px;line-height:1.9"><li>用 <b>Safari</b> 浏览器打开 nwtoutiao.com（微信里打开的话，先点右上角「…」选「在Safari中打开」）</li><li>点屏幕下方的 <b>分享按钮</b>（方框加向上箭头）</li><li>往下滑，选 <b>「添加到主屏幕」</b></li><li>点右上角 <b>「添加」</b>，完成</li></ol>
