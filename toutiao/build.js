@@ -223,7 +223,7 @@ const head = (name, btns) => `<div class="bt" style="display:flex;justify-conten
 const adminBox = closed => `<section class="box" id="adminbox" hidden><div class="bt">管理员</div><div class="frow"><input id="apw" type="password" placeholder="管理员密码"><button type="button" class="btn" id="aload">读取全部</button></div>${closed ? `<div class="frow" style="margin-top:10px"><input id="pname" placeholder="新发布人名字，如 张会长"><button type="button" class="btn2" id="padd">添加发布人</button></div><div id="plist"></div>` : ""}<div id="alist"></div></section>`;
 
 function openBoard(f, name, desc, btn, ph) {
- const fields = `<label class="full">介绍 <b style="color:${A}">*</b><textarea name="desc" rows="9" maxlength="3000" required placeholder="${ph}"></textarea></label>
+ const fields = `<label class="full"><span>介绍 <b style="color:${A}">*</b></span><textarea name="desc" rows="9" maxlength="3000" required placeholder="${ph}"></textarea></label>
 <label>国家<select name="country">${["挪威", "瑞典", "丹麦", "芬兰", "冰岛", "其他"].map(c => `<option>${c}</option>`).join("")}</select></label>`;
  const contact = `<label class="full">邮箱或电话（不公开，建议填）<input name="contact" maxlength="100"><span class="meta">有人给你留言时，用「管理我的广告」就能看到。这里填的不会公开。</span></label>`;
  page(f + ".html", name, desc,
@@ -247,8 +247,8 @@ function closedBoard(f, name, desc, kinds) {
 <div id="postbox" class="fbox" hidden><div class="bt">发布（只有指定的人能发）</div><form id="postform" class="fgrid">
 <label>发布人名字<input name="poster" maxlength="40" required></label><label>发布密码<input name="ppw" type="password" required></label>
 ${kinds ? `<label>类别<select name="kind">${kinds.map(k => `<option value="${k}">${k === "历届会长" ? "历届会长介绍" : k}</option>`).join("")}</select></label>` : ""}
-<label class="full">标题 <b style="color:${A}">*</b><input name="title" maxlength="80" required></label>
-<label class="full">内容 <b style="color:${A}">*</b><textarea name="desc" rows="10" maxlength="5000" required></textarea></label>
+<label class="full"><span>标题 <b style="color:${A}">*</b></span><input name="title" maxlength="80" required></label>
+<label class="full"><span>内容 <b style="color:${A}">*</b></span><textarea name="desc" rows="10" maxlength="5000" required></textarea></label>
 ${photoField}
 <div class="full"><button type="submit" class="btn">发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
 <div id="managebox" hidden></div>
