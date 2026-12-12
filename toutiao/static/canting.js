@@ -59,7 +59,7 @@
   function render() {
     var box = $("adlist"); if (!box) return;
     box.innerHTML = "";
-    if (!all.length) { box.appendChild(el("p", "empty", MEDIA ? "还没有内容，欢迎发第一条！" : OPEN ? "目前还没有广告。" : "还没有内容。")); return; }
+    if (!all.length) { box.appendChild(el("p", "empty", OPEN ? "本栏目正在建设中，欢迎发布第一条。" : "本栏目正在建设中，敬请期待。")); return; }
     var kinds = LB.getAttribute("data-kinds");
     if (kinds) {
       kinds.split(",").reverse().forEach(function (k) {
@@ -79,7 +79,7 @@
       var side = $("sideads");
       if (side) {
         side.innerHTML = "";
-        if (!all.length) side.appendChild(el("p", "empty", "目前还没有广告。"));
+        if (!all.length) side.appendChild(el("p", "empty", "正在建设中"));
         all.slice(0, 4).forEach(function (a) { var first = String(a.desc || "").split("\n")[0]; var l = el("a", "", first.length > 40 ? first.slice(0, 40) + "…" : first); l.href = "canting.html#ad-" + a.id; side.appendChild(l); });
       }
     }).catch(function (e) {

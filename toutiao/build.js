@@ -204,8 +204,8 @@ page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政�
 `<div class="tick"><span class="tag">快讯</span><span>${ticker}</span></div>
 <div class="main"><div class="col">
 <div class="box hero"><a href="${link(top)}"><h2>${esc(top.title)}</h2><p>${esc(top.lead)}</p><div class="meta" style="margin-top:8px">${catName(top.cat)} · ${cn(top.date)}</div></a>
-<div><div class="bt">今日要闻</div><div class="list">${posts.slice(1, 7).map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">更多新闻即将上线</p>'}</div></div></div>
-<div class="cats">${CATS.slice(1).map(([id, n]) => { const ps = posts.filter(p => p.cat === id).slice(0, 3); return `<section class="box"><div class="bt"><a href="${id}.html">${n}</a></div><div class="list">${ps.map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">本栏目文章即将上线</p>'}</div></section>`; }).join("")}</div>
+<div><div class="bt">今日要闻</div><div class="list">${posts.slice(1, 7).map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">正在建设中</p>'}</div></div></div>
+<div class="cats">${CATS.slice(1).map(([id, n]) => { const ps = posts.filter(p => p.cat === id).slice(0, 3); return `<section class="box"><div class="bt"><a href="${id}.html">${n}</a></div><div class="list">${ps.map(p => `<a href="${link(p)}">${esc(p.title)}</a>`).join("") || '<p class="empty">本栏目正在建设中</p>'}</div></section>`; }).join("")}</div>
 <section class="box"><div class="bt">最新文章</div>${posts.slice(0, 10).map(item).join("")}</section>
 </div>${side()}</div>`, { on: "home", ld: { "@context": "https://schema.org", "@type": "WebSite", name: cfg.brand, url: cfg.domain, inLanguage: "zh-CN" } });
 
@@ -213,7 +213,7 @@ page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政�
 for (const [id, n] of CATS) {
  const ps = posts.filter(p => p.cat === id); if (id === "guxue") ps.sort((a, b) => ((GX_BOOKS[a.book] || {}).no || 999) - ((GX_BOOKS[b.book] || {}).no || 999)); // 古书按成书年代排列
  page(id + ".html", n, `挪威头条「${n}」栏目：用中文读懂挪威的${n}新闻。`,
- `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古書一頁", hook: "每天濃縮一部經典", quotes: ["人之初性本善", "玉不琢不成器人不學不知義", "勤有功戲無益"] }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0, serif: id === "guxue" });
+ `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古書一頁", hook: "每天濃縮一部經典", quotes: ["人之初性本善", "玉不琢不成器人不學不知義", "勤有功戲無益"] }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目正在建设中，敬请期待。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0, serif: id === "guxue" });
 }
 
 // 用户发布栏目（数据在 Cloudflare KV，接口 functions/api/ads.js，前端 static/canting.js）
