@@ -2,6 +2,100 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "nettleie-increase-january-2027-elvia-glitre-bkk-arva",
+ "cat": "qian",
+ "date": "2026-12-12",
+ "title": "1月1日起电网费（nettleie）上涨：Elvia涨13%，BKK一般家庭每月约多付200 kr，Arva涨3.9%",
+ "lead": "多家电网公司已在12月初宣布，2027年1月1日起提高nettleie。主要原因是Statnett全国主干网收费大幅上调。新年后的电费账单会受影响，下面整理几家大公司公布的数字。",
+ "points": [
+  "Elvia：含税平均上涨约13%，年用电14,000 kWh的普通住宅每月约多100 kr",
+  "Glitre Nett：年用电20,000 kWh的客户每月约多100 kr",
+  "BKK（Vestland）：年用电15,000 kWh的家庭平均每月约多200 kr，夜间低价时段改为20:00–08:00",
+  "Arva（Nord-Norge）：家庭和小企业上涨3.9%，多数家庭每年多250–340 kr"
+ ],
+ "body": [
+  "电网费（nettleie）是电费账单中付给本地电网公司的那一部分，和电价本身分开计算。12月初，多家电网公司通过NTB新闻稿宣布，从2027年1月1日起上调电网费。这些消息发布于12月1日至8日，新价格从新年起生效，所以在这里集中整理一下，方便读者核对自己所在地区。",
+  "Elvia（12月1日公布）：Elvia称自己是挪威面积最大的电网区域。按公司公布的表格（含税，与2026年下半年相比），年用电8,000 kWh的公寓每年从约4,900 kr涨到约5,500 kr；年用电14,000 kWh的普通住宅从约9,400 kr涨到约10,600 kr，每月约多100 kr；年用电25,000 kWh的独栋房屋从约15,700 kr涨到约17,600 kr。Elvia解释，Statnett在电网费里所占的份额将从约11%升到约19%，网损成本也预计上升。",
+  "Glitre Nett（12月1日公布）：这家公司是全国第二大电网公司，约有42.5万客户，服务Agder、Buskerud、部分Østfold和Akershus、Hadeland以及Askøy。公司说，年用电20,000 kWh的客户1月起每月约多付100 kr，原因包括Statnett收费提高、利率、运营和材料成本上升。",
+  "BKK（12月1日公布）：BKK在Vestland（从Sunnfjord到Etne）约有46万客户。年用电15,000 kWh的家庭平均每月约多付200 kr，这是全年平均数，不是每张账单都固定多出这么多。另外，从1月1日起，BKK的夜间低价时段改为20:00到次日08:00，夜间价格是白天的一半。把洗衣机、洗碗机、电动车充电挪到晚上，可以省一些钱。",
+  "Arva（12月8日公布）：Arva是Nord-Norge最大的电网公司，2025、2026两年电网费都没涨。2027年起家庭和小企业上涨3.9%，多数家庭每年多付约250–340 kr，即每月约20–30 kr。",
+  "需要注意：以上都是各公司自己公布的估算，实际多付多少取决于你的用电量和用电时段，也有各种电费税（elavgift）另算。其他地区的电网公司也可能调整价格，具体请查看本地电网公司官网或新年第一张账单，以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Elvia（NTB新闻稿）：Nasjonal nettutbygging og strømpriser øker nettleien",
+   "https://kommunikasjon.ntb.no/pressemelding/19159159/nasjonal-nettutbygging-og-strompriser-oker-nettleien-kostnaden-opp-med-100-kr-i-maneden-for-en-gjennomsnittsbolig?lang=no"
+  ],
+  [
+   "Glitre Nett（NTB新闻稿）：Nye nettleiepriser fra 1. januar 2027",
+   "https://kommunikasjon.ntb.no/pressemelding/19158668/nye-nettleiepriser-fra-1-januar-2027?lang=no"
+  ],
+  [
+   "BKK（NTB新闻稿）：Varsler økt nettleie fra 1. januar 2027",
+   "https://kommunikasjon.ntb.no/pressemelding/19159961/varsler-okt-nettleie-fra-1-januar-2027?publisherId=17848812"
+  ],
+  [
+   "Arva（NTB新闻稿）：Arva øker nettleia med 3,9 prosent",
+   "https://kommunikasjon.ntb.no/pressemelding/19163883/arva-oker-nettleia-med-39-prosent?publisherId=17848600"
+  ]
+ ]
+},
+{
+ "slug": "china-central-economic-work-conference-december-2026",
+ "cat": "zhongbei",
+ "date": "2026-12-12",
+ "title": "中国中央经济工作会议定调2027年：扩大内需放在首位，承诺推动更平衡的贸易、适当扩大进口",
+ "lead": "中国一年一度的中央经济工作会议于12月9日至10日在北京召开，为2027年经济工作定调。据路透社和《南华早报》报道，扩大内需继续排在首位，同时提出推动贸易更加平衡。",
+ "points": [
+  "会议12月9–10日举行，扩大内需仍是明年经济工作的首要任务",
+  "提出“适当扩大进口”，推动贸易平衡发展，但产业政策未见大的转向",
+  "财政政策继续“更加积极”，并提到降息、增加银行流动性",
+  "增长目标通常要到明年3月全国人大会议才正式公布，目前尚未确认"
+ ],
+ "body": [
+  "中央经济工作会议是中国每年年底最重要的经济会议之一，用来确定下一年的经济政策方向。据路透社12月10日的报道，今年的会议在12月9日至10日召开。《南华早报》报道，会议把扩大国内需求放在明年经济议程的首位，同时强调统筹发展和安全。",
+  "贸易方面：路透社报道，会议承诺推动“更加平衡的贸易”，提出适当扩大进口。分析人士认为这更多是政策的延续，中国的产业政策没有出现大的转向。中国每年的贸易顺差已超过1万亿美元，这一直是欧美关注的焦点。",
+  "宏观政策方面：会议延续“更加积极”的财政政策，同时控制债务风险；货币政策方面提到降低利率、增加银行体系流动性。科技和产业升级也被列为重点，但排序在扩大内需之后，和去年一样。",
+  "增长目标：路透社指出，具体增长目标一般在会议上确定，但要到明年3月全国人大会议时才正式公布。有分析人士预计在4.5%到5%之间，这只是外界估计，以官方公布为准。",
+  "和挪威有什么关系：中国是挪威海产品、化肥等的重要市场，同时挪威也大量进口中国的电动车和消费品。本站12月12日已报道中挪围绕电动车关税的讨论。中国是否真的扩大进口、内需能否回暖，会影响挪威出口企业的订单，也值得在挪威做中挪贸易的华人留意。"
+ ],
+ "sources": [
+  [
+   "Reuters（Internazionale转载）：China says it will aim for more balanced trade",
+   "https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/china-says-it-will-aim-for-more-balanced-trade-as-another-trump-xi-meet-looms"
+  ],
+  [
+   "South China Morning Post：China focuses on domestic demand, security amid 'global shifts' at key meeting",
+   "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting"
+  ]
+ ]
+},
+{
+ "slug": "rv13-hjelmeland-closure-blasting-dec-15-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-12",
+ "title": "Rv. 13 Hjelmeland以南下周二封路：12月15日11:00–12:30爆破作业，经Fister绕行",
+ "lead": "Statens vegvesen通知，Rv. 13在Hjelmeland以南的Utsikten Motell附近将于12月15日（周二）上午短时封闭，进行爆破作业。",
+ "points": [
+  "封闭时间：12月15日11:00至12:30",
+  "地点：Rv. 13 Hjelmeland以南，Utsikten Motell一带",
+  "绕行：经Fister，走Fv. 4674和Fv. 4678，有路标指引",
+  "3.5吨以上车辆不建议走绕行路线，因为部分路段较窄"
+ ],
+ "body": [
+  "据Statens vegvesen 12月11日发布的新闻稿，Rv. 13在Hjelmeland以南、Utsikten Motell附近正在进行冰崩和落石防护工程，其中一项爆破作业需要临时封路。",
+  "封闭时间定在12月15日（周二）11:00到12:30，大约一个半小时。封路期间会设置绕行路标，车辆经Fister绕行，走Fv. 4674和Fv. 4678。",
+  "注意：Statens vegvesen建议3.5吨以上的车辆不要走这条绕行路线，因为部分路段比较窄。开货车、房车或拖挂车的司机最好避开这个时段。",
+  "如果你那天要经过这一段，建议提前出发或避开11点到12点半。爆破作业可能因天气等原因调整，出发前请查看Statens vegvesen的路况信息（vegvesen.no/trafikk），以官方为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen（NTB新闻稿）：RV13 sør for Hjelmeland stenges en kort periode grunnet sprengningsarbeid",
+   "https://kommunikasjon.ntb.no/pressemelding/19173312/rv13-sor-for-hjelmeland-stenges-en-kort-periode-grunnet-sprengningsarbeid-ved-utsikten-motell?lang=no"
+  ]
+ ]
+},
+{
  "slug": "trondheim-spektrum-fire-update-saturday-dec-12",
  "cat": "yaowen",
  "date": "2026-12-12",
