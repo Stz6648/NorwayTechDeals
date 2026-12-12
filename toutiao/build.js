@@ -191,7 +191,7 @@ const side = () => `<aside class="side">
 ${cfg.fuel ? `<div class="el"><div class="meta">油价 · 全国参考价（每升）</div><div style="display:flex;gap:18px;flex-wrap:wrap"><div><div class="meta">95号汽油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.bensin)} kr</div></div><div><div class="meta">柴油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.diesel)} kr</div></div></div><div class="meta">更新：${esc(cfg.fuel.updated)} · 来源：<a href="${esc(cfg.fuel.url)}" rel="noopener" style="display:inline;color:${A}">${esc(cfg.fuel.source)}</a>，各加油站价格差别很大</div></div>` : ""}
 <a href="https://ruter.no/" rel="noopener">Oslo公交实时查询（Ruter）</a><a href="https://www.vy.no/" rel="noopener">火车时刻和晚点（Vy）</a><a href="https://entur.no/" rel="noopener">全国公交火车查询（Entur）</a><a href="https://www.vegvesen.no/trafikk/" rel="noopener">路况和封路（公路局）</a><a href="https://www.yr.no/" rel="noopener">天气预报（Yr）</a><a href="https://www.hvakosterstrommen.no/" rel="noopener">全天电价走势</a><a href="https://www.drivstoffappen.no/" rel="noopener">附近加油站油价（DrivstoffAppen）</a><a href="https://eiendomnorge.no/boligprisstatistikk/" rel="noopener">每月房价统计（Eiendom Norge）</a></div>
 <div class="box tools"><div class="bt">常用官网</div><a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/" rel="noopener">挪威克朗汇率（央行）</a><a href="https://www.udi.no/" rel="noopener">移民局（UDI）</a><a href="https://www.skatteetaten.no/" rel="noopener">税务局</a><a href="https://www.nav.no/" rel="noopener">福利局（NAV）</a></div>
-${!ADS_ON ? "" : `<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div><div class="list" id="sideads"><p class="empty">正在读取…</p></div><p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 / 免费登广告 ›</a></p></div>`}
+${!ADS_ON ? "" : `<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div><div class="list" id="sideads"><p class="empty">正在读取…</p></div><p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 ›</a></p></div>`}
 <div class="box"><div class="bt">投稿爆料</div><p style="font-size:15px;color:#4A4A4A">身边有新鲜事、华人活动或商家开业？欢迎来信：<a href="mailto:${cfg.contactEmail}" style="color:${A}">${cfg.contactEmail}</a></p></div>
 </aside>`;
 
@@ -225,30 +225,21 @@ const adFields = (pfx) => `<label>类型<select name="type" required><option val
 <label>邮箱<input name="email" type="email" maxlength="80"></label>
 <label>微信<input name="wechat" maxlength="40"></label>`;
 if (ADS_ON) page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙、招聘求职信息，客户自己免费登广告，马上显示。",
-`<div class="main"><div class="col"><section class="box"><div class="bt">餐馆买卖</div>
-<p style="color:#4A4A4A;font-size:15px">挪威各地餐馆、外卖店、亚洲超市的出售、转让、求购、出租、合伙，以及餐馆招聘求职。客户自己免费登广告，提交后马上显示，有效期${AD_DAYS}天，可随时修改、续期或删除。</p>
-<div class="abtn"><button type="button" class="btn" data-show="postbox">免费登广告</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button></div>
-<div id="postbox" class="fbox" hidden><div class="bt">免费登广告</div><form id="postform" class="fgrid">${adFields()}
+`<div class="main" style="display:block"><div class="col"><section class="box"><div class="bt" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span>餐馆买卖</span><span class="abtn" style="margin:0"><button type="button" class="btn" data-show="postbox">登广告</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button></span></div>
+<div id="postbox" class="fbox" hidden><div class="bt">登广告</div><p class="meta">免费，不用注册。提交后马上显示，有效期${AD_DAYS}天。请记下广告编号和管理密码，以后修改、续期、删除要用。只登真实信息，不要写身份证号、银行账号或网址；虚假或重复的广告会被删除。</p><form id="postform" class="fgrid">${adFields()}
 <label>管理密码<input name="password" type="password" minlength="6" required placeholder="至少6位，修改删除时用"></label>
 <label>再输一次密码<input name="password2" type="password" minlength="6" required></label>
 <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-<label class="full chk"><input type="checkbox" name="agree" required> 我同意在${cfg.brand}公开以上联系方式，内容真实，并遵守本页下方的使用说明</label>
+<label class="full chk"><input type="checkbox" name="agree" required> 我同意在${cfg.brand}公开以上联系方式，内容真实。本站不核实广告内容，也不参与交易。</label>
 <div class="full"><button type="submit" class="btn">提交并发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
 <div id="managebox" class="fbox" hidden><div class="bt">管理我的广告</div><form id="manageform" class="fgrid" onsubmit="return false">
 <label>广告编号<input name="id" inputmode="numeric" placeholder="6位数字"></label><label>管理密码<input name="password" type="password"></label>
 <div class="full abtn"><button type="button" class="btn" id="mget">修改</button><button type="button" class="btn2" id="mrenew">续期${AD_DAYS}天</button><button type="button" class="btn2" id="mdel">删除</button></div></form>
 <form id="editform" class="fgrid" hidden>${adFields()}<div class="full"><button type="submit" class="btn">保存修改</button></div></form><p id="managemsg" class="fmsg"></p></div>
-<div class="filt"><div id="ftypes" class="chips"></div><div class="frow"><select id="fcity"><option value="">全部城市</option></select><input id="fkw" type="search" placeholder="搜索关键词"><span id="adcount" class="meta"></span></div></div>
 <div id="adlist"><p class="empty">正在读取…</p></div>
 </section>
 <section class="box" id="adminbox" hidden><div class="bt">管理员</div><div class="frow"><input id="apw" type="password" placeholder="管理员密码"><button type="button" class="btn" id="aload">读取全部广告</button></div><div id="alist"></div></section>
-<section class="box"><div class="bt">使用说明</div><div class="how"><ol>
-<li>登广告免费，不用注册。填好表格、设一个管理密码，提交后马上显示，并给您一个6位数的广告编号。</li>
-<li>请记下编号和密码。以后点「管理我的广告」，输入编号和密码就能修改、续期或删除。密码忘了请来信 ${cfg.contactEmail}。</li>
-<li>每条广告有效${AD_DAYS}天，到期自动下线；到期前可以续期。</li>
-<li>只能登真实的餐馆买卖、租赁、合伙和招聘求职信息。不要写身份证号、银行账号等敏感信息，不要放网址。虚假、诈骗、违法或重复的广告，本站会直接删除。</li></ol></div>
-<p class="disc">本栏广告由客户自己发布，${cfg.brand}不核实内容，也不参与交易。买卖前请实地查看，核对 Brønnøysundregistrene 公司登记、租约和账目，必要时请会计或律师把关；见面和签约前不要付定金，谨防诈骗。发现可疑广告请来信 ${cfg.contactEmail} 并写明编号。</p></section>
-</div>${side()}</div>`, { on: "canting" });
+</div></div>`, { on: "canting" });
 
 // 文章页
 for (const p of posts) {

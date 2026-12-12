@@ -28,15 +28,9 @@
 
   function render() {
     var box = $("adlist"); if (!box) return;
-    var city = $("fcity").value, kw = $("fkw").value.trim().toLowerCase();
-    var list = all.filter(function (a) {
-      return (curType === "全部" || a.type === curType) && (!city || a.city === city) &&
-        (!kw || (a.title + " " + a.desc + " " + a.city).toLowerCase().indexOf(kw) >= 0);
-    });
     box.innerHTML = "";
-    $("adcount").textContent = "共 " + list.length + " 条";
-    if (!list.length) { box.appendChild(el("p", "empty", all.length ? "没有符合条件的广告，换个条件试试。" : "目前还没有广告。想出售或转让餐馆？点上面的「免费登广告」，填完马上就能显示。")); return; }
-    list.forEach(function (a) { box.appendChild(card(a)); });
+    if (!all.length) { box.appendChild(el("p", "empty", "目前还没有广告。")); return; }
+    all.forEach(function (a) { box.appendChild(card(a)); });
     if (location.hash.indexOf("#ad-") === 0) { var t = document.getElementById(location.hash.slice(1)); if (t) { t.classList.add("hl"); t.scrollIntoView(); } }
   }
 
@@ -44,19 +38,11 @@
     return fetch(API, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
       if (d.error) throw new Error(d.error);
       all = d.ads || [];
-      var sel = $("fcity");
-      if (sel) {
-        var v = sel.value, cities = [];
-        all.forEach(function (a) { if (cities.indexOf(a.city) < 0) cities.push(a.city); });
-        cities.sort(); sel.innerHTML = '<option value="">全部城市</option>';
-        cities.forEach(function (c) { var o = el("option", "", c); o.value = c; sel.appendChild(o); });
-        sel.value = v;
-        render();
-      }
+      render();
       var side = $("sideads");
       if (side) {
         side.innerHTML = "";
-        if (!all.length) side.appendChild(el("p", "empty", "餐馆、外卖店出售转让，求购合伙，客户自己免费登广告。"));
+        if (!all.length) side.appendChild(el("p", "empty", "目前还没有广告。"));
         all.slice(0, 4).forEach(function (a) { var l = el("a", "", "【" + a.type + "】" + a.title); l.href = "canting.html#ad-" + a.id; l.appendChild(el("span", "meta", " · " + a.city)); side.appendChild(l); });
       }
     }).catch(function (e) {
@@ -72,14 +58,6 @@
 
   function init() {
     if (!$("adlist")) { load(); return; }
-    // 类型按钮
-    var chips = $("ftypes");
-    ["全部", "出售", "转让", "求购", "出租", "合伙", "招聘", "求职"].forEach(function (t) {
-      var b = el("button", "chip" + (t === "全部" ? " on" : ""), t); b.type = "button";
-      b.onclick = function () { curType = t; [].forEach.call(chips.children, function (x) { x.classList.toggle("on", x === b); }); render(); };
-      chips.appendChild(b);
-    });
-    $("fcity").onchange = render; $("fkw").oninput = render;
     // 切换面板
     [].forEach.call(document.querySelectorAll("[data-show]"), function (b) {
       b.onclick = function () { var id = b.getAttribute("data-show"); ["postbox", "managebox"].forEach(function (x) { $(x).hidden = x !== id || !$(x).hidden; }); if (!$(id).hidden) $(id).scrollIntoView({ behavior: "smooth" }); };
