@@ -2,7 +2,7 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var API = "/api/ads";
-  var all = [], curType = "全部";
+  var all = [];
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function post(body) {
     return fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
@@ -13,16 +13,9 @@
 
   function card(a) {
     var c = el("div", "ad"); c.id = "ad-" + a.id;
-    var h = el("h3"); h.appendChild(el("span", "adt", a.type)); h.appendChild(document.createTextNode(a.title)); c.appendChild(h);
-    c.appendChild(el("div", "meta", a.city + " · 发布 " + cnDate(a.date) + (a.updated && a.updated !== a.date ? " · 更新 " + cnDate(a.updated) : "") + " · 有效至 " + cnDate(a.expires) + " · 编号 " + a.id));
-    if (a.price) { var p = el("p"); p.appendChild(document.createTextNode("价格：")); p.appendChild(el("span", "adp", a.price)); c.appendChild(p); }
-    String(a.desc || "").split(/\n+/).forEach(function (t) { if (t.trim()) c.appendChild(el("p", "", t)); });
-    var ct = el("div", "adc");
-    if (a.name) ct.appendChild(el("span", "", "联系人：" + a.name));
-    if (a.phone) { var tl = el("a", "", "电话：" + a.phone); tl.href = "tel:" + a.phone.replace(/[^\d+]/g, ""); ct.appendChild(tl); }
-    if (a.email) { var ml = el("a", "", "邮箱：" + a.email); ml.href = "mailto:" + a.email + "?subject=" + encodeURIComponent("挪威头条广告 " + a.id + "：" + a.title); ct.appendChild(ml); }
-    if (a.wechat) ct.appendChild(el("span", "", "微信：" + a.wechat));
-    c.appendChild(ct);
+    var txt = a.desc || [a.title, a.city, a.price, a.name, a.phone, a.email, a.wechat].filter(Boolean).join("\n");
+    String(txt).split(/\n+/).forEach(function (t) { if (t.trim()) c.appendChild(el("p", "", t)); });
+    c.appendChild(el("div", "meta", cnDate(a.updated || a.date)));
     return c;
   }
 
@@ -43,7 +36,7 @@
       if (side) {
         side.innerHTML = "";
         if (!all.length) side.appendChild(el("p", "empty", "目前还没有广告。"));
-        all.slice(0, 4).forEach(function (a) { var l = el("a", "", "【" + a.type + "】" + a.title); l.href = "canting.html#ad-" + a.id; l.appendChild(el("span", "meta", " · " + a.city)); side.appendChild(l); });
+        all.slice(0, 4).forEach(function (a) { var first = String(a.desc || a.title || "").split("\n")[0]; var l = el("a", "", first.length > 40 ? first.slice(0, 40) + "…" : first); l.href = "canting.html#ad-" + a.id; side.appendChild(l); });
       }
     }).catch(function (e) {
       var box = $("adlist"); if (box) { box.innerHTML = ""; box.appendChild(el("p", "empty", e.message && /准备/.test(e.message) ? e.message : "广告暂时读不出来，请稍后刷新。")); }
@@ -52,8 +45,8 @@
   }
 
   function formData(f) {
-    var o = {}; ["type", "title", "city", "price", "desc", "name", "phone", "email", "wechat", "password", "website"].forEach(function (k) { if (f.elements[k]) o[k] = f.elements[k].value; });
-    if (f.elements.agree) o.agree = f.elements.agree.checked; return o;
+    var o = {}; ["desc", "website"].forEach(function (k) { if (f.elements[k]) o[k] = f.elements[k].value; });
+    return o;
   }
 
   function init() {
@@ -65,10 +58,9 @@
     // 登广告
     $("postform").onsubmit = function (e) {
       e.preventDefault(); var f = e.target, m = $("postmsg"), d = formData(f); d.action = "create";
-      if (d.password !== f.elements.password2.value) return msg(m, "两次输入的管理密码不一样", false);
       f.querySelector("button[type=submit]").disabled = true;
       post(d).then(function (r) {
-        msg(m, "发布成功！广告编号 " + r.id + "，有效至 " + cnDate(r.expires) + "。请记下编号和管理密码，以后修改、续期或删除都要用。", true);
+        msg(m, "发布成功！广告编号 " + r.id + "，管理密码 " + r.password + "。请记下来，以后修改或删除要用。", true);
         f.reset(); load().then(function () { location.hash = "ad-" + r.id; render(); });
       }).catch(function (err) { msg(m, err.message, false); }).then(function () { f.querySelector("button[type=submit]").disabled = false; });
     };
@@ -79,7 +71,7 @@
       var c = cred(); c.action = "get";
       post(c).then(function (r) {
         var a = r.ad, ef = $("editform"); ef.hidden = false;
-        ["type", "title", "city", "price", "desc", "name", "phone", "email", "wechat"].forEach(function (k) { ef.elements[k].value = a[k] || ""; });
+        ef.elements.desc.value = a.desc || "";
         msg(mm, "已读取广告 " + a.id + "，有效至 " + cnDate(a.expires) + "。改好后点「保存修改」。", true);
       }).catch(function (err) { msg(mm, err.message, false); });
     };

@@ -215,23 +215,12 @@ for (const [id, n] of CATS) {
 }
 
 // 餐馆买卖栏目：客户自己登广告（数据在 Cloudflare KV，接口 functions/api/ads.js，前端 static/canting.js）
-const adFields = (pfx) => `<label>类型<select name="type" required><option value="">请选择</option>${["出售", "转让", "求购", "出租", "合伙", "招聘", "求职"].map(t => `<option>${t}</option>`).join("")}</select></label>
-<label>城市<input name="city" maxlength="40" required placeholder="如 Oslo、Bergen、Drammen"></label>
-<label class="full">标题<input name="title" maxlength="60" required placeholder="如：Drammen市中心中餐馆转让，60座"></label>
-<label>价格<input name="price" maxlength="40" placeholder="如 1,200,000 kr 或 面议"></label>
-<label>联系人<input name="name" maxlength="40" placeholder="称呼，如 王先生"></label>
-<label class="full">介绍<textarea name="desc" rows="6" maxlength="2000" required placeholder="面积、座位、租金和租约、营业额、设备、转让原因等"></textarea></label>
-<label>电话<input name="phone" maxlength="30" inputmode="tel"></label>
-<label>邮箱<input name="email" type="email" maxlength="80"></label>
-<label>微信<input name="wechat" maxlength="40"></label>`;
+const adFields = () => `<label class="full">内容<textarea name="desc" rows="8" maxlength="2000" required placeholder="写上要说的话和联系方式"></textarea></label>`;
 if (ADS_ON) page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙、招聘求职信息，客户自己免费登广告，马上显示。",
 `<div class="main" style="display:block"><div class="col"><section class="box"><div class="bt" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span>餐馆买卖</span><span class="abtn" style="margin:0"><button type="button" class="btn" data-show="postbox">登广告</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button></span></div>
-<div id="postbox" class="fbox" hidden><div class="bt">登广告</div><p class="meta">免费，不用注册。提交后马上显示，有效期${AD_DAYS}天。请记下广告编号和管理密码，以后修改、续期、删除要用。只登真实信息，不要写身份证号、银行账号或网址；虚假或重复的广告会被删除。</p><form id="postform" class="fgrid">${adFields()}
-<label>管理密码<input name="password" type="password" minlength="6" required placeholder="至少6位，修改删除时用"></label>
-<label>再输一次密码<input name="password2" type="password" minlength="6" required></label>
+<div id="postbox" class="fbox" hidden><form id="postform" class="fgrid">${adFields()}
 <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-<label class="full chk"><input type="checkbox" name="agree" required> 我同意在${cfg.brand}公开以上联系方式，内容真实。本站不核实广告内容，也不参与交易。</label>
-<div class="full"><button type="submit" class="btn">提交并发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
+<div class="full"><button type="submit" class="btn">发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
 <div id="managebox" class="fbox" hidden><div class="bt">管理我的广告</div><form id="manageform" class="fgrid" onsubmit="return false">
 <label>广告编号<input name="id" inputmode="numeric" placeholder="6位数字"></label><label>管理密码<input name="password" type="password"></label>
 <div class="full abtn"><button type="button" class="btn" id="mget">修改</button><button type="button" class="btn2" id="mrenew">续期${AD_DAYS}天</button><button type="button" class="btn2" id="mdel">删除</button></div></form>

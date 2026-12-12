@@ -24,15 +24,9 @@ async function save(env, list) {
   await env.ADS.put(KEY, JSON.stringify(list.filter(a => a.expires >= cutoff)));
 }
 function fields(b) {
-  const f = {}; for (const k of Object.keys(LIMITS)) f[k] = clean(b[k], LIMITS[k]);
-  f.type = TYPES.includes(b.type) ? b.type : "";
-  if (!f.type) return [null, "请选择类型"];
-  if (f.title.length < 4) return [null, "标题至少4个字"];
-  if (!f.city) return [null, "请填写城市"];
-  if (f.desc.length < 10) return [null, "介绍至少10个字"];
-  if (!f.phone && !f.email && !f.wechat) return [null, "电话、邮箱、微信至少填一个"];
-  if (f.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email)) return [null, "邮箱格式不对"];
-  if (/(https?:\/\/|www\.)/i.test(f.title + f.desc)) return [null, "广告内容里不能放网址"];
+  const f = { desc: clean(b.desc, LIMITS.desc) };
+  if (f.desc.length < 10) return [null, "内容至少10个字"];
+  if (/(https?:\/\/|www\.)/i.test(f.desc)) return [null, "内容里不能放网址"];
   return [f, null];
 }
 const isAdmin = async pw => pw && (await sha(ADMIN_SALT + pw)) === ADMIN_HASH;
@@ -50,9 +44,7 @@ export async function onRequest({ request, env }) {
   const list = await load(env), t = today();
 
   if (b.action === "create") {
-    if (!b.agree) return json({ error: "请勾选同意公开联系方式和使用条款" }, 400);
-    const pw = String(b.password || "");
-    if (pw.length < 6) return json({ error: "管理密码至少6位" }, 400);
+    const pw = String(100000 + Math.floor(Math.random() * 900000)); // 管理密码自动生成
     const [f, err] = fields(b); if (err) return json({ error: err }, 400);
     const ip = request.headers.get("cf-connecting-ip") || "x", rk = `rl:${await sha(ip)}:${t}`;
     const n = +(await env.ADS.get(rk) || 0);
@@ -62,7 +54,7 @@ export async function onRequest({ request, env }) {
     const salt = rand(8);
     list.push({ id, ...f, date: t, updated: t, expires: addDays(t, DAYS), salt, hash: await sha(salt + pw) });
     await save(env, list);
-    return json({ ok: true, id, expires: addDays(t, DAYS) });
+    return json({ ok: true, id, password: pw, expires: addDays(t, DAYS) });
   }
 
   if (b.action === "admin_list" || b.action === "admin_delete") {
