@@ -38,6 +38,7 @@ function fields(b) {
 const isAdmin = async pw => pw && (await sha(ADMIN_SALT + pw)) === ADMIN_HASH;
 
 export async function onRequest({ request, env }) {
+  if (new URL(request.url).searchParams.has("status")) return json({ fn: true, kv: !!env.ADS });
   if (!env.ADS) return json({ error: "栏目正在准备中，请稍后再来。" }, 503);
   if (request.method === "GET") {
     const t = today();
