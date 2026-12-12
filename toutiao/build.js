@@ -12,6 +12,7 @@ const CATS = [
 // 餐馆买卖：客户自助登广告
 const ADS_ON = cfg.adsEnabled !== false; // site.config.json 里 adsEnabled: false 时整个栏目不显示
 const AD_DAYS = 60;
+const USER_BOARDS = [["canting", "餐馆买卖"], ["shenghuo", "日常生活"], ["tongxiang", "舟山同乡会"], ["huiguo", "回国创业"]];
 const catName = id => (CATS.find(c => c[0] === id) || [id, id])[1];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const WEEK = ["日", "一", "二", "三", "四", "五", "六"];
@@ -57,7 +58,7 @@ footer{background:#1F1F1F;color:#D9D9D9;font-size:13px}footer .w{padding:26px 20
 function page(file, title, desc, body, opt = {}) {
  const url = cfg.domain + "/" + (file === "index.html" ? "" : file.replace(/\.html$/, ""));
  const full = title === cfg.brand ? `${cfg.brand} - ${cfg.slogan}` : `${title} | ${cfg.brand}`;
- const nav = `<a href="index.html"${opt.on === "home" ? ' class="on"' : ""}>首页</a>` + CATS.map(([id, n]) => `<a href="${id}.html"${opt.on === id ? ' class="on"' : ""}>${n}</a>`).join("") + (ADS_ON ? `<a href="canting.html"${opt.on === "canting" ? ' class="on"' : ""}>餐馆买卖</a>` : "");
+ const nav = `<a href="index.html"${opt.on === "home" ? ' class="on"' : ""}>首页</a>` + CATS.map(([id, n]) => `<a href="${id}.html"${opt.on === id ? ' class="on"' : ""}>${n}</a>`).join("") + (ADS_ON ? USER_BOARDS.map(([f, n]) => `<a href="${f}.html"${opt.on === f ? ' class="on"' : ""}>${n}</a>`).join("") : "");
  const html = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(full)}</title><meta name="description" content="${esc(desc)}">${opt.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}"><meta name="robots" content="index,follow">`}<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${opt.ld && opt.ld["@type"] === "NewsArticle" ? "article" : "website"}"><meta property="og:url" content="${url}"><meta property="og:locale" content="zh_CN"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="${A}"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="${cfg.brand}">${opt.serif ? '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">' : ""}<style>${css}</style>${opt.ld ? `<script type="application/ld+json">${JSON.stringify(opt.ld)}</script>` : ""}</head><body>
 <div class="top"><div class="w"><span id="d">${todayStr}</span><span><a href="install.html" style="color:#fff;font-weight:700">安装到手机</a> · <a href="about.html">关于我们</a> · <a href="mailto:${cfg.contactEmail}">投稿爆料</a> · <a href="mailto:${cfg.contactEmail}">广告合作</a></span></div></div>
 <header><div class="w hd"><a class="logo" href="index.html">${cfg.brand}</a><span class="slogan">${cfg.slogan}</span></div><nav><div class="w">${nav}</div></nav></header>
@@ -214,25 +215,53 @@ for (const [id, n] of CATS) {
  `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古書一頁", hook: "每天濃縮一部經典", quotes: ["人之初性本善", "玉不琢不成器人不學不知義", "勤有功戲無益"] }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目文章即将上线，敬请关注。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0, serif: id === "guxue" });
 }
 
-// 餐馆买卖栏目：客户自己登广告（数据在 Cloudflare KV，接口 functions/api/ads.js，前端 static/canting.js）
-const adFields = () => `<label class="full">介绍 <b style="color:${A}">*</b><textarea name="desc" rows="9" maxlength="3000" required placeholder="想写什么就写什么，比如：什么样的餐馆、在哪个城市、怎么联系你。不想公开的（价格、营业额、地址等）可以不写，有人联系你时再说。"></textarea></label>
+// 用户发布栏目（数据在 Cloudflare KV，接口 functions/api/ads.js，前端 static/canting.js）
+// 公开栏目（餐馆买卖、日常生活）谁都能发；指定栏目（舟山同乡会、回国创业）只有管理员指定的发布人能发
+const photoField = `<label class="full">照片（可不加，最多 5 张）<input name="photos" type="file" accept="image/*" multiple></label>`;
+const honey = `<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">`;
+const head = (name, btns) => `<div class="bt" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span>${name}</span><span class="abtn" style="margin:0">${btns}</span></div>`;
+const adminBox = closed => `<section class="box" id="adminbox" hidden><div class="bt">管理员</div><div class="frow"><input id="apw" type="password" placeholder="管理员密码"><button type="button" class="btn" id="aload">读取全部</button></div>${closed ? `<div class="frow" style="margin-top:10px"><input id="pname" placeholder="新发布人名字，如 张会长"><button type="button" class="btn2" id="padd">添加发布人</button></div><div id="plist"></div>` : ""}<div id="alist"></div></section>`;
+
+function openBoard(f, name, desc, btn, ph) {
+ const fields = `<label class="full">介绍 <b style="color:${A}">*</b><textarea name="desc" rows="9" maxlength="3000" required placeholder="${ph}"></textarea></label>
 <label>国家<select name="country">${["挪威", "瑞典", "丹麦", "芬兰", "冰岛", "其他"].map(c => `<option>${c}</option>`).join("")}</select></label>`;
-const adContact = `<label class="full">邮箱或电话（不公开，建议填）<input name="contact" maxlength="100"><span class="meta">有人给你留言时，用「管理我的广告」就能看到。这里填的不会公开。</span></label>`;
-if (ADS_ON) page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙、招聘求职信息，客户自己免费登广告，马上显示。",
-`<div class="main" style="display:block"><div class="col"><section class="box"><div class="bt" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span>餐馆买卖</span><span class="abtn" style="margin:0"><button type="button" class="btn" data-show="postbox">发布转让信息</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button></span></div>
-<div id="postbox" class="fbox" hidden><div class="bt">发布转让信息</div><form id="postform" class="fgrid">${adFields()}
-<label class="full">照片（可不加，最多 5 张）<input name="photos" type="file" accept="image/*" multiple></label>
-${adContact}
-<input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+ const contact = `<label class="full">邮箱或电话（不公开，建议填）<input name="contact" maxlength="100"><span class="meta">有人给你留言时，用「管理我的广告」就能看到。这里填的不会公开。</span></label>`;
+ page(f + ".html", name, desc,
+`<div class="main" style="display:block"><div class="col"><section class="box">${head(name, `<button type="button" class="btn" data-show="postbox">${btn}</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button>`)}
+<div id="postbox" class="fbox" hidden><div class="bt">${btn}</div><form id="postform" class="fgrid">${fields}
+${photoField}
+${contact}
+${honey}
 <div class="full"><button type="submit" class="btn">发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
 <div id="managebox" class="fbox" hidden><div class="bt">管理我的广告</div><form id="manageform" class="fgrid" onsubmit="return false">
-<label>广告编号<input name="id" inputmode="numeric" placeholder="6位数字"></label><label>管理密码<input name="password" type="password"></label>
+<label>广告编号<input name="id" placeholder="编号"></label><label>管理密码<input name="password" type="password"></label>
 <div class="full abtn"><button type="button" class="btn" id="mget">看留言 / 修改</button><button type="button" class="btn2" id="mrenew">续期${AD_DAYS}天</button><button type="button" class="btn2" id="mdel">删除</button></div></form>
-<form id="editform" class="fgrid" hidden>${adFields()}${adContact}<div class="full"><button type="submit" class="btn">保存修改</button></div></form><p id="managemsg" class="fmsg"></p><div id="mymsgs"></div></div>
-<div id="adlist"><p class="empty">正在读取…</p></div>
-</section>
-<section class="box" id="adminbox" hidden><div class="bt">管理员</div><div class="frow"><input id="apw" type="password" placeholder="管理员密码"><button type="button" class="btn" id="aload">读取全部广告</button></div><div id="alist"></div></section>
-</div></div>`, { on: "canting" });
+<form id="editform" class="fgrid" hidden>${fields}${contact}<div class="full"><button type="submit" class="btn">保存修改</button></div></form><p id="managemsg" class="fmsg"></p><div id="mymsgs"></div></div>
+<div id="adlist" data-board="${f}"><p class="empty">正在读取…</p></div>
+</section>${adminBox(false)}</div></div>`, { on: f });
+}
+
+function closedBoard(f, name, desc, kinds) {
+ page(f + ".html", name, desc,
+`<div class="main" style="display:block"><div class="col"><section class="box">${head(name, `<button type="button" class="btn2" data-show="postbox">发布</button>`)}
+<div id="postbox" class="fbox" hidden><div class="bt">发布（只有指定的人能发）</div><form id="postform" class="fgrid">
+<label>发布人名字<input name="poster" maxlength="40" required></label><label>发布密码<input name="ppw" type="password" required></label>
+${kinds ? `<label>类别<select name="kind">${kinds.map(k => `<option value="${k}">${k === "历届会长" ? "历届会长介绍" : k}</option>`).join("")}</select></label>` : ""}
+<label class="full">标题 <b style="color:${A}">*</b><input name="title" maxlength="80" required></label>
+<label class="full">内容 <b style="color:${A}">*</b><textarea name="desc" rows="10" maxlength="5000" required></textarea></label>
+${photoField}
+<div class="full"><button type="submit" class="btn">发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
+<div id="managebox" hidden></div>
+<div id="adlist" data-board="${f}" data-open="0"${kinds ? ` data-kinds="${kinds.join(",")}"` : ""}><p class="empty">正在读取…</p></div>
+</section>${adminBox(true)}</div></div>`, { on: f });
+}
+
+if (ADS_ON) {
+ openBoard("canting", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙、招聘求职信息，客户自己免费发布，马上显示。", "发布转让信息", "想写什么就写什么，比如：什么样的餐馆、在哪个城市、怎么联系你。不想公开的（价格、营业额、地址等）可以不写，有人联系你时再说。");
+ openBoard("shenghuo", "日常生活", "挪威头条「日常生活」：挪威华人二手买卖、租房、找人帮忙、拼车等生活小广告，免费发布，马上显示。", "发小广告", "想写什么就写什么，比如：卖什么、找什么、租房、拼车，在哪个城市，怎么联系你。");
+ closedBoard("tongxiang", "舟山华人同乡会", "挪威舟山华人同乡会：历届会长介绍、同乡会消息和活动照片。", ["消息", "历届会长"]);
+ closedBoard("huiguo", "回国创业", "挪威头条「回国创业」：给在挪威的华人介绍回国创业的经验和信息。");
+}
 
 // 文章页
 for (const p of posts) {
@@ -271,7 +300,7 @@ const ver = Date.now().toString(36);
 fs.writeFileSync(path.join(out, "sw.js"), `const C="nwtt-${ver}";self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(["/","index.html","icon-192.png","favicon.png"])).catch(()=>{}))});self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET"||new URL(r.url).origin!==location.origin)return;e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp)).catch(()=>{});return res}).catch(()=>caches.match(r).then(m=>m||caches.match("index.html"))))});`);
 
 // 网站地图
-const urls = ["index.html", ...CATS.filter(([id]) => posts.some(p => p.cat === id)).map(([id]) => id + ".html"), ...posts.map(link), ...(ADS_ON ? ["canting.html"] : []), "about.html", "install.html"];
+const urls = ["index.html", ...CATS.filter(([id]) => posts.some(p => p.cat === id)).map(([id]) => id + ".html"), ...posts.map(link), ...(ADS_ON ? USER_BOARDS.map(([f]) => f + ".html") : []), "about.html", "install.html"];
 fs.writeFileSync(path.join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(f => `<url><loc>${cfg.domain}/${f === "index.html" ? "" : f.replace(/\.html$/, "")}</loc></url>`).join("")}</urlset>`);
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${cfg.domain}/sitemap.xml\n`);
 console.log("built", fs.readdirSync(out).length, "files");

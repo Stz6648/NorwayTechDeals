@@ -1,9 +1,16 @@
-// 挪威头条「餐馆买卖」接口（Cloudflare Pages Functions，KV 绑定变量名 ADS）
-// GET  /api/ads                 → 在线广告列表（不含联系方式、密码、IP）
-// GET  /api/ads?img=编号&n=序号  → 广告照片
-// POST /api/ads {action}        → create 发布 / message 给卖家留言 / get 读取自己的广告和留言 / update 修改 / renew 续期 / delete 删除 / admin_list / admin_delete
-const KEY = "ads:v1";
+// 挪威头条 用户发布栏目接口（Cloudflare Pages Functions，KV 绑定变量名 ADS）
+// 栏目 board：canting 餐馆买卖 / shenghuo 日常生活（谁都能发）；tongxiang 舟山华人同乡会 / huiguo 回国创业（只有指定发布人能发）
+// GET  /api/ads?board=栏目        → 在线列表（不含联系方式、密码、IP）
+// GET  /api/ads?img=编号&n=序号    → 照片
+// POST /api/ads {action, board}   → create / message / get / update / renew / delete / admin_list / admin_delete / admin_posters / admin_poster_add / admin_poster_del
+const BOARDS = {
+  canting: { key: "ads:v1", open: true, prefix: "" },
+  shenghuo: { key: "board:shenghuo", open: true, prefix: "s" },
+  tongxiang: { key: "board:tongxiang", open: false, prefix: "t", kinds: ["消息", "历届会长"] },
+  huiguo: { key: "board:huiguo", open: false, prefix: "h" },
+};
 const DAYS = 60;
+const FOREVER = "9999-12-31";
 const MAX_PER_IP_PER_DAY = 5;
 const MAX_MSG_PER_IP_PER_DAY = 20;
 const MAX_PHOTOS = 5;
@@ -15,25 +22,35 @@ const ADMIN_HASH = "2fda245a71c5a831e671ed3cb78af248d475b3831affe578f957bc73cbd1
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, "0")).join("");
 const rand = n => [...crypto.getRandomValues(new Uint8Array(n))].map(b => b.toString(16).padStart(2, "0")).join("");
+const num6 = () => String(100000 + Math.floor(Math.random() * 900000));
 const today = () => new Date().toISOString().slice(0, 10);
 const addDays = (d, n) => { const x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
 const clean = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim().slice(0, max);
-const pub = a => ({ id: a.id, desc: a.desc, country: a.country, photos: a.photos || 0, date: a.date, updated: a.updated, expires: a.expires });
+const pub = a => ({ id: a.id, title: a.title, kind: a.kind, author: a.author, desc: a.desc, country: a.country, photos: a.photos || 0, date: a.date, updated: a.updated, expires: a.expires });
 
-async function load(env) { const raw = await env.ADS.get(KEY); return raw ? JSON.parse(raw) : []; }
+async function load(env, bd) { const raw = await env.ADS.get(bd.key); return raw ? JSON.parse(raw) : []; }
 async function dropExtras(env, a) {
   for (let i = 0; i < (a.photos || 0); i++) await env.ADS.delete(`img:${a.id}:${i}`);
   await env.ADS.delete(`msg:${a.id}`);
 }
-async function save(env, list) {
+async function save(env, bd, list) {
   const cutoff = addDays(today(), -30); // 过期超过30天的彻底删除（连照片和留言）
   for (const a of list.filter(a => a.expires < cutoff)) await dropExtras(env, a);
-  await env.ADS.put(KEY, JSON.stringify(list.filter(a => a.expires >= cutoff)));
+  await env.ADS.put(bd.key, JSON.stringify(list.filter(a => a.expires >= cutoff)));
 }
-function fields(b) {
-  const f = { desc: clean(b.desc, 3000), country: COUNTRIES.includes(b.country) ? b.country : "挪威", contact: clean(b.contact, 100) };
-  if (f.desc.length < 10) return [null, "介绍至少写10个字"];
-  if (/(https?:\/\/|www\.)/i.test(f.desc)) return [null, "介绍里不能放网址"];
+function fields(b, bd) {
+  const f = { desc: clean(b.desc, 5000) };
+  if (bd.open) {
+    f.country = COUNTRIES.includes(b.country) ? b.country : "挪威";
+    f.contact = clean(b.contact, 100);
+    if (f.desc.length < 10) return [null, "介绍至少写10个字"];
+    if (/(https?:\/\/|www\.)/i.test(f.desc)) return [null, "内容里不能放网址"];
+  } else {
+    f.title = clean(b.title, 80);
+    if (bd.kinds) f.kind = bd.kinds.includes(b.kind) ? b.kind : bd.kinds[0];
+    if (f.title.length < 2) return [null, "请写标题"];
+    if (f.desc.length < 2) return [null, "请写内容"];
+  }
   return [f, null];
 }
 function photoList(b) {
@@ -50,6 +67,11 @@ async function limit(env, request, kind, max) {
 }
 const isAdmin = async pw => pw && (await sha(ADMIN_SALT + pw)) === ADMIN_HASH;
 const msgs = async (env, id) => JSON.parse((await env.ADS.get(`msg:${id}`)) || "[]");
+const posters = async (env, board) => JSON.parse((await env.ADS.get(`posters:${board}`)) || "[]");
+async function posterOk(env, board, name, pw) {
+  const p = (await posters(env, board)).find(x => x.name === clean(name, 40));
+  return !!p && (await sha(p.salt + String(pw || ""))) === p.hash;
+}
 
 export async function onRequest({ request, env }) {
   const url = new URL(request.url);
@@ -62,30 +84,50 @@ export async function onRequest({ request, env }) {
     return new Response(bin, { headers: { "content-type": "image/jpeg", "cache-control": "public, max-age=86400" } });
   }
   if (request.method === "GET") {
+    const bd = BOARDS[url.searchParams.get("board") || "canting"]; if (!bd) return json({ error: "没有这个栏目" }, 404);
     const t = today();
-    return json({ ads: (await load(env)).filter(a => a.expires >= t).sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)).map(pub) });
+    return json({ ads: (await load(env, bd)).filter(a => a.expires >= t).sort((a, b) => (b.updated || b.date).localeCompare(a.updated || a.date)).map(pub) });
   }
   if (request.method !== "POST") return json({ error: "不支持的请求" }, 405);
   let b; try { b = await request.json(); } catch (e) { return json({ error: "数据格式错误" }, 400); }
   if (b.website) return json({ ok: true }); // 防机器人的隐藏字段
-  const list = await load(env), t = today();
+  const board = b.board || "canting", bd = BOARDS[board]; if (!bd) return json({ error: "没有这个栏目" }, 404);
+
+  // 管理员：管理指定发布人
+  if (/^admin_poster/.test(b.action)) {
+    if (!(await isAdmin(b.password))) return json({ error: "管理员密码错误" }, 403);
+    const ps = await posters(env, board), name = clean(b.name, 40);
+    if (b.action === "admin_poster_add") {
+      if (!name) return json({ error: "请写发布人名字" }, 400);
+      const pw = num6(), salt = rand(8), rest = ps.filter(x => x.name !== name);
+      rest.push({ name, salt, hash: await sha(salt + pw) });
+      await env.ADS.put(`posters:${board}`, JSON.stringify(rest));
+      return json({ ok: true, name, password: pw });
+    }
+    if (b.action === "admin_poster_del") { await env.ADS.put(`posters:${board}`, JSON.stringify(ps.filter(x => x.name !== name))); return json({ ok: true }); }
+    return json({ posters: ps.map(x => x.name) });
+  }
+
+  const list = await load(env, bd), t = today();
 
   if (b.action === "create") {
-    const [f, err] = fields(b); if (err) return json({ error: err }, 400);
+    if (!bd.open && !(await posterOk(env, board, b.poster, b.ppw)) && !(await isAdmin(b.ppw))) return json({ error: "发布人名字或密码不对" }, 403);
+    const [f, err] = fields(b, bd); if (err) return json({ error: err }, 400);
     const [ps, perr] = photoList(b); if (perr) return json({ error: perr }, 400);
-    if (!(await limit(env, request, "ad", MAX_PER_IP_PER_DAY))) return json({ error: "今天发布的太多了，请明天再来" }, 429);
-    let id; do { id = String(100000 + Math.floor(Math.random() * 900000)); } while (list.some(a => a.id === id));
-    const pw = String(100000 + Math.floor(Math.random() * 900000)); // 管理密码自动生成
+    if (bd.open && !(await limit(env, request, "ad", MAX_PER_IP_PER_DAY))) return json({ error: "今天发布的太多了，请明天再来" }, 429);
+    let id; do { id = bd.prefix + num6(); } while (list.some(a => a.id === id));
     for (let i = 0; i < ps.length; i++) await env.ADS.put(`img:${id}:${i}`, ps[i]);
-    const salt = rand(8);
-    list.push({ id, ...f, photos: ps.length, date: t, updated: t, expires: addDays(t, DAYS), salt, hash: await sha(salt + pw) });
-    await save(env, list);
-    return json({ ok: true, id, password: pw, expires: addDays(t, DAYS) });
+    const pw = num6(), salt = rand(8); // 管理密码自动生成
+    const extra = bd.open ? { expires: addDays(t, DAYS) } : { expires: FOREVER, author: clean(b.poster, 40) || "管理员" };
+    list.push({ id, ...f, photos: ps.length, date: t, updated: t, ...extra, salt, hash: await sha(salt + pw) });
+    await save(env, bd, list);
+    return json({ ok: true, id, password: pw, expires: extra.expires });
   }
 
   if (b.action === "message") {
+    if (!bd.open) return json({ error: "这个栏目不能留言" }, 400);
     const a = list.find(a => a.id === String(b.id || "").trim() && a.expires >= t);
-    if (!a) return json({ error: "这条广告已经下线了" }, 404);
+    if (!a) return json({ error: "这条信息已经下线了" }, 404);
     const text = clean(b.text, 1000), from = clean(b.from, 100);
     if (text.length < 2) return json({ error: "请写上要说的话" }, 400);
     if (!from) return json({ error: "请留下您的电话或邮箱，对方才能联系您" }, 400);
@@ -104,20 +146,21 @@ export async function onRequest({ request, env }) {
     }
     const i = list.findIndex(a => a.id === String(b.id));
     if (i < 0) return json({ error: "找不到这个编号" }, 404);
-    await dropExtras(env, list[i]); list.splice(i, 1); await save(env, list); return json({ ok: true });
+    await dropExtras(env, list[i]); list.splice(i, 1); await save(env, bd, list); return json({ ok: true });
   }
 
   const i = list.findIndex(a => a.id === String(b.id || "").trim());
   if (i < 0) return json({ error: "找不到这个编号" }, 404);
   const a = list[i];
-  const okPw = (await sha(a.salt + String(b.password || ""))) === a.hash || (await isAdmin(b.password));
+  const okPw = (await sha(a.salt + String(b.password || ""))) === a.hash || (await isAdmin(b.password)) ||
+    (!bd.open && a.author === clean(b.poster, 40) && (await posterOk(env, board, b.poster, b.password)));
   if (!okPw) return json({ error: "密码错误" }, 403);
   if (b.action === "get") return json({ ad: { ...pub(a), contact: a.contact }, messages: await msgs(env, a.id) });
-  if (b.action === "delete") { await dropExtras(env, a); list.splice(i, 1); await save(env, list); return json({ ok: true }); }
-  if (b.action === "renew") { a.updated = t; a.expires = addDays(t, DAYS); await save(env, list); return json({ ok: true, expires: a.expires }); }
+  if (b.action === "delete") { await dropExtras(env, a); list.splice(i, 1); await save(env, bd, list); return json({ ok: true }); }
+  if (b.action === "renew") { if (!bd.open) return json({ ok: true, expires: a.expires }); a.updated = t; a.expires = addDays(t, DAYS); await save(env, bd, list); return json({ ok: true, expires: a.expires }); }
   if (b.action === "update") {
-    const [f, err] = fields(b); if (err) return json({ error: err }, 400);
-    Object.assign(a, f, { updated: t }); await save(env, list); return json({ ok: true });
+    const [f, err] = fields(b, bd); if (err) return json({ error: err }, 400);
+    Object.assign(a, f, { updated: t }); await save(env, bd, list); return json({ ok: true });
   }
   return json({ error: "未知操作" }, 400);
 }

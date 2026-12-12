@@ -3,9 +3,10 @@
   var $ = function (id) { return document.getElementById(id); };
   var API = "/api/ads";
   var all = [];
+  var LB = document.getElementById("adlist"), BOARD = (LB && LB.getAttribute("data-board")) || "canting", OPEN = !LB || LB.getAttribute("data-open") !== "0";
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function post(body) {
-    return fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+    return fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ board: BOARD }, body)) })
       .then(function (r) { return r.json().catch(function () { return { error: "服务器没有响应" }; }).then(function (d) { if (!r.ok || d.error) throw new Error(d.error || "出错了"); return d; }); });
   }
   function cnDate(d) { var p = String(d || "").split("-"); return p.length === 3 ? (+p[0]) + "年" + (+p[1]) + "月" + (+p[2]) + "日" : d; }
@@ -30,14 +31,15 @@
 
   function card(a, noMsg) {
     var c = el("div", "ad"); c.id = "ad-" + a.id;
+    if (a.title) { var h = el("h3"); if (a.kind) h.appendChild(el("span", "adt", a.kind)); h.appendChild(document.createTextNode(a.title)); c.appendChild(h); }
     String(a.desc || "").split(/\n+/).forEach(function (t) { if (t.trim()) c.appendChild(el("p", "", t)); });
     if (a.photos) {
       var g = el("div", "adimg");
       for (var i = 0; i < a.photos; i++) { var l = el("a"); l.href = API + "?img=" + a.id + "&n=" + i; l.target = "_blank"; var im = el("img"); im.src = l.href; im.loading = "lazy"; im.alt = "照片"; l.appendChild(im); g.appendChild(l); }
       c.appendChild(g);
     }
-    c.appendChild(el("div", "meta", (a.country || "挪威") + " · " + cnDate(a.updated || a.date)));
-    if (!noMsg) {
+    c.appendChild(el("div", "meta", (OPEN ? (a.country || "挪威") : (a.author || "")) + " · " + cnDate(a.date)));
+    if (!noMsg && OPEN) {
       var b = el("button", "btn2 sm", "联系卖家"); b.type = "button"; c.appendChild(b);
       b.onclick = function () {
         b.hidden = true;
@@ -56,13 +58,20 @@
   function render() {
     var box = $("adlist"); if (!box) return;
     box.innerHTML = "";
-    if (!all.length) { box.appendChild(el("p", "empty", "目前还没有广告。")); return; }
-    all.forEach(function (a) { box.appendChild(card(a)); });
+    if (!all.length) { box.appendChild(el("p", "empty", OPEN ? "目前还没有广告。" : "还没有内容。")); return; }
+    var kinds = LB.getAttribute("data-kinds");
+    if (kinds) {
+      kinds.split(",").reverse().forEach(function (k) {
+        var xs = all.filter(function (a) { return (a.kind || "") === k; }); if (!xs.length) return;
+        box.appendChild(el("div", "bt", k === "历届会长" ? "历届会长介绍" : k));
+        xs.forEach(function (a) { box.appendChild(card(a)); });
+      });
+    } else all.forEach(function (a) { box.appendChild(card(a)); });
     if (location.hash.indexOf("#ad-") === 0) { var t = document.getElementById(location.hash.slice(1)); if (t) { t.classList.add("hl"); t.scrollIntoView(); } }
   }
 
   function load() {
-    return fetch(API, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+    return fetch(API + "?board=" + BOARD, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
       if (d.error) throw new Error(d.error);
       all = d.ads || [];
       render();
@@ -79,7 +88,7 @@
   }
 
   function formData(f) {
-    var o = {}; ["desc", "country", "contact", "website"].forEach(function (k) { if (f.elements[k]) o[k] = f.elements[k].value; }); return o;
+    var o = {}; ["desc", "country", "contact", "website", "title", "kind", "poster", "ppw"].forEach(function (k) { if (f.elements[k]) o[k] = f.elements[k].value; }); return o;
   }
 
   function init() {
@@ -95,12 +104,13 @@
       if (files.length > 5) return msg(m, "照片最多5张", false);
       var btn = f.querySelector("button[type=submit]"); btn.disabled = true; msg(m, files.length ? "正在上传照片…" : "正在发布…", true);
       Promise.all(files.map(shrink)).then(function (ps) { d.photos = ps; return post(d); }).then(function (r) {
-        msg(m, "发布成功！广告编号 " + r.id + "，管理密码 " + r.password + "。请记下来，以后看留言、修改或删除要用。", true);
+        msg(m, OPEN ? "发布成功！广告编号 " + r.id + "，管理密码 " + r.password + "。请记下来，以后看留言、修改或删除要用。" : "发布成功！", true);
         f.reset(); load().then(function () { location.hash = "ad-" + r.id; render(); });
       }).catch(function (err) { msg(m, err.message, false); }).then(function () { btn.disabled = false; });
     };
     // 管理我的广告
     var mf = $("manageform"), mm = $("managemsg");
+    if (mf) {
     function cred() { return { id: mf.elements.id.value.trim(), password: mf.elements.password.value }; }
     $("mget").onclick = function () {
       var c = cred(); c.action = "get";
@@ -120,13 +130,15 @@
       e.preventDefault(); var d = formData(e.target), c = cred(); d.id = c.id; d.password = c.password; d.action = "update";
       post(d).then(function () { msg(mm, "修改已保存。", true); load(); }).catch(function (err) { msg(mm, err.message, false); });
     };
-    // 管理员（canting.html#admin）
+    }
+    // 管理员（栏目页地址后面加 #admin）
     if (location.hash === "#admin") {
       var ab = $("adminbox"); ab.hidden = false;
       $("aload").onclick = function () {
         post({ action: "admin_list", password: $("apw").value }).then(function (r) {
           var list = $("alist"); list.innerHTML = "";
           list.appendChild(el("p", "meta", "共 " + r.ads.length + " 条（含已过期未清理的）"));
+          if ($("plist")) loadPosters();
           r.ads.forEach(function (a) {
             var row = el("div", "ad"); row.appendChild(card(a, true));
             row.appendChild(el("p", "meta", "编号 " + a.id + " · 卖家联系方式：" + (a.contact || "没填") + (a.expired ? " · 已过期" : "")));
@@ -138,6 +150,19 @@
         }).catch(function (err) { alert(err.message); });
       };
     }
+    function loadPosters() {
+      post({ action: "admin_posters", password: $("apw").value }).then(function (r) {
+        var pl = $("plist"); pl.innerHTML = "";
+        pl.appendChild(el("p", "meta", r.posters.length ? "现在能发布的人：" : "还没有指定发布人。"));
+        r.posters.forEach(function (n) { var row = el("p", "", n + " "); var d = el("button", "btn2 sm", "取消他发布"); d.type = "button"; d.onclick = function () { if (!confirm("取消 " + n + " 的发布权限？")) return; post({ action: "admin_poster_del", name: n, password: $("apw").value }).then(loadPosters); }; row.appendChild(d); pl.appendChild(row); });
+      }).catch(function (err) { alert(err.message); });
+    }
+    if ($("padd")) $("padd").onclick = function () {
+      post({ action: "admin_poster_add", name: $("pname").value, password: $("apw").value }).then(function (r) {
+        alert("已添加发布人：" + r.name + "\n密码：" + r.password + "\n请把名字和密码发给他，发布时要填。");
+        $("pname").value = ""; loadPosters();
+      }).catch(function (err) { alert(err.message); });
+    };
     load();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
