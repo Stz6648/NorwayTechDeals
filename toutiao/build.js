@@ -243,7 +243,7 @@ ${honey}
 
 function closedBoard(f, name, desc, kinds) {
  page(f + ".html", name, desc,
-`<div class="main" style="display:block"><div class="col"><section class="box">${head(name, `<button type="button" class="btn2" data-show="postbox">发布</button>`)}
+`<div class="main" style="display:block"><div class="col"><section class="box"><div class="bt">${name}</div>
 <div id="postbox" class="fbox" hidden><div class="bt">发布（只有指定的人能发）</div><form id="postform" class="fgrid">
 <label>发布人名字<input name="poster" maxlength="40" required></label><label>发布密码<input name="ppw" type="password" required></label>
 ${kinds ? `<label>类别<select name="kind">${kinds.map(k => `<option value="${k}">${k === "历届会长" ? "历届会长介绍" : k}</option>`).join("")}</select></label>` : ""}

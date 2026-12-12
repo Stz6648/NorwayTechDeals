@@ -97,6 +97,8 @@
     [].forEach.call(document.querySelectorAll("[data-show]"), function (b) {
       b.onclick = function () { var id = b.getAttribute("data-show"); ["postbox", "managebox"].forEach(function (x) { $(x).hidden = x !== id || !$(x).hidden; }); if (!$(id).hidden) $(id).scrollIntoView({ behavior: "smooth" }); };
     });
+    // 指定栏目没有发布按钮，发布人用 栏目地址#fabu 打开发布表格
+    if (!OPEN && (location.hash === "#fabu" || location.hash === "#admin")) $("postbox").hidden = false;
     // 发布
     $("postform").onsubmit = function (e) {
       e.preventDefault(); var f = e.target, m = $("postmsg"), d = formData(f); d.action = "create";
