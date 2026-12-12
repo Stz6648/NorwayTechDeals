@@ -10,6 +10,7 @@ const CATS = [
  ["jiaotong", "交通出行"], ["shenghuo", "生活服务"], ["zhongbei", "中国与北欧"], ["guxue", "古书一页"]
 ];
 // 餐馆买卖广告（ads.js），过期（date + days，默认60天）自动不显示
+const ADS_ON = cfg.adsEnabled !== false; // site.config.json 里 adsEnabled: false 时整个栏目不显示
 const AD_DAYS = 60;
 const adEnd = a => { const d = new Date(a.date + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + (a.days || AD_DAYS)); return d.toISOString().slice(0, 10); };
 const todayISO = new Date().toISOString().slice(0, 10);
@@ -51,7 +52,7 @@ footer{background:#1F1F1F;color:#D9D9D9;font-size:13px}footer .w{padding:26px 20
 function page(file, title, desc, body, opt = {}) {
  const url = cfg.domain + "/" + (file === "index.html" ? "" : file.replace(/\.html$/, ""));
  const full = title === cfg.brand ? `${cfg.brand} - ${cfg.slogan}` : `${title} | ${cfg.brand}`;
- const nav = `<a href="index.html"${opt.on === "home" ? ' class="on"' : ""}>首页</a>` + CATS.map(([id, n]) => `<a href="${id}.html"${opt.on === id ? ' class="on"' : ""}>${n}</a>`).join("") + `<a href="canting.html"${opt.on === "canting" ? ' class="on"' : ""}>餐馆买卖</a>`;
+ const nav = `<a href="index.html"${opt.on === "home" ? ' class="on"' : ""}>首页</a>` + CATS.map(([id, n]) => `<a href="${id}.html"${opt.on === id ? ' class="on"' : ""}>${n}</a>`).join("") + (ADS_ON ? `<a href="canting.html"${opt.on === "canting" ? ' class="on"' : ""}>餐馆买卖</a>` : "");
  const html = `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(full)}</title><meta name="description" content="${esc(desc)}">${opt.noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}"><meta name="robots" content="index,follow">`}<meta property="og:title" content="${esc(full)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:type" content="${opt.ld && opt.ld["@type"] === "NewsArticle" ? "article" : "website"}"><meta property="og:url" content="${url}"><meta property="og:locale" content="zh_CN"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="${A}"><link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="${cfg.brand}">${opt.serif ? '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">' : ""}<style>${css}</style>${opt.ld ? `<script type="application/ld+json">${JSON.stringify(opt.ld)}</script>` : ""}</head><body>
 <div class="top"><div class="w"><span id="d">${todayStr}</span><span><a href="install.html" style="color:#fff;font-weight:700">安装到手机</a> · <a href="about.html">关于我们</a> · <a href="mailto:${cfg.contactEmail}">投稿爆料</a> · <a href="mailto:${cfg.contactEmail}">广告合作</a></span></div></div>
 <header><div class="w hd"><a class="logo" href="index.html">${cfg.brand}</a><span class="slogan">${cfg.slogan}</span></div><nav><div class="w">${nav}</div></nav></header>
@@ -185,7 +186,7 @@ const side = () => `<aside class="side">
 ${cfg.fuel ? `<div class="el"><div class="meta">油价 · 全国参考价（每升）</div><div style="display:flex;gap:18px;flex-wrap:wrap"><div><div class="meta">95号汽油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.bensin)} kr</div></div><div><div class="meta">柴油</div><div class="ep" style="font-size:20px">${esc(cfg.fuel.diesel)} kr</div></div></div><div class="meta">更新：${esc(cfg.fuel.updated)} · 来源：<a href="${esc(cfg.fuel.url)}" rel="noopener" style="display:inline;color:${A}">${esc(cfg.fuel.source)}</a>，各加油站价格差别很大</div></div>` : ""}
 <a href="https://ruter.no/" rel="noopener">Oslo公交实时查询（Ruter）</a><a href="https://www.vy.no/" rel="noopener">火车时刻和晚点（Vy）</a><a href="https://entur.no/" rel="noopener">全国公交火车查询（Entur）</a><a href="https://www.vegvesen.no/trafikk/" rel="noopener">路况和封路（公路局）</a><a href="https://www.yr.no/" rel="noopener">天气预报（Yr）</a><a href="https://www.hvakosterstrommen.no/" rel="noopener">全天电价走势</a><a href="https://www.drivstoffappen.no/" rel="noopener">附近加油站油价（DrivstoffAppen）</a><a href="https://eiendomnorge.no/boligprisstatistikk/" rel="noopener">每月房价统计（Eiendom Norge）</a></div>
 <div class="box tools"><div class="bt">常用官网</div><a href="https://www.norges-bank.no/tema/Statistikk/Valutakurser/" rel="noopener">挪威克朗汇率（央行）</a><a href="https://www.udi.no/" rel="noopener">移民局（UDI）</a><a href="https://www.skatteetaten.no/" rel="noopener">税务局</a><a href="https://www.nav.no/" rel="noopener">福利局（NAV）</a></div>
-<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div>${ads.length ? `<div class="list">${ads.slice(0, 4).map(a => `<a href="canting.html#${esc(a.id)}">【${esc(a.type)}】${esc(a.title)}<span class="meta"> · ${esc(a.city)}</span></a>`).join("")}</div>` : '<p style="font-size:15px;color:#4A4A4A">餐馆、外卖店出售转让，求购合伙，欢迎卖家自己投稿：${cfg.adsEmail || cfg.contactEmail}</p>'}<p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 / 我要登广告 ›</a></p></div>
+${!ADS_ON ? "" : `<div class="box"><div class="bt"><a href="canting.html">餐馆买卖</a></div>${ads.length ? `<div class="list">${ads.slice(0, 4).map(a => `<a href="canting.html#${esc(a.id)}">【${esc(a.type)}】${esc(a.title)}<span class="meta"> · ${esc(a.city)}</span></a>`).join("")}</div>` : '<p style="font-size:15px;color:#4A4A4A">餐馆、外卖店出售转让，求购合伙，欢迎卖家自己投稿：${cfg.adsEmail || cfg.contactEmail}</p>'}<p style="font-size:14px;margin-top:8px"><a href="canting.html" style="color:${A}">查看全部 / 我要登广告 ›</a></p></div>`}
 <div class="box"><div class="bt">投稿爆料</div><p style="font-size:15px;color:#4A4A4A">身边有新鲜事、华人活动或商家开业？欢迎来信：<a href="mailto:${cfg.contactEmail}" style="color:${A}">${cfg.contactEmail}</a></p></div>
 </aside>`;
 
@@ -212,7 +213,7 @@ for (const [id, n] of CATS) {
 const adCard = a => `<div class="ad" id="${esc(a.id)}"><h3><span class="adt">${esc(a.type)}</span>${esc(a.title)}</h3><div class="meta">${esc(a.city)} · 上线 ${cn(a.date)} · 有效至 ${cn(adEnd(a))} · 编号 ${esc(a.id)}</div>${a.price ? `<p>价格：<span class="adp">${esc(a.price)}</span></p>` : ""}${(Array.isArray(a.desc) ? a.desc : [a.desc || ""]).filter(Boolean).map(x => `<p>${esc(x)}</p>`).join("")}<p>联系：${esc(a.contact)}</p></div>`;
 const adSubject = encodeURIComponent("餐馆买卖广告投稿");
 const adBody = encodeURIComponent("类型（出售/转让/求购/出租/合伙）：\n标题：\n地点（城市）：\n价格：\n介绍（面积、座位、租金和租约、营业额、转让原因等）：\n公开联系方式（电话/邮箱/微信）：\n我同意在挪威头条公开以上联系方式：是\n");
-page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙信息，卖家自己投稿，编辑审核后刊登。",
+if (ADS_ON) page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙信息，卖家自己投稿，编辑审核后刊登。",
 `<div class="main"><div class="col"><section class="box"><div class="bt">餐馆买卖</div>
 <p style="color:#4A4A4A;font-size:15px;margin-bottom:12px">挪威各地餐馆、外卖店、亚洲超市的出售、转让、求购和合伙信息，由卖家或买家本人投稿，编辑审核后刊登，有效期${AD_DAYS}天。</p>
 ${ads.map(adCard).join("") || '<p class="empty">目前还没有广告。想出售或转让餐馆？按下面的方法投稿，审核后就会出现在这里。</p>'}
@@ -262,7 +263,7 @@ const ver = Date.now().toString(36);
 fs.writeFileSync(path.join(out, "sw.js"), `const C="nwtt-${ver}";self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(["/","index.html","icon-192.png","favicon.png"])).catch(()=>{}))});self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});self.addEventListener("fetch",e=>{const r=e.request;if(r.method!=="GET"||new URL(r.url).origin!==location.origin)return;e.respondWith(fetch(r).then(res=>{const cp=res.clone();caches.open(C).then(c=>c.put(r,cp)).catch(()=>{});return res}).catch(()=>caches.match(r).then(m=>m||caches.match("index.html"))))});`);
 
 // 网站地图
-const urls = ["index.html", ...CATS.filter(([id]) => posts.some(p => p.cat === id)).map(([id]) => id + ".html"), ...posts.map(link), "canting.html", "about.html", "install.html"];
+const urls = ["index.html", ...CATS.filter(([id]) => posts.some(p => p.cat === id)).map(([id]) => id + ".html"), ...posts.map(link), ...(ADS_ON ? ["canting.html"] : []), "about.html", "install.html"];
 fs.writeFileSync(path.join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(f => `<url><loc>${cfg.domain}/${f === "index.html" ? "" : f.replace(/\.html$/, "")}</loc></url>`).join("")}</urlset>`);
 fs.writeFileSync(path.join(out, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${cfg.domain}/sitemap.xml\n`);
 console.log("built", fs.readdirSync(out).length, "files");
