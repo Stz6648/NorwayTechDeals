@@ -2,6 +2,125 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "trondheim-spektrum-fire-update-saturday-dec-12",
+ "cat": "yaowen",
+ "date": "2026-12-12",
+ "title": "最新进展：Trondheim Spektrum周六称暂无新消息，下次通报改到周一中午12点，警方征集现场照片视频",
+ "lead": "周四晚的大火过后，Trondheim Spektrum原定周六中午12点通报最新情况。据NTB报道，馆方周六表示暂时没有新信息，下一次通报定在周一（12月14日）12点。",
+ "points": [
+  "新在哪里：馆方周六没有公布新的损失或活动安排，下次通报改到周一12:00",
+  "起火原因仍不清楚，警方调查下周继续",
+  "警方请周四晚在现场附近拍到照片、视频或看到异常情况的人提供线索",
+  "馆方说近期不会在Spektrum举办活动，具体场次由各主办方自行通知"
+ ],
+ "body": [
+  "本站12月11日已报道Trondheim Spektrum大火。这篇是周六的最新进展：据NTB 12月12日中午的报道（Adresseavisen转载），Trondheim Spektrum表示到周六为止没有新的信息可以公布，下一次通报定在周一中午12点。",
+  "火灾经过回顾：消防部门在周四（12月10日）晚上约20点接到第一通报警电话，火势很大，周五才得到控制。据报道没有人失踪。馆方说目前优先照顾员工，同时在联系受影响的活动主办方、客户和合作伙伴。",
+  "原因调查：起火原因目前尚未查明，警方调查将在下周继续。警方希望周四晚上在现场拍过照片、视频，或注意到可疑情况的人主动联系警方。",
+  "火警争议：据NTB周五的报道，起火时馆内约有50到100人，有几个人说没听到火警。馆方负责人Bente Haugrønning解释，这类大型建筑采用分区、分阶段报警，属于正常做法；2025年10月的例行消防检查没有发现问题。",
+  "对读者的影响：馆方表示近期Spektrum不会举办任何活动。如果你买了在Trondheim Spektrum举行的演出、比赛或展会门票，请留意主办方或售票平台的通知，退票和改期安排以主办方公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Spektrum-brannen: – Dramatiske og triste dager",
+   "https://www.adressa.no/nyheter/innenriks/i/Xo8vxx/spektrum-brannen-dramatiske-og-triste-dager"
+  ],
+  [
+   "Radio Haugaland（NTB）：Spektrum-brannen: – Trinnvis brannvarsling er normalt for slike bygg",
+   "https://radioh.no/spektrum-brannen-trinnvis-brannvarsling-er-normalt-for-slike-bygg/"
+  ]
+ ]
+},
+{
+ "slug": "mestergruppen-buys-optimera-saint-gobain",
+ "cat": "jingji",
+ "date": "2026-12-12",
+ "title": "建材零售大并购：Ferd旗下Mestergruppen收购Optimera，186家门店、3,200名员工，预计2027年完成",
+ "lead": "Mestergruppen已同意从法国Saint-Gobain手中买下建材零售商Optimera，企业价值3.65亿欧元。交易还要等主管部门批准，完成前两家公司照常分开经营。",
+ "points": [
+  "收购范围：Optimera在挪威、瑞典、爱沙尼亚和拉脱维亚的建材零售业务",
+  "Optimera共有186个销售点、3,200名员工，过去12个月营收约15亿欧元",
+  "价格：企业价值3.65亿欧元（不含租赁负债），Ferd出资",
+  "需主管部门批准，预计2027年内完成；在那之前两家独立运营"
+ ],
+ "body": [
+  "发生了什么：Mestergruppen 12月10日发布新闻稿，宣布已与Saint-Gobain签约，收购其在北欧和波罗的海的建材零售业务Optimera。周六iNyheter的财经汇总也再次提到这笔交易。",
+  "交易规模：新闻稿写明企业价值为3.65亿欧元，不含租赁负债。Optimera在挪威、瑞典、爱沙尼亚和拉脱维亚共有186个销售点和约3,200名员工，截至2026年6月的12个月营收约15亿欧元。iNyheter援引Finansavisen的报道，把收购价折算为约4 mrd. kr，并提到Optimera在挪威市场过去两年合计亏损413 mill. kr。",
+  "买方是谁：Mestergruppen旗下有建材、油漆零售、水暖（VVS）和住房等连锁品牌，业务在挪威和瑞典，营收约20 mrd. kr，旗下连锁多为会员制。家族投资公司Ferd自2011年起是其大股东，本次交易由Ferd提供资金。",
+  "什么时候生效：交易还需要相关主管部门批准，新闻稿预计在2027年内完成。完成之前，两家公司继续独立、分开经营。",
+  "对读者的影响：在挪威装修、盖房的人常去的建材店，以后可能会有更多门店归到同一个集团。新闻稿只说合并后希望给客户“更广、更好”的选择，没有说明门店、价格或会员安排会不会变化，具体以公司和主管部门公布为准。本文仅为新闻信息，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon：Mestergruppen inngår avtale om å kjøpe Optimera fra Saint-Gobain",
+   "https://kommunikasjon.ntb.no/pressemelding/19171812/mestergruppen-inngar-avtale-om-a-kjope-optimera-fra-saint-gobain?publisherId=17847948"
+  ],
+  [
+   "iNyheter：Norsk økonomi i dag: Årets verste børsdag",
+   "https://inyheter.no/12/12/2026/norsk-okonomi-i-dag-arets-verste-borsdag-kreftaksje-eksploderte-og-ferd-gjor-milliardkjop/"
+  ]
+ ]
+},
+{
+ "slug": "oncoinvent-guangzhou-pharmaceutical-radspherin-china-deal",
+ "cat": "zhongbei",
+ "date": "2026-12-12",
+ "title": "挪威抗癌药企与广州医药集团签约：Radspherin大中华区授权最高1.2亿美元，Oncoinvent股价周五涨66.7%",
+ "lead": "Oslo上市的放射性药物公司Oncoinvent 12月11日宣布，把腹腔癌转移疗法Radspherin在大中华区的开发和销售权独家授权给广州医药集团（GPHL）。同一天Oslo Børs主指数跌2.92%，Oncoinvent却逆势大涨。",
+ "points": [
+  "首付款700万美元，加上里程碑付款最高1.2亿美元，另按大中华区年净销售额收取最高两位数比例的分级提成",
+  "授权地区：中国大陆、香港、澳门和台湾；美国、欧盟、日本等其他地区权利仍归Oncoinvent",
+  "Radspherin针对卵巢癌、结直肠癌、胃癌等引起的腹膜转移，目前仍在临床试验阶段",
+  "据iNyheter，消息公布当天Oncoinvent股价涨66.7%，而Oslo Børs主指数跌2.92%"
+ ],
+ "body": [
+  "发生了什么：据Oncoinvent 12月11日在Oslo发布的公告，公司与广州医药集团有限公司（GPHL）签订独家授权与合作协议。GPHL负责Radspherin在大中华区的临床开发、注册申报和商业化，费用由GPHL承担，并持有当地的上市许可。",
+  "钱怎么算：Oncoinvent将先拿到700万美元首付款，首付款加上各阶段里程碑付款合计最高1.2亿美元。药品上市后，Oncoinvent还会按大中华区年净销售额收取分级提成，最高可达两位数百分比。需要注意，1.2亿美元是上限，能否全部拿到取决于研发和审批进展。",
+  "Radspherin是什么：据公司和瑞典生物医药媒体Biostock介绍，这是一种携带放射性同位素镭-224的碳酸钙微粒，在手术中一次性注入腹腔，用α射线清除残留的癌细胞，主要针对腹膜转移。在结直肠癌腹膜转移的I/IIa期试验中，接受最高剂量的36名患者18个月时有27.8%出现腹膜复发。卵巢癌的II期随机试验计划招募108人，到10月底已入组74人，中期数据预计2027年4月公布。该药尚未获批上市。",
+  "双方怎么分工：初期临床试验用的药由Oncoinvent供应，以后GPHL可通过技术转移在当地生产成品，关键原料仍由Oncoinvent生产。Oncoinvent首席执行官Øystein Soug表示，公司仍完全掌控全球项目，这笔交易有助于2027和2028年推进卵巢癌的II期和III期试验。GPHL董事长李小军则提到“健康中国”战略。",
+  "市场反应：据iNyheter的周六财经汇总，Oslo Børs主指数周五（12月11日）下跌2.92%，是去年4月以来最大单日跌幅，但Oncoinvent当天上涨66.7%。生物科技股波动很大，本文仅为新闻信息，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Inderes：Oncoinvent enters into agreement with Guangzhou Pharmaceutical Holdings Limited",
+   "https://www.inderes.fi/en/releases/oncoinvent-asa-oncoinvent-enters-into-agreement-with-guangzhou-pharmaceutical-holdings-limited-for-the-development-and-commercialization-of-radspherinr-in-greater-china-worth-up-to-usd-120m-plus-royalties"
+  ],
+  [
+   "Biostock：Oncoinvent signs China deal worth up to USD 120 million",
+   "https://biostock.se/en/2026/12/oncoinvent-signs-china-deal-worth-up-to-usd-120-million/"
+  ],
+  [
+   "iNyheter：Norsk økonomi i dag: Årets verste børsdag",
+   "https://inyheter.no/12/12/2026/norsk-okonomi-i-dag-arets-verste-borsdag-kreftaksje-eksploderte-og-ferd-gjor-milliardkjop/"
+  ]
+ ]
+},
+{
+ "slug": "china-ambassador-norway-ev-tariff-eu-december-2026",
+ "cat": "zhongbei",
+ "date": "2026-12-12",
+ "title": "中国驻挪威大使赞挪威外交独立，中国电动车会不会被加税？挪威夹在欧盟和中国之间",
+ "lead": "中国驻挪威大使周景兴接受Aftenposten采访时称赞挪威近年在外交上自己做决定，希望继续保持。与此同时，挪威正在和欧盟谈新的产业法规，中国电动车在挪威的待遇成了焦点之一。",
+ "points": [
+  "周景兴大使称赞挪威外交决策独立，中方希望挪威继续对华开放贸易、遵守WTO规则",
+  "欧盟已对中国电动车征收惩罚性关税，挪威不在欧盟关税同盟内，不会自动跟进",
+  "法国和德国曾提出挪威应对中国电动车加税，新的草案里已删去这一要求，但谈判仍在进行",
+  "据Aftenposten测算，若采用某种挪威方案，符合欧盟要求和不符合的电动车之间价差可能高达37,500 kr"
+ ],
+ "body": [
+  "发生了什么：据iNyheter 12月11日晚援引Aftenposten的报道，中国驻挪威大使周景兴在采访中称赞挪威近几年在外交上做出了独立的决定，并表示希望挪威继续这样做。中国大使馆还说，中国电动车在挪威受欢迎，说明了产品质量。",
+  "背景：欧盟已对中国产电动车加征惩罚性关税。挪威不是欧盟关税同盟成员，所以这项关税不会自动适用于挪威。但欧盟正在推进《工业加速法》（Industrial Accelerator Act），在公共采购和补贴中优先照顾欧洲制造的产品，挪威希望挪威产品也能被算进“欧洲”。",
+  "争议在哪里：据报道，法国和德国曾提议，挪威如果想享受这一待遇，就应对中国电动车征税。较新的法案草案已删掉这一要求，但相关谈判还在继续。欧盟驻挪威大使Peter Van Kemseke表示，欧洲优先应当双向适用。贸易和工业大臣Cecilie Myrseth（工党）11月曾参观一家中国电动车工厂。",
+  "对读者的影响：Aftenposten测算，如果挪威采用其中一种可能的模式，符合欧盟要求的电动车与不符合的电动车之间，价格差可能最多达到37,500 kr。目前这只是测算，挪威政府还没有决定对中国电动车加税，最终安排以政府和欧盟谈判结果为准。计划近期买电动车的读者可以继续关注。"
+ ],
+ "sources": [
+  [
+   "iNyheter：Kinas ambassadør roser Norge – håper på fortsatt selvstendig utenrikspolitikk",
+   "https://inyheter.no/11/12/2026/kinas-ambassador-roser-norge-haper-pa-fortsatt-selvstendig-utenrikspolitikk/"
+  ]
+ ]
+},
+{
  "slug": "pst-hacker-attacks-cooling-systems-december-2026",
  "cat": "yaowen",
  "date": "2026-12-12",
