@@ -48,7 +48,7 @@ article .body p{margin:0 0 16px;font-size:17px}.src{background:#F4F2EF;padding:1
 .fmsg{font-size:15px;margin-top:6px}.fmsg.ok{color:#1E6B34;font-weight:700}.fmsg.bad{color:${A};font-weight:700}
 .filt{margin:16px 0 4px;padding-top:12px;border-top:1px solid #ECE8E3}.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{font:inherit;font-size:14px;padding:4px 12px;border:1px solid #CFC8C0;background:#fff;cursor:pointer}.chip.on{background:${A};border-color:${A};color:#fff}
 .frow{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}.frow select{width:auto;flex:0 1 160px}.frow input{flex:1 1 160px;width:auto}
-.adc{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;margin-top:6px}.adc a{color:${A}}.ad.hl{background:#FFF8E5}#adminbox .ad .ad{border:0;padding:0}
+.adimg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.adimg img{width:120px;height:90px;object-fit:cover;display:block;border:1px solid #ECE8E3}.btn2.sm{font-size:14px;padding:4px 12px;margin-top:8px}.ad .fbox{margin-top:8px}.adc{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;margin-top:6px}.adc a{color:${A}}.ad.hl{background:#FFF8E5}#adminbox .ad .ad{border:0;padding:0}
 @media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 .disc{font-size:13px;color:#6B6B6B;margin-top:16px}
 footer{background:#1F1F1F;color:#D9D9D9;font-size:13px}footer .w{padding:26px 20px;display:flex;flex-direction:column;gap:8px}footer a{color:#fff;margin-right:18px}
@@ -215,16 +215,20 @@ for (const [id, n] of CATS) {
 }
 
 // 餐馆买卖栏目：客户自己登广告（数据在 Cloudflare KV，接口 functions/api/ads.js，前端 static/canting.js）
-const adFields = () => `<label class="full">内容<textarea name="desc" rows="8" maxlength="2000" required placeholder="写上要说的话和联系方式"></textarea></label>`;
+const adFields = () => `<label class="full">介绍 <b style="color:${A}">*</b><textarea name="desc" rows="9" maxlength="3000" required placeholder="想写什么就写什么，比如：什么样的餐馆、在哪个城市、怎么联系你。不想公开的（价格、营业额、地址等）可以不写，有人联系你时再说。"></textarea></label>
+<label>国家<select name="country">${["挪威", "瑞典", "丹麦", "芬兰", "冰岛", "其他"].map(c => `<option>${c}</option>`).join("")}</select></label>`;
+const adContact = `<label class="full">邮箱或电话（不公开，建议填）<input name="contact" maxlength="100"><span class="meta">有人给你留言时，用「管理我的广告」就能看到。这里填的不会公开。</span></label>`;
 if (ADS_ON) page("canting.html", "餐馆买卖", "挪威头条「餐馆买卖」：挪威华人餐馆、外卖店出售转让、求购合伙、招聘求职信息，客户自己免费登广告，马上显示。",
-`<div class="main" style="display:block"><div class="col"><section class="box"><div class="bt" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span>餐馆买卖</span><span class="abtn" style="margin:0"><button type="button" class="btn" data-show="postbox">登广告</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button></span></div>
-<div id="postbox" class="fbox" hidden><form id="postform" class="fgrid">${adFields()}
+`<div class="main" style="display:block"><div class="col"><section class="box"><div class="bt" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span>餐馆买卖</span><span class="abtn" style="margin:0"><button type="button" class="btn" data-show="postbox">发布转让信息</button><button type="button" class="btn2" data-show="managebox">管理我的广告</button></span></div>
+<div id="postbox" class="fbox" hidden><div class="bt">发布转让信息</div><form id="postform" class="fgrid">${adFields()}
+<label class="full">照片（可不加，最多 5 张）<input name="photos" type="file" accept="image/*" multiple></label>
+${adContact}
 <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
 <div class="full"><button type="submit" class="btn">发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
 <div id="managebox" class="fbox" hidden><div class="bt">管理我的广告</div><form id="manageform" class="fgrid" onsubmit="return false">
 <label>广告编号<input name="id" inputmode="numeric" placeholder="6位数字"></label><label>管理密码<input name="password" type="password"></label>
-<div class="full abtn"><button type="button" class="btn" id="mget">修改</button><button type="button" class="btn2" id="mrenew">续期${AD_DAYS}天</button><button type="button" class="btn2" id="mdel">删除</button></div></form>
-<form id="editform" class="fgrid" hidden>${adFields()}<div class="full"><button type="submit" class="btn">保存修改</button></div></form><p id="managemsg" class="fmsg"></p></div>
+<div class="full abtn"><button type="button" class="btn" id="mget">看留言 / 修改</button><button type="button" class="btn2" id="mrenew">续期${AD_DAYS}天</button><button type="button" class="btn2" id="mdel">删除</button></div></form>
+<form id="editform" class="fgrid" hidden>${adFields()}${adContact}<div class="full"><button type="submit" class="btn">保存修改</button></div></form><p id="managemsg" class="fmsg"></p><div id="mymsgs"></div></div>
 <div id="adlist"><p class="empty">正在读取…</p></div>
 </section>
 <section class="box" id="adminbox" hidden><div class="bt">管理员</div><div class="frow"><input id="apw" type="password" placeholder="管理员密码"><button type="button" class="btn" id="aload">读取全部广告</button></div><div id="alist"></div></section>
@@ -252,7 +256,7 @@ ${rel.length ? `<section class="box"><div class="bt">相关阅读</div>${rel.map
 const simple = (f, t, d, h) => page(f, t, d, `<div class="main"><div class="col"><article class="box"><h1>${t}</h1><div class="body">${h}</div></article></div>${side()}</div>`);
 simple("about.html", "关于我们", "挪威头条是用中文报道挪威新闻的独立网站。", `<p>${cfg.brand}是一个用中文报道挪威新闻的独立网站，读者是在挪威生活、学习和工作的华人，以及关心挪威的中文读者。</p><p>我们的做法：编辑阅读挪威媒体报道和政府、央行、移民局等官方信息，用自己的话写成中文摘要和解读，每篇文章都注明原文出处和链接，方便读者核对。我们不复制原文，也不使用未经授权的图片。</p><p>本站内容只供参考，涉及法律、税务、移民和理财的问题，请以官方信息或专业人士意见为准。</p><p>${(cfg.editors || [["责任编辑", cfg.editor]]).map(([r, n]) => `${r}：${esc(n)}`).join("<br>")}<br>联系邮箱：${cfg.contactEmail}</p>`);
 simple("corrections.html", "更正声明", "挪威头条的更正政策。", `<p>我们尽力保证内容准确。如果您发现文章有事实错误、翻译错误或过时信息，请发邮件到 ${cfg.contactEmail}，写明文章标题和问题所在。</p><p>核实后，我们会尽快修改，并在文章中注明更正内容和日期。</p>`);
-simple("privacy.html", "隐私政策", "挪威头条隐私政策。", `<p>${cfg.brand}不要求注册账号。新闻栏目不收集您的个人信息。</p><p>「餐馆买卖」栏目：您自己登广告时填写的联系人、电话、邮箱、微信会按您的同意公开显示在广告里；管理密码只保存加密后的结果；为防止滥发，我们会临时记录加密处理后的IP地址，一天后自动删除。广告到期30天后自动彻底删除，您也可以随时用编号和密码自己删除，或来信要求删除。</p><p>网站由第三方服务商托管，服务商可能为运行和安全需要处理IP地址等技术数据。日后如果加入访问统计、广告或邮件订阅，我们会更新本政策，并在需要时请求您的同意。</p><p>如有疑问，请联系 ${cfg.contactEmail}。</p>`);
+simple("privacy.html", "隐私政策", "挪威头条隐私政策。", `<p>${cfg.brand}不要求注册账号。新闻栏目不收集您的个人信息。</p><p>「餐馆买卖」栏目：您发布时填写的介绍和照片会公开显示；「邮箱或电话」不公开，只有您自己（凭编号和管理密码）和本站管理员能看到。别人给您的留言和留下的联系方式，也只有您和管理员能看到。管理密码只保存加密后的结果；为防止滥发，我们会临时记录加密处理后的IP地址，一天后自动删除。广告到期30天后自动彻底删除，您也可以随时用编号和密码自己删除，或来信要求删除。</p><p>网站由第三方服务商托管，服务商可能为运行和安全需要处理IP地址等技术数据。日后如果加入访问统计、广告或邮件订阅，我们会更新本政策，并在需要时请求您的同意。</p><p>如有疑问，请联系 ${cfg.contactEmail}。</p>`);
 simple("install.html", "把挪威头条装到手机上", "一步一步教你把挪威头条安装到苹果或安卓手机桌面。", `<p class="lead">装好以后，手机桌面上会有一个红色的「挪威头条」图标，点开就能看新闻，和普通App一样，不占多少空间，完全免费。</p>
 <p><button id="ib" onclick="window._ip&&window._ip.prompt()" style="display:none;background:${A};color:#fff;border:0;padding:12px 22px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit">一键安装到手机</button></p>
 <h2 style="font-size:20px;margin:18px 0 8px">苹果手机（iPhone）</h2><ol style="font-size:17px;line-height:1.9"><li>用 <b>Safari</b> 浏览器打开 nwtoutiao.com（微信里打开的话，先点右上角「…」选「在Safari中打开」）</li><li>点屏幕下方的 <b>分享按钮</b>（方框加向上箭头）</li><li>往下滑，选 <b>「添加到主屏幕」</b></li><li>点右上角 <b>「添加」</b>，完成</li></ol>
