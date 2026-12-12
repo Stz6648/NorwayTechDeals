@@ -64,7 +64,7 @@ function page(file, title, desc, body, opt = {}) {
 <div class="top"><div class="w"><span id="d">${todayStr}</span><span><a href="install.html" style="color:#fff;font-weight:700">安装到手机</a> · <a href="about.html">关于我们</a> · <a href="mailto:${cfg.contactEmail}">投稿爆料</a> · <a href="mailto:${cfg.contactEmail}">广告合作</a></span></div></div>
 <header><div class="w hd"><a class="logo" href="index.html">${cfg.brand}</a><span class="slogan">${cfg.slogan}</span></div><nav><div class="w">${nav}</div></nav></header>
 <div class="w">${body}</div>
-<footer><div class="w"><div><a href="about.html">关于我们</a><a href="corrections.html">更正声明</a><a href="privacy.html">隐私政策</a><a href="mailto:${cfg.contactEmail}">联系编辑</a></div><p>本站新闻由编辑根据挪威公开报道和官方信息，用中文撰写的摘要与解读，每篇均注明原文出处。${(cfg.editors || [["责任编辑", cfg.editor]]).map(([r, n]) => `${r}：${esc(n)}`).join(" · ")} · 联系邮箱：${cfg.contactEmail}</p><p>© ${today.getFullYear()} ${cfg.brand}</p></div></footer>
+<footer><div class="w"><div><a href="about.html">关于我们</a><a href="corrections.html">更正声明</a><a href="privacy.html">隐私政策</a><a href="mailto:${cfg.contactEmail}">联系编辑</a></div><p>本站新闻由AI辅助，根据挪威公开报道和官方信息用中文撰写摘要与解读，自动发布，每篇均注明原文出处。${(cfg.editors || [["责任编辑", cfg.editor]]).map(([r, n]) => `${r}：${esc(n)}`).join(" · ")} · 联系邮箱：${cfg.contactEmail}</p><p>© ${today.getFullYear()} ${cfg.brand}</p></div></footer>
 <script>if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js").catch(function(){})}window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window._ip=e;var b=document.getElementById("ib");if(b)b.style.display="inline-block"});</script><script>try{var t=new Date(),w="日一二三四五六";document.getElementById("d").textContent=t.getFullYear()+"年"+(t.getMonth()+1)+"月"+t.getDate()+"日 星期"+w[t.getDay()]}catch(e){}</script><script>(function(){var el=document.getElementById("ep");if(!el)return;function z(n){return(n<10?"0":"")+n}var d=new Date(),u="https://www.hvakosterstrommen.no/api/v1/prices/"+d.getFullYear()+"/"+z(d.getMonth()+1)+"-"+z(d.getDate())+"_NO1.json";fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(a){var now=Date.now(),c=null,lo=1e9,hi=-1e9;a.forEach(function(x){var s=new Date(x.time_start).getTime(),e=new Date(x.time_end).getTime();if(now>=s&&now<e)c=x;lo=Math.min(lo,x.NOK_per_kWh);hi=Math.max(hi,x.NOK_per_kWh)});if(!c)throw 0;el.textContent=(c.NOK_per_kWh*100).toFixed(0)+" øre";document.getElementById("epn").textContent="现在 · 今天最低 "+(lo*100).toFixed(0)+" / 最高 "+(hi*100).toFixed(0)+" øre/kWh，不含增值税和电网费"}).catch(function(){el.innerHTML='<a href="https://www.hvakosterstrommen.no/" rel="noopener" style="font-size:15px">点此查看今日电价</a>'})})()</script>
 ${ADS_ON ? `<script src="canting.js?v=${require("crypto").createHash("md5").update(fs.readFileSync(__dirname + "/static/canting.js")).digest("hex").slice(0, 8)}" defer></script>` : ""}</body></html>`;
  fs.writeFileSync(path.join(out, file), html);
@@ -292,13 +292,13 @@ for (const p of posts) {
  page(link(p), p.title, p.lead,
  `<div class="main"><div class="col"><article class="box">
 <div class="meta"><a href="index.html">首页</a> › <a href="${p.cat}.html">${catName(p.cat)}</a></div>
-<h1>${esc(p.title)}</h1><div class="meta">${cn(p.date)} · 编辑：${esc(cfg.brand)}编辑部</div>
+<h1>${esc(p.title)}</h1><div class="meta">${cn(p.date)} · ${esc(cfg.brand)} · <span title="本文由AI辅助撰写">AI辅助撰写</span></div>
 ${p.cat === "guxue" && bookName(p.title) ? guxueCover({ key: p.book || bookName(p.title), name: (p.fanti && p.fanti.name) || bookName(p.title), hook: (p.fanti && p.fanti.hook) || bookHook(p.title), quotes: (p.fanti && p.fanti.quotes) || bookQuotes(p.body) }) : ""}
 <p class="lead">${esc(p.lead)}</p>
 ${p.points ? `<div class="pts"><strong>要点</strong><ul>${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
 <div class="body">${p.body.map(x => `<p>${esc(x)}</p>`).join("")}</div>
 <div class="src"><strong>原文出处</strong><ul>${p.sources.map(([t, u]) => `<li><a href="${esc(u)}" rel="noopener" target="_blank">${esc(t)}</a></li>`).join("")}</ul></div>
-<p class="disc">本文由${cfg.brand}编辑根据上述公开报道和官方信息，用中文撰写摘要与解读，不代表原文媒体立场。如发现错误，请来信 ${cfg.contactEmail}，我们会及时更正。</p>
+<p class="disc">本文由AI辅助撰写：根据上述公开报道和官方信息，用中文写成摘要与解读，自动发布，发布前未经人工逐篇审核，可能有错误或遗漏，请以原文和官方信息为准。本文不代表原文媒体立场。如发现错误，请来信 ${cfg.contactEmail}，我们会及时更正。</p>
 </article>
 ${rel.length ? `<section class="box"><div class="bt">相关阅读</div>${rel.map(item).join("")}</section>` : ""}
 </div>${side()}</div>`, { on: p.cat, serif: p.cat === "guxue", ld: { "@context": "https://schema.org", "@type": "NewsArticle", headline: p.title, description: p.lead, inLanguage: "zh-CN", datePublished: p.date, dateModified: p.date, author: { "@type": "Organization", name: cfg.brand }, publisher: { "@type": "Organization", name: cfg.brand } } });
@@ -306,8 +306,8 @@ ${rel.length ? `<section class="box"><div class="bt">相关阅读</div>${rel.map
 
 // 固定页面
 const simple = (f, t, d, h) => page(f, t, d, `<div class="main"><div class="col"><article class="box"><h1>${t}</h1><div class="body">${h}</div></article></div>${side()}</div>`);
-simple("about.html", "关于我们", "挪威头条是用中文报道挪威新闻的独立网站。", `<p>${cfg.brand}是一个用中文报道挪威新闻的独立网站，读者是在挪威生活、学习和工作的华人，以及关心挪威的中文读者。</p><p>我们的做法：编辑阅读挪威媒体报道和政府、央行、移民局等官方信息，用自己的话写成中文摘要和解读，每篇文章都注明原文出处和链接，方便读者核对。我们不复制原文，也不使用未经授权的图片。</p><p>本站内容只供参考，涉及法律、税务、移民和理财的问题，请以官方信息或专业人士意见为准。</p><p>${(cfg.editors || [["责任编辑", cfg.editor]]).map(([r, n]) => `${r}：${esc(n)}`).join("<br>")}<br>联系邮箱：${cfg.contactEmail}</p>`);
-simple("corrections.html", "更正声明", "挪威头条的更正政策。", `<p>我们尽力保证内容准确。如果您发现文章有事实错误、翻译错误或过时信息，请发邮件到 ${cfg.contactEmail}，写明文章标题和问题所在。</p><p>核实后，我们会尽快修改，并在文章中注明更正内容和日期。</p>`);
+simple("about.html", "关于我们", "挪威头条是用中文报道挪威新闻的独立网站。", `<p>${cfg.brand}是一个用中文报道挪威新闻的独立网站，读者是在挪威生活、学习和工作的华人，以及关心挪威的中文读者。</p><p>我们的做法：本站新闻由AI辅助撰写。AI阅读挪威媒体报道和政府、央行、移民局等官方信息，用自己的话写成中文摘要和解读，然后自动发布，发布前没有人工逐篇审核。每篇文章都注明原文出处和链接，方便读者核对。我们不复制原文，也不使用未经授权的图片。</p><p>AI写的内容可能有错误或遗漏。如果您发现问题，请发邮件告诉我们，核实后我们会尽快更正，详见<a href="corrections.html">更正声明</a>。</p><p>本站内容只供参考，涉及法律、税务、移民和理财的问题，请以官方信息或专业人士意见为准。</p><p>${(cfg.editors || [["责任编辑", cfg.editor]]).map(([r, n]) => `${r}：${esc(n)}`).join("<br>")}<br>联系邮箱：${cfg.contactEmail}</p>`);
+simple("corrections.html", "更正声明", "挪威头条的更正政策。", `<p>我们尽力保证内容准确。如果您发现文章有事实错误、翻译错误或过时信息，请发邮件到 ${cfg.contactEmail}，写明文章标题和问题所在。</p><p>核实后，我们会尽快修改，并在文章中注明更正内容和日期。</p><p>本站新闻由AI辅助撰写并自动发布，发布前没有人工逐篇审核，所以请以文章所附的原文和官方信息为准。</p>`);
 simple("privacy.html", "隐私政策", "挪威头条隐私政策。", `<p>${cfg.brand}不要求注册账号。新闻栏目不收集您的个人信息。</p><p>「餐馆买卖」栏目：您发布时填写的介绍和照片会公开显示；「邮箱或电话」不公开，只有您自己（凭编号和管理密码）和本站管理员能看到。别人给您的留言和留下的联系方式，也只有您和管理员能看到。管理密码只保存加密后的结果；为防止滥发，我们会临时记录加密处理后的IP地址，一天后自动删除。广告到期30天后自动彻底删除，您也可以随时用编号和密码自己删除，或来信要求删除。</p><p>网站由第三方服务商托管，服务商可能为运行和安全需要处理IP地址等技术数据。日后如果加入访问统计、广告或邮件订阅，我们会更新本政策，并在需要时请求您的同意。</p><p>如有疑问，请联系 ${cfg.contactEmail}。</p>`);
 simple("install.html", "把挪威头条装到手机上", "一步一步教你把挪威头条安装到苹果或安卓手机桌面。", `<p class="lead">装好以后，手机桌面上会有一个红色的「挪威头条」图标，点开就能看新闻，和普通App一样，不占多少空间，完全免费。</p>
 <p><button id="ib" onclick="window._ip&&window._ip.prompt()" style="display:none;background:${A};color:#fff;border:0;padding:12px 22px;font-size:17px;font-weight:700;cursor:pointer;font-family:inherit">一键安装到手机</button></p>
