@@ -1,5 +1,5 @@
 // 挪威头条 用户发布栏目接口（Cloudflare Pages Functions，KV 绑定变量名 ADS）
-// 栏目 board：canting 餐馆买卖 / shenghuo 日常生活（谁都能发）；tongxiang 舟山华人同乡会 / huiguo 回国创业（只有指定发布人能发）
+// 栏目 board：canting 餐馆买卖 / shenghuo 日常生活 / jingtou 镜头里的挪威（谁都能发，照片+抖音视频链接）；tongxiang 舟山华人同乡会 / huiguo 回国创业（只有指定发布人能发）
 // GET  /api/ads?board=栏目        → 在线列表（不含联系方式、密码、IP）
 // GET  /api/ads?img=编号&n=序号    → 照片
 // POST /api/ads {action, board}   → create / message / get / update / renew / delete / admin_list / admin_delete / admin_posters / admin_poster_add / admin_poster_del
@@ -8,6 +8,7 @@ const BOARDS = {
   shenghuo: { key: "board:shenghuo", open: true, prefix: "s" },
   tongxiang: { key: "board:tongxiang", open: false, prefix: "t", kinds: ["消息", "历届会长"] },
   huiguo: { key: "board:huiguo", open: false, prefix: "h" },
+  jingtou: { key: "board:jingtou", open: true, prefix: "j", media: true },
 };
 const DAYS = 60;
 const FOREVER = "9999-12-31";
@@ -26,7 +27,7 @@ const num6 = () => String(100000 + Math.floor(Math.random() * 900000));
 const today = () => new Date().toISOString().slice(0, 10);
 const addDays = (d, n) => { const x = new Date(d + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
 const clean = (s, max) => String(s == null ? "" : s).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "").trim().slice(0, max);
-const pub = a => ({ id: a.id, title: a.title, kind: a.kind, author: a.author, desc: a.desc, country: a.country, photos: a.photos || 0, date: a.date, updated: a.updated, expires: a.expires });
+const pub = a => ({ id: a.id, title: a.title, kind: a.kind, author: a.author, desc: a.desc, country: a.country, nick: a.nick, video: a.video, photos: a.photos || 0, date: a.date, updated: a.updated, expires: a.expires });
 
 async function load(env, bd) { const raw = await env.ADS.get(bd.key); return raw ? JSON.parse(raw) : []; }
 async function dropExtras(env, a) {
@@ -40,7 +41,13 @@ async function save(env, bd, list) {
 }
 function fields(b, bd) {
   const f = { desc: clean(b.desc, 5000) };
-  if (bd.open) {
+  if (bd.media) {
+    f.title = clean(b.title, 60); f.desc = clean(b.desc, 1000); f.nick = clean(b.nick, 20) || "网友"; f.contact = clean(b.contact, 100);
+    if (f.title.length < 2) return [null, "请写标题"];
+    if (/(https?:\/\/|www\.)/i.test(f.title + f.desc + f.nick)) return [null, "标题和说明里不能放网址，视频链接请填在「抖音视频链接」里"];
+    const [v, verr] = douyin(b.video); if (verr) return [null, verr];
+    f.video = v;
+  } else if (bd.open) {
     f.country = COUNTRIES.includes(b.country) ? b.country : "挪威";
     f.contact = clean(b.contact, 100);
     if (f.desc.length < 10) return [null, "介绍至少写10个字"];
@@ -52,6 +59,15 @@ function fields(b, bd) {
     if (f.desc.length < 2) return [null, "请写内容"];
   }
   return [f, null];
+}
+// 从抖音「分享」复制的整段文字里取出链接，只接受 douyin.com 的网址
+function douyin(text) {
+  const t = clean(text, 500); if (!t) return ["", null];
+  const m = t.match(/https?:\/\/[^\s\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]+/i);
+  let u; try { u = new URL(m ? m[0] : ""); } catch (e) { return [null, "视频链接不对，请在抖音里点「分享」→「复制链接」后粘贴"]; }
+  const h = u.hostname.toLowerCase();
+  if (!/^https?:$/.test(u.protocol) || !(h === "douyin.com" || h.endsWith(".douyin.com") || h === "iesdouyin.com" || h.endsWith(".iesdouyin.com"))) return [null, "视频只能放抖音的分享链接"];
+  u.protocol = "https:"; return [u.href.slice(0, 300), null];
 }
 function photoList(b) {
   const ps = Array.isArray(b.photos) ? b.photos.slice(0, MAX_PHOTOS) : [];
@@ -114,18 +130,19 @@ export async function onRequest({ request, env }) {
     if (!bd.open && !(await posterOk(env, board, b.poster, b.ppw)) && !(await isAdmin(b.ppw))) return json({ error: "发布人名字或密码不对" }, 403);
     const [f, err] = fields(b, bd); if (err) return json({ error: err }, 400);
     const [ps, perr] = photoList(b); if (perr) return json({ error: perr }, 400);
+    if (bd.media && !ps.length && !f.video) return json({ error: "请至少加一张照片或一个抖音视频链接" }, 400);
     if (bd.open && !(await limit(env, request, "ad", MAX_PER_IP_PER_DAY))) return json({ error: "今天发布的太多了，请明天再来" }, 429);
     let id; do { id = bd.prefix + num6(); } while (list.some(a => a.id === id));
     for (let i = 0; i < ps.length; i++) await env.ADS.put(`img:${id}:${i}`, ps[i]);
     const pw = num6(), salt = rand(8); // 管理密码自动生成
-    const extra = bd.open ? { expires: addDays(t, DAYS) } : { expires: FOREVER, author: clean(b.poster, 40) || "管理员" };
+    const extra = bd.media ? { expires: FOREVER } : bd.open ? { expires: addDays(t, DAYS) } : { expires: FOREVER, author: clean(b.poster, 40) || "管理员" };
     list.push({ id, ...f, photos: ps.length, date: t, updated: t, ...extra, salt, hash: await sha(salt + pw) });
     await save(env, bd, list);
     return json({ ok: true, id, password: pw, expires: extra.expires });
   }
 
   if (b.action === "message") {
-    if (!bd.open) return json({ error: "这个栏目不能留言" }, 400);
+    if (!bd.open || bd.media) return json({ error: "这个栏目不能留言" }, 400);
     const a = list.find(a => a.id === String(b.id || "").trim() && a.expires >= t);
     if (!a) return json({ error: "这条信息已经下线了" }, 404);
     const text = clean(b.text, 1000), from = clean(b.from, 100);
@@ -157,7 +174,7 @@ export async function onRequest({ request, env }) {
   if (!okPw) return json({ error: "密码错误" }, 403);
   if (b.action === "get") return json({ ad: { ...pub(a), contact: a.contact }, messages: await msgs(env, a.id) });
   if (b.action === "delete") { await dropExtras(env, a); list.splice(i, 1); await save(env, bd, list); return json({ ok: true }); }
-  if (b.action === "renew") { if (!bd.open) return json({ ok: true, expires: a.expires }); a.updated = t; a.expires = addDays(t, DAYS); await save(env, bd, list); return json({ ok: true, expires: a.expires }); }
+  if (b.action === "renew") { if (!bd.open || bd.media) return json({ ok: true, expires: a.expires }); a.updated = t; a.expires = addDays(t, DAYS); await save(env, bd, list); return json({ ok: true, expires: a.expires }); }
   if (b.action === "update") {
     const [f, err] = fields(b, bd); if (err) return json({ error: err }, 400);
     Object.assign(a, f, { updated: t }); await save(env, bd, list); return json({ ok: true });

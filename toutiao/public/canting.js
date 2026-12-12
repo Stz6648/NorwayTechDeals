@@ -3,7 +3,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var API = "/api/ads";
   var all = [];
-  var LB = document.getElementById("adlist"), BOARD = (LB && LB.getAttribute("data-board")) || "canting", OPEN = !LB || LB.getAttribute("data-open") !== "0";
+  var LB = document.getElementById("adlist"), BOARD = (LB && LB.getAttribute("data-board")) || "canting", OPEN = !LB || LB.getAttribute("data-open") !== "0", MEDIA = !!LB && LB.getAttribute("data-media") === "1";
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function post(body) {
     return fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(Object.assign({ board: BOARD }, body)) })
@@ -38,8 +38,9 @@
       for (var i = 0; i < a.photos; i++) { var l = el("a"); l.href = API + "?img=" + a.id + "&n=" + i; l.target = "_blank"; var im = el("img"); im.src = l.href; im.loading = "lazy"; im.alt = "照片"; l.appendChild(im); g.appendChild(l); }
       c.appendChild(g);
     }
-    c.appendChild(el("div", "meta", (OPEN ? (a.country || "挪威") : (a.author || "")) + " · " + cnDate(a.date)));
-    if (!noMsg && OPEN) {
+    if (a.video && /^https:\/\//.test(a.video)) { var v = el("a", "btn2 sm", "▶ 在抖音看视频"); v.href = a.video; v.target = "_blank"; v.rel = "noopener nofollow ugc"; c.appendChild(v); }
+    c.appendChild(el("div", "meta", MEDIA ? (a.nick || "网友") + " · " + cnDate(a.date) : (OPEN ? (a.country || "挪威") : (a.author || "")) + " · " + cnDate(a.date)));
+    if (!noMsg && OPEN && !MEDIA) {
       var b = el("button", "btn2 sm", "联系卖家"); b.type = "button"; c.appendChild(b);
       b.onclick = function () {
         b.hidden = true;
@@ -58,7 +59,7 @@
   function render() {
     var box = $("adlist"); if (!box) return;
     box.innerHTML = "";
-    if (!all.length) { box.appendChild(el("p", "empty", OPEN ? "目前还没有广告。" : "还没有内容。")); return; }
+    if (!all.length) { box.appendChild(el("p", "empty", MEDIA ? "还没有内容，欢迎发第一条！" : OPEN ? "目前还没有广告。" : "还没有内容。")); return; }
     var kinds = LB.getAttribute("data-kinds");
     if (kinds) {
       kinds.split(",").reverse().forEach(function (k) {
@@ -88,7 +89,7 @@
   }
 
   function formData(f) {
-    var o = {}; ["desc", "country", "contact", "website", "title", "kind", "poster", "ppw"].forEach(function (k) { if (f.elements[k]) o[k] = f.elements[k].value; }); return o;
+    var o = {}; ["desc", "country", "contact", "website", "title", "kind", "poster", "ppw", "nick", "video"].forEach(function (k) { if (f.elements[k]) o[k] = f.elements[k].value; }); return o;
   }
 
   function init() {
@@ -106,7 +107,7 @@
       if (files.length > 5) return msg(m, "照片最多5张", false);
       var btn = f.querySelector("button[type=submit]"); btn.disabled = true; msg(m, files.length ? "正在上传照片…" : "正在发布…", true);
       Promise.all(files.map(shrink)).then(function (ps) { d.photos = ps; return post(d); }).then(function (r) {
-        msg(m, OPEN ? "发布成功！广告编号 " + r.id + "，管理密码 " + r.password + "。请记下来，以后看留言、修改或删除要用。" : "发布成功！", true);
+        msg(m, MEDIA ? "发布成功！编号 " + r.id + "，管理密码 " + r.password + "。请记下来，以后想删除要用。" : OPEN ? "发布成功！广告编号 " + r.id + "，管理密码 " + r.password + "。请记下来，以后看留言、修改或删除要用。" : "发布成功！", true);
         f.reset(); load().then(function () { location.hash = "ad-" + r.id; render(); });
       }).catch(function (err) { msg(m, err.message, false); }).then(function () { btn.disabled = false; });
     };
@@ -114,7 +115,7 @@
     var mf = $("manageform"), mm = $("managemsg");
     if (mf) {
     function cred() { return { id: mf.elements.id.value.trim(), password: mf.elements.password.value }; }
-    $("mget").onclick = function () {
+    if ($("mget")) $("mget").onclick = function () {
       var c = cred(); c.action = "get";
       post(c).then(function (r) {
         var a = r.ad, ef = $("editform"); ef.hidden = false;
@@ -126,9 +127,9 @@
         msg(mm, "已读取广告 " + a.id + "，有效至 " + cnDate(a.expires) + "。", true);
       }).catch(function (err) { msg(mm, err.message, false); });
     };
-    $("mrenew").onclick = function () { var c = cred(); c.action = "renew"; post(c).then(function (r) { msg(mm, "已续期，新的有效期到 " + cnDate(r.expires) + "，广告也排到前面了。", true); load(); }).catch(function (err) { msg(mm, err.message, false); }); };
-    $("mdel").onclick = function () { if (!confirm("确定删除这条广告？删除后不能恢复。")) return; var c = cred(); c.action = "delete"; post(c).then(function () { msg(mm, "广告已删除。", true); $("editform").hidden = true; $("mymsgs").innerHTML = ""; load(); }).catch(function (err) { msg(mm, err.message, false); }); };
-    $("editform").onsubmit = function (e) {
+    if ($("mrenew")) $("mrenew").onclick = function () { var c = cred(); c.action = "renew"; post(c).then(function (r) { msg(mm, "已续期，新的有效期到 " + cnDate(r.expires) + "，广告也排到前面了。", true); load(); }).catch(function (err) { msg(mm, err.message, false); }); };
+    $("mdel").onclick = function () { if (!confirm(MEDIA ? "确定删除这条？删除后不能恢复。" : "确定删除这条广告？删除后不能恢复。")) return; var c = cred(); c.action = "delete"; post(c).then(function () { msg(mm, MEDIA ? "已删除。" : "广告已删除。", true); if ($("editform")) $("editform").hidden = true; $("mymsgs").innerHTML = ""; load(); }).catch(function (err) { msg(mm, err.message, false); }); };
+    if ($("editform")) $("editform").onsubmit = function (e) {
       e.preventDefault(); var d = formData(e.target), c = cred(); d.id = c.id; d.password = c.password; d.action = "update";
       post(d).then(function () { msg(mm, "修改已保存。", true); load(); }).catch(function (err) { msg(mm, err.message, false); });
     };

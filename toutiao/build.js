@@ -12,7 +12,7 @@ const CATS = [
 // 餐馆买卖：客户自助登广告
 const ADS_ON = cfg.adsEnabled !== false; // site.config.json 里 adsEnabled: false 时整个栏目不显示
 const AD_DAYS = 60;
-const USER_BOARDS = [["canting", "餐馆买卖"], ["shenghuo", "日常生活"], ["tongxiang", "舟山同乡会"], ["huiguo", "回国创业"]];
+const USER_BOARDS = [["canting", "餐馆买卖"], ["shenghuo", "日常生活"], ["tongxiang", "舟山同乡会"], ["huiguo", "回国创业"], ["jingtou", "镜头里的挪威"]];
 const catName = id => (CATS.find(c => c[0] === id) || [id, id])[1];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const WEEK = ["日", "一", "二", "三", "四", "五", "六"];
@@ -242,6 +242,27 @@ ${honey}
 </section>${adminBox(false)}</div></div>`, { on: f });
 }
 
+// 「镜头里的挪威」：谁都能发照片和抖音视频链接，马上显示，不过期；管理员可在 #admin 删除
+function mediaBoard(f, name, desc) {
+ page(f + ".html", name, desc,
+`<div class="main" style="display:block"><div class="col"><section class="box">${head(name, `<button type="button" class="btn" data-show="postbox">发照片 / 视频</button><button type="button" class="btn2" data-show="managebox">删除我发的</button>`)}
+<div id="postbox" class="fbox" hidden><div class="bt">发照片 / 视频</div><form id="postform" class="fgrid">
+<label class="full"><span>标题 <b style="color:${A}">*</b></span><input name="title" maxlength="60" required placeholder="比如：今晚 Tromsø 的北极光"></label>
+<label class="full">说明（可不写）<textarea name="desc" rows="4" maxlength="1000" placeholder="在哪里拍的、什么时候、想说的话"></textarea></label>
+${photoField}
+<label class="full">抖音视频链接（可不加）<input name="video" maxlength="500" placeholder="在抖音点「分享」→「复制链接」，粘贴到这里"><span class="meta">视频请先发到抖音，再把分享链接贴过来。照片和视频至少要有一样。</span></label>
+<label>昵称（公开显示，可不写）<input name="nick" maxlength="20" placeholder="网友"></label>
+<label>邮箱或电话（不公开，可不写）<input name="contact" maxlength="100"></label>
+<p class="full meta">请只发自己拍的照片和视频，不要发别人的作品，也不要拍到别人的正脸或车牌。不合适的内容管理员会删除。</p>
+${honey}
+<div class="full"><button type="submit" class="btn">发布</button></div><p id="postmsg" class="full fmsg"></p></form></div>
+<div id="managebox" class="fbox" hidden><div class="bt">删除我发的</div><form id="manageform" class="fgrid" onsubmit="return false">
+<label>编号<input name="id" placeholder="编号"></label><label>管理密码<input name="password" type="password"></label>
+<div class="full abtn"><button type="button" class="btn2" id="mdel">删除</button></div></form><p id="managemsg" class="fmsg"></p></div>
+<div id="adlist" data-board="${f}" data-media="1"><p class="empty">正在读取…</p></div>
+</section>${adminBox(false)}</div></div>`, { on: f });
+}
+
 function closedBoard(f, name, desc, kinds) {
  page(f + ".html", name, desc,
 `<div class="main" style="display:block"><div class="col"><section class="box"><div class="bt">${name}</div>
@@ -262,6 +283,7 @@ if (ADS_ON) {
  openBoard("shenghuo", "日常生活", "挪威头条「日常生活」：挪威华人二手买卖、租房、找人帮忙、拼车等生活小广告，免费发布，马上显示。", "发小广告", "想写什么就写什么，比如：卖什么、找什么、租房、拼车，在哪个城市，怎么联系你。");
  closedBoard("tongxiang", "舟山华人同乡会", "挪威舟山华人同乡会：历届会长介绍、同乡会消息和活动照片。", ["消息", "历届会长"]);
  closedBoard("huiguo", "回国创业", "挪威头条「回国创业」：给在挪威的华人介绍回国创业的经验和信息。");
+ mediaBoard("jingtou", "镜头里的挪威", "挪威头条「镜头里的挪威」：在挪威的华人分享自己拍的照片和抖音视频，风景、生活、北极光，免费发布，马上显示。");
 }
 
 // 文章页
