@@ -2,6 +2,146 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "fake-police-kripos-sms-scam-fraud-statistics-december-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-13",
+ "title": "诈骗提醒：有人冒充警察打电话、再发“Kripos”短信约问话，警方说这是骗局；今年前8个月报案诈骗超过2.4万起",
+ "lead": "圣诞前诈骗高发。Troms警方的网上巡逻队（nettpatrulje）提醒：有人冒充警察打电话，随后再发一条看似来自Kripos的短信，要求去“接受询问”。警方明确说，警察不会这样联系人。",
+ "points": [
+  "手法：先冒充警察打电话，再发一条看似来自Kripos（国家刑事调查局）的短信，要求对方来做询问",
+  "据警方说：这是诈骗，警察不使用这种方式；不要回复，不要给个人信息，绝不分享BankID",
+  "据Riksadvokaten（总检察长办公室）数字：今年1–8月报案诈骗24,131起，比2019年同期的13,813起多出不少，破案率从30%降到14%",
+  "据Finanstilsynet：今年上半年因银行卡和转账诈骗损失438 mill. kr，银行拦下约59.7万次诈骗尝试"
+ ],
+ "body": [
+  "本站下午报道过假包裹短信。这里补充另一种近期被警方点名的手法：冒充警察。据Harstad Tidende 12月9日报道，Troms警区的网上巡逻队提醒，有人打电话自称是警察，之后对方手机上会收到一条看起来来自Kripos的短信，要求去接受询问（avhør）。",
+  "警方对此的说法很直接：这是诈骗，警察不会用这种方式联系人。警方建议，收到这类电话或短信不要回复，任何情况下都不要透露个人信息，也绝不要把BankID交给别人使用或告诉别人密码和验证码。",
+  "这类骗局的目的通常是制造紧张感，让人在慌乱中照对方指示操作。如果对来电是否真是警察有怀疑，可以挂断后自己拨打警察的官方号码02800核实，而不是回拨对方留下的号码。",
+  "大环境方面，据Radio Haugaland 12月8日引用的Riksadvokaten数据，今年1月到8月共有24,131起诈骗报案，2019年同期为13,813起；诈骗案的破案率从2019年的30%降到今年的14%。",
+  "同一报道引用Finanstilsynet的数字：今年上半年挪威人因银行卡诈骗和转账诈骗损失438 mill. kr，银行同期拦下约59.7万次诈骗尝试，涉及金额近1.3 mrd. kr。此外，国家安全局NSM在10月27日把全国网络风险等级从“中等”上调为“高”。",
+  "给读者的提醒：华人社区里冒充“公检法”“大使馆”的电话诈骗也很常见，手法与此类似。凡是要求转账、要求提供BankID或验证码、要求保密的来电，都应当先挂断、再通过官方渠道核实。如已被骗，尽快联系银行冻结账户并向警方报案。"
+ ],
+ "sources": [
+  [
+   "Harstad Tidende：Advarer – Dette er svindel（2026年12月9日）",
+   "https://www.ht.no/nyheter/n/j3By0A/advarer-dette-er-svindel"
+  ],
+  [
+   "Radio Haugaland：Svindelbølgen øker kraftig（2026年12月8日）",
+   "https://radioh.no/svindelbolgen-oker-kraftig-ki-gir-kriminelle-nye-vapen/"
+  ]
+ ]
+},
+{
+ "slug": "bodo-glimt-eliteserien-champion-2026",
+ "cat": "yaowen",
+ "date": "2026-12-13",
+ "title": "Bodø/Glimt最后一轮主场赢Sarpsborg，七个赛季里第五次拿下挪超冠军；Viking遗憾屈居第二",
+ "lead": "挪威足球超级联赛（Eliteserien）周日晚上踢完最后一轮。来自北部Bodø的Bodø/Glimt在主场Aspmyra击败Sarpsborg，守住榜首，七个赛季里第五次夺冠。",
+ "points": [
+  "八场比赛周日17:00同时开球，冠军悬念留到最后一轮",
+  "Glimt主场战胜Sarpsborg，Ole Didrik Blomberg主罚点球打进关键一球，点球经VAR复查后判给",
+  "第二名的Viking主场对HamKam一度2–0领先，但需要Glimt丢分才能夺冠，最终未能如愿",
+  "这是Bodø/Glimt七个赛季中的第五个联赛冠军"
+ ],
+ "body": [
+  "据NTB周日晚上的报道，今年挪超冠军一直悬到最后一轮：排名第二的Viking必须在主场赢HamKam，同时还要等Bodø/Glimt在主场对Sarpsborg丢分。全部八场比赛都在周日17:00同时开球。",
+  "Bodø/Glimt在Aspmyra球场拿下了比赛。决定性的进球来自Ole Didrik Blomberg主罚的点球，主裁判Espen Eskås在VAR复查后判给Glimt这个点球。NTB的报道用“nervedrama”（紧张的大戏）来形容这场比赛。",
+  "在Stavanger，Viking主场对HamKam由Kristoffer Askildsen在第60分钟左右破门，七分钟后Peter Christiansen再进一球，一度2–0领先。但由于Glimt同时取胜，Viking最终没能反超。报道标题写道，Bodø一片欢呼，Stavanger则是泪水。",
+  "据NTB，这是Bodø/Glimt在过去七个赛季里第五次拿到联赛冠军。这支来自北极圈内小城的球队近年在欧洲赛场也表现突出，是挪威足球的一张名片。",
+  "各场比赛的详细比分和最终积分以挪威足协（NFF）和Eliteserien官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Fædrelandsvennen（NTB）：Glimt seriemester etter nervedrama",
+   "https://www.fvn.no/sport/n/kMRq7B/bodoe-glimt-seriemester-etter-nervedrama"
+  ],
+  [
+   "Tipsbladet（NTB）：Bodø/Glimt seriemester etter nervedrama",
+   "https://tipsbladet.no/bodo-glimt-seriemester-etter-nervedrama/"
+  ]
+ ]
+},
+{
+ "slug": "norway-sudan-hunger-aid-25-million-december-2026",
+ "cat": "yaowen",
+ "date": "2026-12-13",
+ "title": "挪威再拨25 mill. kr紧急援助苏丹饥荒：买种子、化肥和饲料，今年对苏丹援助总额达570 mill. kr",
+ "lead": "外交部周日宣布，挪威向苏丹提供25 mill. kr紧急人道援助，帮助当地恢复粮食生产。发展大臣Åsmund Aukrust说，苏丹的饥荒是人为造成的。",
+ "points": [
+  "新拨款25 mill. kr，用于种子、化肥和牲畜饲料，目标是提高粮食产量、避免更多人失去生计",
+  "据政府新闻稿：苏丹一半以上人口受饥饿和粮食短缺影响，约1,300万人流离失所",
+  "包括人道援助在内，挪威今年对苏丹的援助总额为570 mill. kr",
+  "发展大臣Aukrust称饥荒是“人为造成的”，政府新闻稿提到武装冲突已持续三年多"
+ ],
+ "body": [
+  "挪威政府12月13日（周日）发布新闻稿，宣布向苏丹提供25 mill. kr的紧急人道援助，对象是受饥荒影响的民众。",
+  "这笔钱主要用来提供种子、化肥和牲畜饲料。政府的思路是帮助当地人自己恢复粮食生产，防止更多家庭失去赖以为生的收入来源，而不只是发放救济粮。",
+  "据政府新闻稿，苏丹一半以上的人口正受饥饿和粮食短缺的影响，约1,300万人被迫离开家园。新闻稿还提到，当地武装冲突已持续三年多，并伴随无人机袭击和性暴力，另外与厄尔尼诺现象有关的干旱也加重了粮食危机。",
+  "负责发展援助的大臣Åsmund Aukrust在新闻稿中表示：“Sultkrisen i Sudan er menneskeskapt”（苏丹的饥荒是人为造成的）。",
+  "据政府公布的数字，算上人道援助，挪威2026年对苏丹的援助总额为570 mill. kr。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Noreg gir 25 millionar kroner til svoltramma i Sudan（2026年12月13日）",
+   "https://www.regjeringen.no/no/aktuelt/norge-gir-25-millioner-kroner-til-sultrammede-i-sudan/id3196996/"
+  ]
+ ]
+},
+{
+ "slug": "foreign-ministry-week-51-nordic-ministers-copenhagen",
+ "cat": "yaowen",
+ "date": "2026-12-13",
+ "title": "外交部本周行程：外交大臣Eide周四赴København出席北欧五国外长会，周一周五两次在议会谈2027年预算",
+ "lead": "外交部周日公布第51周部分日程。外交大臣Espen Barth Eide本周除了在议会讨论明年预算，还将于周四（12月17日）在København参加北欧外长会议。",
+ "points": [
+  "12月14日（周一）12:00和18日（周五）9:00：Eide在议会（Stortinget）参加2027年预算讨论",
+  "12月17日（周四）：北欧五国外长会议（N5）在København举行",
+  "12月16日（周三）：Eide会见船东协会（Rederiforbundet）负责人Knut Arild Hareide",
+  "发展大臣Aukrust周一参加UNDP《2026年人类发展报告》发布活动的座谈"
+ ],
+ "body": [
+  "据外交部12月13日发布的日程摘要，外交大臣Espen Barth Eide本周一（14日）中午12点和周五（18日）上午9点两次在议会参加2027年国家预算的讨论。",
+  "周二（15日），Eide先后会见议会欧安组织议会大会（OSSE PA）代表团、地方政府协会KS主席Gunn Marit Helgesen，并与议会北极代表团举行北极议题对话。周三（16日）下午他会见船东协会负责人Knut Arild Hareide。",
+  "周四（17日），北欧五国外长会议（N5）在丹麦København举行，Eide出席。",
+  "发展大臣Åsmund Aukrust周一的日程包括：与NABA讨论“Vendepunkt”项目，会见挪威难民理事会（Flyktninghjelpen）巴勒斯坦国别主任，以及下午参加联合国开发计划署（UNDP）《2026年人类发展报告》发布活动的座谈。周二他与Oxfam在线讨论经济不平等问题。",
+  "国务秘书Andreas Motzfeldt Kravik 14日至15日在纽约联合国参加人工智能相关工作，16日在Oslo会见欧盟驻挪威大使。",
+  "外交部说明日程可能变动，具体以外交部公布为准。本站此前已报道首相本周赴美国Miami出席G20峰会的行程。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Utdrag frå Utanriksdepartementet sitt program veke 51",
+   "https://www.regjeringen.no/no/aktuelt/utdrag-fra-utanriksdepartementet-sitt-program-veke-51/id3197005/"
+  ]
+ ]
+},
+{
+ "slug": "climate-hafjell-low-snow-svalbard-polar-bears-december-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-13",
+ "title": "暖冬影响圣诞滑雪：Hafjell雪太少，圣诞假期开放受威胁；Svalbard北极熊开始捕食驯鹿",
+ "lead": "今年12月偏暖，打算圣诞去滑雪的人要留意：据NewsinEnglish周日报道，Lillehammer以北的Hafjell滑雪场积雪很少，圣诞假期的营业受到威胁，多家缆车和越野雪道运营方正合作运人造雪。",
+ "points": [
+  "Hafjell：雪太少，圣诞假期受威胁，运营方合作把人造雪运到雪道上",
+  "Norsk Polarinstitutt自2021年开始的研究：已确认236具有北极熊参与的Svalbard驯鹿尸体",
+  "Svalbard今年冻土最早开始融化，地下20厘米处4月就到了0度",
+  "出发前建议先查滑雪场官网的开放情况，以各雪场公布为准"
+ ],
+ "body": [
+  "据NewsinEnglish.no周日（12月13日）的报道，曾在1994年承办冬奥会项目的Hafjell滑雪场（位于Lillehammer以北）目前积雪很少，即将到来的圣诞假期营业受到威胁。几家缆车运营方和越野滑雪道维护方正在合作，把人造雪运到滑道和雪道上。",
+  "这对计划圣诞假期去东部山区滑雪的家庭有直接影响。报道没有给出具体开放日期，出发前建议先看Hafjell等滑雪场官网的开放情况，以雪场公布为准。本站上周也报道过，西部和中部同一时期出现过暖湿天气和雪崩预警，各地雪况差别很大。",
+  "同一篇报道还提到北极的变化。挪威极地研究所（Norsk Polarinstitutt）报告，北极熊现在会捕食Svalbard驯鹿：一项2021年开始的研究已确认236具驯鹿尸体与北极熊有关。北极熊研究者Thor S Larsen对Klassekampen说，以前北极熊从不追捕驯鹿。",
+  "此外，Svalbard今年记录到有史以来最早的冻土融化：地表以下20厘米处的温度在4月就达到0度。气象局自1998年起就在研究那里的永久冻土。",
+  "报道还写道，明年预计会是有记录以来最热的一年，挪威北极地区尤其明显；但报道没有注明这一预测的具体出处，本站暂不作进一步判断。"
+ ],
+ "sources": [
+  [
+   "NewsinEnglish.no：Climate change hitting Norway hard（2026年12月13日）",
+   "https://www.newsinenglish.no/2026/12/13/climate-change-hitting-norway-hard/"
+  ]
+ ]
+},
+{
  "slug": "icy-roads-warning-monday-tuesday-dec-14-15-2026",
  "cat": "jiaotong",
  "date": "2026-12-13",
