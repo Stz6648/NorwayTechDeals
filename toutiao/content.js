@@ -2,6 +2,103 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "icy-roads-warning-monday-tuesday-dec-14-15-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-13",
+ "title": "最新进展：周日下雪后转暖下雨，周一周二多地路面结冰，气象局提醒早上出门多留时间",
+ "lead": "周日的雪还没停，气象局（Meteorologisk institutt）又发出新提醒：周一（12月14日）和周二（15日）多地可能出现路面结冰，南部最先受影响。周一早高峰开车、步行都要小心。",
+ "points": [
+  "新在哪里：本站此前报道的是周日降雪预警；周日白天气象局又发出周一、周二路面结冰（glatte veier）提醒",
+  "原因：降水先下雪再转雨，雨落在冰冷的路面或积雪上容易冻成冰",
+  "Vestlandet（Stad以南）：降雪黄色预警到周日午夜，周一0点到9点为结冰黄色预警",
+  "气象人员建议：多留出行时间、轮胎要适合路况、放慢车速；步行可考虑防滑鞋钉（brodder）"
+ ],
+ "body": [
+  "本站12月11日报道过周日（Lucia节）南部和西部下雪的预警。周日中午前后，据NTB在Adresseavisen新闻直播中的消息，气象局又提醒：周一和周二多地可能路面湿滑结冰，危险首先出现在南部。",
+  "结冰的原因是天气转暖：降水一开始是雪，随后转为雨。雨水落在仍然冰冷的柏油路面或积雪路面上，很容易冻成一层冰，看上去只是湿路面，实际非常滑。",
+  "西部的具体安排：据Radio Haugaland周日报道，气象局为Stad以南的部分Vestlandet地区发了两个黄色预警——降雪预警从周日凌晨4点到午夜，24小时降雪5到15厘米，Haugalandet和Sunnhordland周日下午最强；结冰预警从周一0点到9点，正好覆盖早高峰。当天值班气象员Aslaug Skålevik Valved说，周日上午雪已经下到Haugesund和Sola。",
+  "道路方面，该报道提到E39 Haugesund到Stord一段要多留时间；E134经Røldal翻越Haukelifjell一段有吹雪风险，可能出现跟车队（kolonne）通行甚至临时封路。周日和周一沿海暴露地区还有强风。",
+  "给读者的建议：气象人员提醒开车多留时间、使用适合冬季路况的轮胎、根据路面调整车速；步行的人可以考虑在鞋上加防滑钉。周一早上送孩子上学、开车上班前，建议先看yr.no的预警和Statens vegvesen的路况（vegvesen.no/trafikk，或拨打175）。",
+  "预警的具体范围和时间可能随时调整，以气象局和Statens vegvesen最新发布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Nå blir det glatt – Beregn ekstra tid",
+   "https://www.adressa.no/nyhetsstudio/i/z0gR6K/her-blir-det-glatt-beregn-ekstra-tid"
+  ],
+  [
+   "Radio Haugaland：Snøværet er i gang – advarer mot holkeføre mandag morgen",
+   "https://radioh.no/snovaeret-er-i-gang-advarer-mot-halkefore-mandag-morgen/"
+  ],
+  [
+   "Yr：Weather warnings in Norway",
+   "https://www.yr.no/en/weather-warnings"
+  ]
+ ]
+},
+{
+ "slug": "oslo-airport-new-security-checkpoint-liquids-rules-december-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-13",
+ "title": "Gardermoen安检开始换新设备：圣诞出行液体还是100毫升、电子产品照样拿出来",
+ "lead": "Avinor 12月11日说，Oslo lufthavn（Gardermoen）的安检改造很快会在出发大厅看得见，新技术通道会逐步启用。但现在打包手提行李的规则完全不变，圣诞回国或出游的旅客不要误以为可以带大瓶液体。",
+ "points": [
+  "新安检设备2026年初开工、分阶段建设，计划2028年内全部完工；2027年会陆续启用更多新通道",
+  "目前新通道数量有限、只是间歇使用，旅客基本还碰不到",
+  "现行规则不变：液体每瓶最多100毫升，装进一个最多1升的透明密封袋；电子产品要拿出来，除非安检员另有指示",
+  "将来可能放宽到单瓶2升、液体和电子产品留在包里，但没有时间表；回程和转机仍按当地机场规则"
+ ],
+ "body": [
+  "据Avinor 12月11日通过NTB发布的新闻稿，Oslo lufthavn正在更换安检设备。原因是现有安检通道快到使用年限，国际安保要求也需要更先进的技术。工程2026年初开始，在机场正常运营的情况下分阶段进行，计划2028年内整套新安检全部完成。Avinor说，目前只有Oslo lufthavn决定更换安检技术。",
+  "旅客会看到什么：施工围挡会遮住出发大厅更大的面积，开放哪些通道、怎么排队走动也可能变化。2027年期间会有越来越多新技术通道启用，施工期间新旧设备会长期并行。但Avinor也说明，现在新通道数量有限、只是间歇运行，旅客暂时不要指望遇到新设备。",
+  "最重要的一点：打包规则没有变。液体仍然每瓶不超过100毫升，全部放进一个容量不超过1升、可重复密封的透明袋；笔记本电脑等电子产品仍要从包里拿出来，除非安检人员另有说明。",
+  "Oslo lufthavn航站楼总监Dorothy Billett在新闻稿中提醒，不管遇到哪种设备，在旧设备全部更换、规则变化正式公布之前，大家都要按现行规定打包。她还提到，将来在Oslo也许可以带大瓶洗发水和防晒霜，但回程或转机的机场不一定允许，所以在家打包时要查清楚沿途每个机场的规定。",
+  "同一天Avinor还公布了11月客流：旗下机场共接待旅客416万人次，比去年同期增长2.8%，其中国内增长3.6%、国际增长1.6%；Oslo lufthavn约203万人次，增长1.4%。商业航班起降49,092架次，减少1%。1到11月累计旅客4,999万人次，增长1.7%。",
+  "圣诞前后机场通常人多，建议提前到达、按航空公司建议的时间办理值机，包好的礼物不要放手提行李，以免安检时要拆开检查。具体安检安排以Avinor和机场现场通知为准。"
+ ],
+ "sources": [
+  [
+   "Avinor（NTB Kommunikasjon）：Ny sikkerhetskontroll tar form på Oslo lufthavn",
+   "https://kommunikasjon.ntb.no/pressemelding/19172785/ny-sikkerhetskontroll-tar-form-pa-oslo-lufthavn?publisherId=17421123"
+  ],
+  [
+   "Avinor（NTB Kommunikasjon）：Tre prosent fleire reisande, men færre fly i november",
+   "https://kommunikasjon.ntb.no/pressemelding/19171446/tre-prosent-fleire-reisande-men-faerre-fly-i-november?publisherId=17421123"
+  ]
+ ]
+},
+{
+ "slug": "statnett-north-sea-link-export-capacity-cut-1100-mw",
+ "cat": "jingji",
+ "date": "2026-12-13",
+ "title": "挪威到英国的电缆今天起少送电：Statnett把North Sea Link出口能力从1,400 MW降到1,100 MW",
+ "lead": "国家电网公司Statnett宣布，从12月13日（周日）这个运行日起，挪威经North Sea Link向英国出口电力的最大能力降到1,100 MW，比设计能力1,400 MW少约五分之一，每月重新评估。",
+ "points": [
+  "生效时间：12月13日运行日起，每月评估一次（Statnett 12月11日公布）",
+  "原因：今年秋天英国一侧多次限制，使挪威向英国的可用容量大于英国向挪威",
+  "Statnett说，许可条件要求进出口容量对称；英方系统运营商是NESO",
+  "这条海底电缆连接Rogaland的Suldal和英国Newcastle一带，2021年投入使用"
+ ],
+ "body": [
+  "据Statnett 12月11日在官网发布的消息，从12月13日运行日开始，North Sea Link从挪威向英国方向的最大出口容量限制为1,100 MW，低于电缆1,400 MW的技术容量。Statnett说，这个限制会每月重新评估。",
+  "原因是“对称”。Statnett解释，今年秋天英国一侧出现了多次限制，结果挪威送往英国的可用容量比英国送往挪威的多。按照这条电缆的许可条件，确定容量时要保证进出口两个方向对称；Statnett还提到能源部2023年对此作过说明。",
+  "Statnett负责系统运行和市场的执行副总裁Peer Østli表示，进出口容量必须以对称为基础，公司与英国系统运营商NESO保持着持续沟通。",
+  "这并不是第一次。2023年3月，Statnett也曾因为同样的原因把这条电缆的容量限制在1,100 MW。North Sea Link全长约720公里，连接Rogaland的Suldal和英格兰Newcastle附近，2021年10月正式投入运营。",
+  "对普通家庭有什么影响：出口能力减少本身不等于电价马上变化，南部电价受天气、水库、欧洲市场等很多因素影响。Statnett的消息没有说明对电价的影响，本站也不作预测。冬季用电高峰期，可以关注自己所在电价区（NO1–NO5）的现货价格和电力补贴（strømstøtte）。",
+  "以上安排以Statnett公布为准，本文不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Statnett：Reduces export capacity on the interconnector to Great Britain",
+   "https://www.statnett.no/en/for-stakeholders-in-the-power-industry/news-for-the-power-industry/Reduces-export-capacity-on-the-interconnector-to-Great-Britain/"
+  ],
+  [
+   "Offshore Energy：North Sea Link to reduce capacity（2023年报道）",
+   "https://www.offshore-energy.biz/in-pursuit-of-balanced-import-and-export-north-sea-link-to-reduce-capacity/"
+  ]
+ ]
+},
+{
  "slug": "week-51-norges-bank-rate-decision-ssb-outlook-preview",
  "cat": "jingji",
  "date": "2026-12-13",
