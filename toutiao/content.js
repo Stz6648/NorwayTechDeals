@@ -2,6 +2,124 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "ssb-forecast-rate-peak-four-cuts-2027-2028",
+ "cat": "jingji",
+ "date": "2026-12-14",
+ "title": "房价走势｜SSB最新经济预测：利率已见顶，2027–2028年预计降息四次到3.5%，房价未来几年每年涨3–4%",
+ "lead": "统计局SSB周一（12月14日）发布季度经济预测“Konjunkturtendensene”，认为目前4.50%的政策利率就是这一轮的最高点，但第一次降息要等到2027年秋天。",
+ "points": [
+  "政策利率：现为4.50%，SSB预计2027和2028年共降息四次，降到3.5%，第一次大约在2027年秋天",
+  "通胀：预计今年全年3.2%，到2028年逐步降到略高于2%",
+  "房价：预计未来几年每年上涨3–4%；住房投资在2023–2024年下降近20%，明年大致持平",
+  "失业率（AKU口径）：今年预计4.6%，2027年约4.5%，2029年降到4.3%"
+ ],
+ "body": [
+  "SSB周一上午公布了最新一期经济预测（Økonomiske analyser 5/2026），分析使用的资料截至12月10日。最受关注的结论是：SSB认为利率已经到顶。央行今年5月和9月两次加息后，政策利率目前是4.50%。",
+  "利率：SSB预计2027年和2028年一共降息四次，政策利率降到3.5%。不过SSB研究员Thomas von Brasch提醒，第一次降息预计要到2027年秋天，原因是通胀回到2%目标还需要时间。央行本周四（12月17日）将公布今年最后一次利率决定，具体以Norges Bank公布为准。",
+  "通胀和工资：SSB预计今年消费价格指数（KPI）全年上涨3.2%，之后逐步回落，到2028年略高于2%。11月KPI同比为3.3%，扣除税费和能源的核心通胀KPI-JAE为3.0%。今年工资增长预测从4.3%下调到4.1%，扣除物价后的实际工资增长约1%。2027–2029年家庭实际可支配收入平均每年增长略高于2%。",
+  "经济增长：SSB说，从2025年底到今年9月，挪威本土经济（Fastlands-Norge）几乎停止增长，预计明年开始回升，未来几年接近“略高于1.5%”的趋势增长。SSB研究员Roger Hammersland指出，高能源价格和高利率正在拖慢主要贸易伙伴的增长。",
+  "房价和住房：SSB预计未来几年房价每年上涨3–4%。新房建设方面，住房投资在2023–2024年下降了近20%，目前仍处于低位，预计明年大致持平。",
+  "就业：按劳动力调查（AKU），今年第三季度失业率为4.5%。SSB预计全年4.6%，2027年约4.5%，到2029年降到4.3%。",
+  "以上均为SSB的预测，实际走势可能不同。不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "SSB：Veksten i norsk økonomi vil ta seg opp（2026年12月14日）",
+   "https://www.ssb.no/nasjonalregnskap-og-konjunkturer/konjunkturer/statistikk/konjunkturtendensene/artikler/veksten-i-norsk-okonomi-vil-ta-seg-opp"
+  ],
+  [
+   "Dagsavisen（NTB）：SSB: Rentetoppen er nådd – spår fire kutt i 2027 og 2028",
+   "https://dagsavisen.no/nyheter/ssb-rentetoppen-er-nadd-spar-fire-kutt-i-2027-og-2028/10681665"
+  ]
+ ]
+},
+{
+ "slug": "forskningsradet-security-incident-crisis-team-december-2026",
+ "cat": "yaowen",
+ "date": "2026-12-14",
+ "title": "挪威研究理事会（Forskningsrådet）发生安全事件：已成立危机小组，新申请系统暂时关闭",
+ "lead": "Forskningsrådet周一下午说机构发生了一起“安全事件”，已经启动危机小组，并出于谨慎暂时关闭新的项目申请系统。",
+ "points": [
+  "Forskningsrådet周一（12月14日）下午通报发生安全事件，已成立危机小组",
+  "新的申请系统（søkersystemet）暂时关闭，何时恢复尚未公布",
+  "机构说情况目前还没有弄清楚，会陆续通报",
+  "事件原因、影响范围以及是否有数据外泄，目前都尚未确认"
+ ],
+ "body": [
+  "据NTB报道（Adresseavisen转载），挪威研究理事会Forskningsrådet周一下午通报，机构遭遇了一起安全事件，并已成立危机小组处理。消息最早由VG报道，Forskningsrådet顾问Vivill Vinsrygg向媒体证实了此事。",
+  "Forskningsrådet表示，出于谨慎，新的申请系统暂时关闭，直到另行通知。机构同时说，目前情况还没有弄清楚，之后会发布更多信息。",
+  "截至发稿，Forskningsrådet没有说明事件的原因和规模，也没有说明是否有个人信息或申请资料受到影响。这些都尚未确认，以官方后续公布为准。",
+  "Forskningsrådet负责分配挪威大量公共科研经费，大学、研究机构和企业的研究人员都通过它的系统提交项目申请。正在准备或已经提交申请的研究人员，可以留意Forskningsrådet官网的最新通知，了解截止日期等是否有调整。",
+  "近来挪威多次提醒加强网络安全，近期政府致信所有市和郡，要求马上提升网络安全防护。目前没有信息表明Forskningsrådet这次事件和其他事件有关。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Forskningsrådet utsatt for sikkerhetshendelse – har satt inn krisestab",
+   "https://adressa.no/nyheter/innenriks/i/AR3dvz/forskningsraadet-utsatt-for-sikkerhetshendelse-har-satt-inn-krisestab"
+  ]
+ ]
+},
+{
+ "slug": "ice-warning-more-og-romsdal-nordland-dec-14-15-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-14",
+ "title": "最新进展：Møre og Romsdal全郡结冰黄色预警到周二午夜，Nordland部分地区周二凌晨也要小心路滑",
+ "lead": "气象局（Meteorologisk institutt）为Møre og Romsdal全郡发布结冰黄色预警，时间从周一中午12点到周二午夜；Nordland部分地区周一夜间到周二也有结冰预警。",
+ "points": [
+  "Møre og Romsdal：黄色结冰预警覆盖全郡，周一（12月14日）12:00到周二（12月15日）24:00",
+  "Nordland部分地区：黄色结冰预警，周一夜间到周二，道路可能非常滑",
+  "Vestlandet南部（Haugalandet、Sunnhordland一带）周日的结冰风险在周一上午沿海逐步减轻，内陆可能持续更久",
+  "开车和步行都要多留时间，出发前看Statens vegvesen路况和yr.no预警"
+ ],
+ "body": [
+  "我们周日报道过，周日下雪后转暖下雨，周一周二多地路面可能结冰。周一的新情况是：气象局已经给Møre og Romsdal和Nordland部分地区发出了具体的黄色结冰预警。",
+  "Møre og Romsdal：据Sunnmørsposten报道，气象局针对全郡发布了结冰黄色预警，有效时间从周一中午12点到周二午夜。原因是天气转暖，气象局提醒路面局部可能覆盖湿冰，有路滑危险。",
+  "Nordland：据Saltenposten周一报道，气象局为Nordland部分地区发布了结冰黄色预警，时间是周一夜间到周二，路面可能变得非常滑。报道没有列出具体的市。",
+  "Vestlandet南部：周日气象局还更新了Vestlandet南部（Stad以南）的结冰预警，Haugesund、Karmøy、Bømlo等地首当其冲。据当地媒体，沿海风险在周一上午逐步减轻，Haugalandet内陆、Sunnhordland、Ryfylke和Hardanger可能持续到周一更晚，E134经Røldal和Haukelifjell一段也要注意。",
+  "出行建议：周二早上出门的人，开车要换好冬季轮胎、放慢车速、拉大车距；走路可以穿防滑鞋套（brodder），公交车也可能晚点。预警的具体范围和时间会更新，以yr.no和气象局公布为准，路况看Statens vegvesen的Vegvesen trafikk。"
+ ],
+ "sources": [
+  [
+   "Sunnmørsposten：Sender ut gult farevarsel for Møre og Romsdal",
+   "https://www.smp.no/nyheter/n/j3BV1b/sender-ut-gult-farevarsel-for-moere-og-romsdal"
+  ],
+  [
+   "Saltenposten：Varsler hålkeføre – kan bli krevende på veiene",
+   "https://www.saltenposten.no/nyheter/varsler-halkefore-kan-bli-krevende-pa-veiene/549329"
+  ],
+  [
+   "Radio Haugaland：Nytt farevarsel – advarer mot svært glatte veier",
+   "https://radioh.no/nytt-farevarsel-advarer-mot-svaert-glatte-veier/"
+  ]
+ ]
+},
+{
+ "slug": "norway-cerf-1-8-billion-four-years-december-2026",
+ "cat": "yaowen",
+ "date": "2026-12-14",
+ "title": "挪威未来四年向联合国中央应急基金CERF捐1.8 mrd. kr：每年450 mill. kr",
+ "lead": "发展大臣Åsmund Aukrust（工党）周一宣布，挪威将继续支持联合国中央应急基金（CERF），未来四年共出资1.8 mrd. kr。",
+ "points": [
+  "总额1.8 mrd. kr，分四年拨付，每年450 mill. kr",
+  "CERF用于紧急提供食物、清洁水、医疗、住所和保护",
+  "挪威自2005年基金成立以来一直是最大的出资国之一",
+  "今年10月CERF为12个资金不足的危机拨款约1.5 mrd. kr，包括苏丹、阿富汗、也门和南苏丹"
+ ],
+ "body": [
+  "据NTB报道（Investornytt转载），挪威周一宣布继续支持联合国中央应急基金（Central Emergency Response Fund，CERF），未来四年共出资1.8 mrd. kr，也就是每年450 mill. kr。",
+  "发展大臣Åsmund Aukrust表示，人道需求非常大，而国际资金却在减少。",
+  "CERF成立于2005年，资金用于在自然灾害、冲突等紧急情况下提供食物、清洁饮用水、医疗、临时住所和保护。挪威从基金成立起就是最大的出资国之一。",
+  "据报道，今年10月CERF为12个资金严重不足的人道危机拨款约1.5 mrd. kr，其中包括苏丹、阿富汗、也门和南苏丹。",
+  "这是挪威近期又一笔人道援助：此前挪威还宣布再拨25 mill. kr，用于苏丹饥荒的紧急援助。具体拨款安排以政府公布为准。"
+ ],
+ "sources": [
+  [
+   "Investornytt（NTB）：Norge gir 1,8 milliarder kroner til FNs nødhjelpsfond",
+   "https://www.investornytt.no/artikkel/norge-gir-1-8-milliarder-kroner-til-fns-nodhjelpsfond"
+  ]
+ ]
+},
+{
  "slug": "christmas-fire-safety-warning-aas-hansen-2026",
  "cat": "shenghuo",
  "date": "2026-12-14",
