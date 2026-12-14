@@ -2,6 +2,129 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "kondomeriet-data-breach-customer-data-december-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-14",
+ "title": "网店Kondomeriet发生数据入侵：部分客户个人信息被外人访问，公司称银行卡信息未受影响",
+ "lead": "总部在Horten的连锁店Kondomeriet周一晚（12月14日）发布新闻稿说，外人曾进入其客户数据库，部分客户的个人信息被访问。公司将直接发邮件通知受影响的客户，并提醒大家小心借此行骗的邮件和短信。",
+ "points": [
+  "12月9日有人联系客服，声称能进入客户数据库；公司随即暂时关闭网店并请外部安全专家调查",
+  "调查确认部分客户的个人信息被未经授权的人访问；公司说银行卡和其他支付信息没有受影响，实体店系统也没有受影响",
+  "漏洞已经堵上，网店已重新开放，事件已报告相关部门；受影响客户会收到邮件通知",
+  "公司提醒：如有人以公开信息相威胁要钱，不要回复、不要付款，保留信息并报警"
+ ],
+ "body": [
+  "据Kondomeriet通过NTB发布的新闻稿，事情始于12月9日：当天有人联系公司客服，声称自己能够访问客户数据库。公司说，出于谨慎，他们先把网店暂时下线，并请来外部安全专家调查。",
+  "调查结果显示，确实有未经授权的人访问了部分客户的个人信息。公司表示，这一访问通道现已关闭，也加装了更多安全措施，网店在专家确认系统安全后已重新开放，事件也已报告给相关主管部门。新闻稿没有公布受影响的客户人数，也没有具体说明哪些信息类型被访问，以公司后续通知为准。",
+  "按公司说法，银行卡信息和其他支付信息没有受影响，各地实体店使用的系统也没有受影响。所有受影响的客户都会直接收到电子邮件通知。公司新闻主管Maria K. Ebbestad在新闻稿中为外人获得客户信息一事致歉。",
+  "对读者最实际的是防骗：数据泄露之后，常常会出现冒充该公司、借“订单”名义发来的钓鱼邮件或短信。Kondomeriet提醒，不要点击可疑邮件或短信里提到公司或订单的链接，也不要打开附件，有疑问请自己输入网址进入官网。公司还说，他们从不通过邮件或短信索要密码或银行卡号。",
+  "如果有人联系你、要求付钱或威胁要公开信息，公司建议：不要回复，也不要付款，保留这条信息，向警方报案，同时告知公司客服。相关说明可在 kondomeriet.no/info 查看，客服邮箱为 kundeservice@kondomeriet.no。",
+  "如果你曾在该网店购物，近期可以多留意邮箱，并考虑更换在多个网站重复使用的密码。具体影响范围以公司和主管部门后续公布为准。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon / Kondomeriet：Kondomeriet utsatt for datainnbrudd（2026年12月14日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19176120/kondomeriet-utsatt-for-datainnbrudd?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "store-g20-miami-arrived-ukraine-ceasefire-december-14-2026",
+ "cat": "yaowen",
+ "date": "2026-12-14",
+ "title": "最新进展：Støre已抵达Miami出席G20峰会，表示要替乌克兰发声，敦促美国对俄罗斯加大压力",
+ "lead": "二十国集团（G20）峰会12月14日至15日在美国佛罗里达州Doral举行。挪威首相Jonas Gahr Støre已经抵达，据挪威媒体报道，他此行的重点之一是乌克兰停火问题。",
+ "points": [
+  "挪威不是G20成员，今年是连续第三年受邀参加峰会；主办国是美国",
+  "据TV 2报道，Støre计划会见新加坡总理黄循财和欧洲理事会主席António Costa，并可能与美方乌克兰谈判代表Witkoff、Kushner交谈",
+  "Støre认为圣诞期间的短暂停火是开始但不够，美国应对俄罗斯施加更大压力",
+  "据TV 2援引俄罗斯外交部的说法，Støre已与俄外长Lavrov见面；挪威方面的详细说法本站尚未核实"
+ ],
+ "body": [
+  "挪威头条此前报道过首相本周的行程。新在哪里：Støre已于周一（12月14日）抵达Miami，峰会在Trump National Doral举行，会期两天。",
+  "据首相办公室周一发布的说明，挪威不是G20成员，这是挪威连续第三年作为受邀国参加峰会（2024年巴西、2025年南非、2026年美国）。峰会议题包括经济增长、能源与创新，以及乌克兰战争、中东局势和人工智能发展的管控。Støre与芬兰总统Stubb此前发起加强AI管控的国际倡议，首相办公室说已有约40位领导人表示支持。Støre在说明中表示，世界越来越两极化，更需要国际合作，并说挪威会继续做稳定的油气供应国。",
+  "据TV 2报道（经新闻聚合网站转述），Støre计划在峰会期间与新加坡总理黄循财和欧洲理事会主席António Costa正式会谈，还可能与美国负责乌克兰问题的谈判代表Steve Witkoff和Jared Kushner交谈，请他们推动持久停火。他还表示，如果中国国家主席和俄罗斯外长在场，也希望能交谈几句，目标是建立能坐到谈判桌前所需的最起码的信任。",
+  "关于乌克兰，Støre说圣诞期间的短期停火是一个开始，但只有几天，并不够；他认为俄罗斯至今拒绝了其他停火提议，美国需要对俄方施加更大压力。对于乌克兰方面有关美方交付挪威Nasams防空系统受阻的说法，Støre表示他没有依据这样说，美方确认交付仍在继续。",
+  "周一晚间，TV 2和NRK的新闻标题称，据俄罗斯外交部说法，Støre已在Miami与俄外长Lavrov见面。本站未能打开相关报道全文，会面的内容和挪威政府的说法尚未确认，以官方公布为准。",
+  "按照首相办公室此前公布的行程，Støre周四上午将在国内举行半年总结记者会。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Norway to participate in G20 Summit in the US（2026年12月14日）",
+   "https://www.regjeringen.no/en/whats-new/norway-to-participate-in-g20-summit-in-the-us/id3197007/"
+  ],
+  [
+   "Headtopics（转述TV 2）：Støre skal møte USAs Ukraina-forhandlere i Miami",
+   "https://no.headtopics.com/news/st-re-skal-m-te-usas-ukraina-forhandlere-i-miami-90734208"
+  ],
+  [
+   "TV 2：Russisk UD: Støre har hatt møte med Lavrov i Miami",
+   "https://www.tv2.no/direkte/jpybz/siste-nytt/6b201bde171076f1ae9ed92b/russisk-ud-store-har-hatt-mote-med-lavrov-i-miami"
+  ]
+ ]
+},
+{
+ "slug": "alesund-e136-sjogata-new-traffic-pattern-dec-17-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-14",
+ "title": "Ålesund市中心周四晚起改道：E136 Sjøgata交通改走海边临时路，Posthuskrysset红绿灯关闭、Kiperviktorget公交站停用",
+ "lead": "Statens vegvesen周一下午宣布，从12月17日（周四）21:00起，Ålesund市中心E136 Sjøgata的车流将改走填海新建的临时道路，市中心的行车、公交和步行路线都会有变化。",
+ "points": [
+  "时间：12月17日（周四）21:00起，具体以Statens vegvesen通知为准",
+  "原因：秋季检查发现Sjøgata下面的混凝土结构损坏比上次检查严重得多，必须尽快减轻荷载",
+  "车流避开Posthuskrysset路口，经市政厅旁新建环岛接Keiser Wilhelms gate；该路口红绿灯关闭",
+  "E136的Kiperviktorget公交站停用，Posthuskrysset的人行横道也不能再用"
+ ],
+ "body": [
+  "据Statens vegvesen周一（12月14日）下午发布的新闻稿，Ålesund市中心E136 Sjøgata下方的混凝土结构在今年秋季检查中被发现比上一次检查时损坏严重得多，因此需要尽快把车流从这段路上移开。临时道路从11月16日开工，建在海边的填海地上，填料来自Lerstadtunnelen工程挖出的石料，路边还修了靠海的人行道。",
+  "从12月17日（周四）21:00起，车流将改走这条临时路。由于受损结构延伸到Posthuskrysset路口，车辆将不再经过这个路口，而是通过Ålesund rådhus（市政厅）旁新建的环岛接入Keiser Wilhelms gate。",
+  "Posthuskrysset的红绿灯会关闭，开车的人要留意路标、让行规则和一般交通规则。公交方面，E136上的Kiperviktorget车站停用，市内公交改走Rådstugata，再向西开往gateterminal（街道公交总站）。",
+  "步行的人也要注意：E136在Posthuskrysset的人行横道不能再使用。要去快船码头或Terminalen byscene的行人，应走市政厅南侧的地下通道。",
+  "项目负责人Ole Kristian Birkeland在新闻稿中说，他们承诺过圣诞节前把路修好，现在做到了。Statens vegvesen预计交通总体上会和以前差不多顺畅，但头几天请多留些时间，可在vegvesen.no/trafikk或“Vegvesen trafikk”App查看实时路况。",
+  "另外提醒：Stavanger北边E39 Byfjordtunnelen今晚和明晚（19:00至次日06:00）都要跟引导车通行，本站此前已报道。以上安排均以Statens vegvesen公布为准。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon / Statens vegvesen：Nytt køyremønster i Ålesund sentrum frå kvelden 17. desember（2026年12月14日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19175940/nytt-koyremonster-i-alesund-sentrum-fra-kvelden-17-desember?lang=no"
+  ],
+  [
+   "NTB Kommunikasjon / Statens vegvesen：Nattarbeid med ledebil i Byfjordtunnelen（2026年12月11日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19173268/utvidet-nattestenging-i-byfjordtunnelen?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "government-hate-speech-strategy-dementia-plan-week-51",
+ "cat": "yaowen",
+ "date": "2026-12-14",
+ "title": "政府本周两项新计划：明天开会征集反仇恨言论策略意见，2027年推出；周四公布面向2035年的新失智症计划",
+ "lead": "政府周一发布两则通知：文化和平等部将制定新的反仇恨言论策略，周二（12月15日）在Oslo召开意见征集会；卫生和护理部则将在周四（12月17日）公布新的失智症计划（demensplan）。",
+ "points": [
+  "反仇恨言论策略：由文化和平等大臣Lubna Jaffery负责，计划2027年推出",
+  "意见征集会：12月15日10:00–12:30，在Oslo的Marmorhallen举行，有社会研究所（ISF）研究人员发言",
+  "新失智症计划：12月17日11:00在Oslo发布，目标期限到2035年",
+  "两份通知都没有公布具体措施或预算，内容以正式发布为准"
+ ],
+ "body": [
+  "文化和平等部周一发布新闻稿说，仇恨、威胁和骚扰对个人和社会都有很大影响，政府将制定一份新的反仇恨言论策略（strategi mot hatytringar），计划在2027年提出。",
+  "为此，该部将在周二（12月15日）10:00至12:30，在Oslo的Marmorhallen（Kongens gate 20）召开意见征集会。按公布的议程，文化和平等大臣Lubna Jaffery将发表讲话，社会研究所（Institutt for samfunnsforskning）的研究人员Marjan Nadim和Audun Fladmoe将介绍研究结果，之后还有小组讨论。通知没有公布策略会包含哪些具体措施或预算。",
+  "对在挪威生活的华人来说，网络上和日常生活中遇到的辱骂、威胁或骚扰，如涉及违法内容，可以向警方报案；新的策略会如何落实，要等政府2027年正式提出后才清楚。",
+  "另一则通知来自卫生和护理部：政府将在周四（12月17日）11:00于Oslo的Nasjonalforeningen for folkehelse发布新的失智症计划，为到2035年的失智症护理定方向，目标是让失智症患者及其家属有良好的生活质量和社会参与。通知里没有具体指标或经费数字。",
+  "挪威头条会在计划正式公布后再做介绍。以上时间安排以政府公布为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Korleis skal vi motvirke hets og hat i Noreg?（2026年12月14日）",
+   "https://www.regjeringen.no/no/aktuelt/korleis-skal-vi-motvirke-hets-og-hat-i-noreg/id3197045/"
+  ],
+  [
+   "regjeringen.no：Regjeringen legger frem ny demensplan（2026年12月14日）",
+   "https://www.regjeringen.no/no/aktuelt/regjeringen-legger-frem-ny-demensplan/id3197044/"
+  ]
+ ]
+},
+{
  "slug": "ssb-forecast-rate-peak-four-cuts-2027-2028",
  "cat": "jingji",
  "date": "2026-12-14",
