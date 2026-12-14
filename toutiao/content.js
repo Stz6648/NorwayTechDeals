@@ -2,6 +2,197 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "christmas-fire-safety-warning-aas-hansen-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-14",
+ "title": "圣诞防火提醒：司法和应急大臣提醒网购电器和装饰“很多不安全”，元旦是一年中住宅火灾最多的一天",
+ "lead": "司法和应急大臣Astri Aas-Hansen（工党）在圣诞前提醒大家注意家中用火用电安全。据应急管理局DSB统计，12月和1月通常是住宅火灾最多的月份。",
+ "points": [
+  "据DSB数据，1月1日平均每天约12起住宅火灾，其余日子平均约5起",
+  "建议用LED蜡烛；苔藓、松针、松果等易燃装饰远离明火，可换成石头、玻璃或陶瓷装饰",
+  "电器礼物要在正规商家买，认准CE标志和配套的合格充电器",
+  "烟花：购买年龄18岁；棒式火箭（pinneraketter）和kinaputter在挪威禁止；从国外带烟花入境违法"
+ ],
+ "body": [
+  "据NTB报道（Adresseavisen等转载），司法和应急大臣Astri Aas-Hansen本周一在圣诞前发出提醒：网上看到的很多商品其实并不安全，买圣诞装饰和电器礼物时要多留心。",
+  "数据：司法和应急部引用应急管理局（DSB）的统计说，12月和1月通常是一年里住宅火灾最多的两个月。1月1日最突出，平均一天约12起，而一年中其他日子平均约5起。跨年夜放烟花、点蜡烛多，是火灾集中的主要原因之一。",
+  "蜡烛和装饰：建议尽量用LED蜡烛代替明火。圣诞花环、桌饰里常用的苔藓、松针、松果都很容易烧着，要远离蜡烛；也可以换成石头、玻璃或陶瓷等不易燃的装饰。点着蜡烛时不要离开房间。",
+  "电器礼物：耳机、充电宝、电动玩具等送礼电器，要从正规商家购买，看清是否有CE标志，并使用配套的合格充电器。网上来路不明的便宜货，质量和安全很难保证。",
+  "烟花：据挪威防火协会（Brannvernforeningen），在挪威买烟花必须年满18岁；棒式火箭（pinneraketter）和kinaputter（一种小型爆竹）是禁止的；从国外把烟花带进挪威也是违法的。卖烟花的商家要有当地消防部门的许可，买的时候认准正规销售点。",
+  "提醒：家里要有能用的烟雾报警器，圣诞前可以按一下测试键、换电池，并确认灭火器或灭火毯放在容易拿到的地方。发生火灾请拨打110。具体规定以DSB和当地消防部门公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Aas-Hansen med juleadvarsel",
+   "https://www.adressa.no/nyheter/innenriks/i/53nJ4W/aas-hansen-med-juleadvarsel-mye-av-det-du-ser-er-ikke-trygt"
+  ]
+ ]
+},
+{
+ "slug": "lofoten-overnight-tourist-fee-approved-december-2026",
+ "cat": "yaowen",
+ "date": "2026-12-14",
+ "title": "Lofoten六个市都获批征收“过夜费”：政府批准Vestvågøy、Flakstad、Moskenes、Værøy和Røst的方案",
+ "lead": "贸易和工业部12月10日宣布，批准Lofoten五个市征收游客过夜费（overnattingsavgift）的方案。加上今年秋天已获批的Vågan，Lofoten全部六个市都可以向过夜游客收费。",
+ "points": [
+  "本次获批：Vestvågøy、Flakstad、Moskenes、Værøy、Røst；Vågan今年秋天已获批",
+  "此前获批的还有Tromsø、Stranda、Lyngen和Vega",
+  "法律依据是2025年6月议会通过的《访客贡献法》（besøksbidragsloven），2026年7月1日生效",
+  "各市的本地规定要等部里批准方案后才能生效；收费标准以各市公布为准"
+ ],
+ "body": [
+  "原消息：挪威贸易和工业部（Nærings- og fiskeridepartementet）12月10日通过NTB发布新闻稿，宣布批准Lofoten地区Vestvågøy、Flakstad、Moskenes、Værøy和Røst五个市的过夜费方案。Vågan市的方案今年秋天已经获批，因此Lofoten六个市现在都获得了批准。",
+  "什么是过夜费：议会在2025年6月通过了《访客贡献法》（besøksbidragsloven），法律和关于过夜费的配套规定从2026年7月1日起生效。旅游压力大的市可以向在当地酒店、营地等住宿的游客收取一笔费用，用于维护公共设施、厕所、停车场和步道等。各市要先向部里提交方案，获批后本地规定才能生效。",
+  "已获批的地方：除了Lofoten六个市，此前获批的还有Tromsø、Stranda、Lyngen和Vega。贸易和工业大臣Cecilie Myrseth在新闻稿中说，Lofoten要成为宜居也宜游的地方。",
+  "收多少钱：这份新闻稿没有写具体收费标准和开始收费的日期，以各市公布为准。去Lofoten或Tromsø旅游、订住宿时，可以留意房价里是否多了这项费用。",
+  "相关：政府12月4日还确定，各市从2027年1月1日起可以征收邮轮费，每名乘客每24小时50 kr（本站12月已报道）。对在旅游、酒店和餐饮行业工作的读者来说，这两项收费都值得关注。"
+ ],
+ "sources": [
+  [
+   "贸易和工业部（NTB新闻稿）：Lofotkommunene får innføre overnattingsavgift",
+   "https://kommunikasjon.ntb.no/pressemelding/19171860/lofotkommunene-far-innfore-overnattingsavgift?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "guide-residence-card-lost-expired-replace",
+ "cat": "yimin",
+ "date": "2026-12-14",
+ "title": "移民规则｜居留卡丢了、坏了或快到期怎么办：网上登记再去警察局拍照，补办费300 kr，至少3周寄到",
+ "lead": "居留卡（oppholdskort）是在挪威有居留许可的证明，出国旅行回来都要用。下面根据UDI官网当前页面，整理居留卡丢失、损坏、到期或信息有误时怎么补办。",
+ "points": [
+  "需要换新卡：丢失、被盗、损坏、信息有误（如姓名或国籍写错）；永居卡快到期或已到期",
+  "费用300 kr：卡过期、丢失被盗损坏、改名或信息变更都收300 kr；永居卡在有效期内换新免费；收到的卡本身有问题也免费",
+  "流程：在UDI网上登记申请、预约警察局，到场拍新照片；卡在约见后至少3周邮寄到家",
+  "永居卡每次有效2年，建议到期前3个月就订新卡；警察局预约可能要等很久"
+ ],
+ "body": [
+  "什么是居留卡：居留卡是一张信用卡大小的塑料卡，上面有照片、签名和指纹信息，证明持卡人在挪威有居留许可。非欧盟/欧洲经济区公民住在挪威都必须有居留卡。卡的有效期和居留许可一样长；永居（permanent oppholdstillatelse）的卡每次有效2年，欧盟/欧洲经济区家属的永久居留权（varig oppholdsrett）卡有效10年。",
+  "什么情况要换卡：卡丢了、被偷了或损坏了；卡上信息有误（如姓名、国籍）；持永居或永久居留权，卡快到期或已经到期。注意：如果是有期限的居留许可快到期，要做的是申请续签居留许可，而不是只订新卡。护照上还贴着旧式居留贴纸、贴纸过期的，也不能再换贴纸，要改订居留卡。",
+  "费用：据UDI收费页面，以下情况都收300 kr：卡过期、丢失被盗或损坏、改名或卡上信息变更、以前是护照贴纸第一次换卡。免费的情况：持永居或永久居留权、旧卡还在有效期内时换新卡；收到的卡本身损坏或有错误。另外，去警察局拍照时要交回旧卡，否则也要收300 kr。可以用Visa、Mastercard、Apple Pay或Google Pay付款。",
+  "怎么办理：条件是居留许可仍有效、人在挪威、没有在国外待太久；要准备DUF号（12位数，在旧卡或批准信上能找到）。先在UDI网站登记申请，然后预约警察局（或服务中心），到场时拍新照片。UDI提醒，预约的等待时间可能很长，最好在居留许可到期前至少三个月就登记并预约；永居卡建议在到期前3个月订新卡。",
+  "多久拿到：卡在警察局约见后至少3周通过邮寄送到。信箱上一定要写着自己的名字，否则邮局不会投递。迟迟收不到卡，联系当初办理的警察局。",
+  "在国外丢了卡：UDI页面说，如果在国外丢了居留卡，需要申请入境签证（D签证）才能回挪威，可以联系最近的挪威使馆或领事馆。所以出国前要检查卡的有效期，旅行时卡和护照都要带上。持有效居留卡，可以在申根区内任意180天里最多停留90天（卡上另有说明的除外）。",
+  "孩子满18岁：UDI提醒，满18岁后要自己负责保持有效的居留许可，记得查看卡上的“gyldig til”（有效期至）日期和许可类型。以上内容根据UDI官网当前页面整理，个人情况以UDI官网为准。"
+ ],
+ "sources": [
+  [
+   "UDI：Ordering a new residence card（补办居留卡）",
+   "https://www.udi.no/en/want-to-renew/replace-your-residence-card-or-the-sticker-in-your-passport-/"
+  ],
+  [
+   "UDI：Fees（申请费一览，含居留卡费用）",
+   "https://www.udi.no/en/word-definitions/fees/"
+  ],
+  [
+   "UDI：Residence cards（居留卡说明）",
+   "https://www.udi.no/en/word-definitions/-residence-cards/"
+  ]
+ ]
+},
+{
+ "slug": "rent-growth-november-2026-utleiemegleren-bergen-ostfold",
+ "cat": "jingji",
+ "date": "2026-12-14",
+ "title": "租金解读｜11月租金同比：Bergen涨7.5%最多，Oslo涨5.5%，Østfold涨5.3%追上大城市，Trondheim只涨2.9%",
+ "lead": "租房中介Utleiemegleren12月3日公布11月租金统计：它统计的所有地区租金都比去年同期上涨，Bergen涨幅最大，Østfold的涨幅已经接近Oslo。",
+ "points": [
+  "11月租金同比：Bergen 7.5%、Oslo 5.5%、Nedre Romerike 5.4%、Østfold 5.3%、Asker og Bærum 5.2%",
+  "涨得较慢：Trondheim 2.9%、Øvre Romerike 3.1%、Stavanger 3.8%、Drammen 4.3%",
+  "Østfold去年11月同比只涨3.8%，今年升到5.3%；Oslo从去年的5.7%略降到5.5%",
+  "数据只来自Utleiemegleren自己管理的出租房，不代表全国全部租房市场"
+ ],
+ "body": [
+  "原数据：租房中介Utleiemegleren每月通过NTB发布旗下出租房源的租金变化。12月3日公布的11月数据显示，它统计的所有地区租金都比去年11月上涨。这是近期已公布数据的解读，本站此前没有写过这份统计。",
+  "各地涨幅（和去年11月相比，所有房型）：Bergen 7.5%，Oslo 5.5%，Nedre Romerike 5.4%，Østfold 5.3%，Asker og Bærum 5.2%，Vestfold 4.6%，Follo 4.6%，Drammen 4.3%，Stavanger 3.8%，Øvre Romerike 3.1%，Trondheim 2.9%。",
+  "Østfold追上来：Østfold的租金涨幅从去年11月的3.8%升到5.3%，几乎和Oslo（5.5%）一样。Utleiemegleren Østfold负责人Helge Hanch-Hansen说，他们看到有更多人从Oslo地区搬过来。新闻稿提到，在Østfold，两居室公寓的月租大约在15,000 kr或更低，Fredrikstad、Sarpsborg和Moss的出租需求都在增加。",
+  "和10月比：Utleiemegleren 11月初公布的10月数据中，Oslo和Bergen的同比涨幅也分别是5.5%和7.5%，Trondheim是2.4%，11月升到2.9%；当时全国同比涨幅为5.1%。也就是说，大城市租金仍在稳步上涨，只是速度没有再加快。",
+  "怎么看这份数据：这些数字只来自Utleiemegleren自己经手的出租房，新闻稿没有说明具体样本量和计算方法，也没有给出各地的平均租金金额，所以只能看作一个参考。更全面的官方数据可以看SSB每年发布的租房市场调查（leiemarkedsundersøkelsen）。",
+  "对租房读者的提醒：按挪威租房法，已有租约的房租一般每年最多按消费价格指数（KPI）调整一次，房东要提前至少一个月书面通知；新签约时价格由双方约定。续租或找房时，可以先比较同一地区的挂牌价。以上为数据解读，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Utleiemegleren（NTB新闻稿）：Østfold utfordrer storbyene på leieprisvekst – her er prisstatistikken for november",
+   "https://kommunikasjon.ntb.no/pressemelding/19162125/ostfold-utfordrer-storbyene-pa-leieprisvekst-her-er-prisstatistikken-for-november?publisherId=89986"
+  ],
+  [
+   "Utleiemegleren（NTB新闻稿）：Leieprisveksten er nå på sitt laveste nivå hittil i år（10月数据）",
+   "https://kommunikasjon.ntb.no/pressemelding/19126477/leieprisveksten-er-na-pa-sitt-laveste-niva-hittil-i-ar?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "spillemidler-sport-1000-million-2027",
+ "cat": "yaowen",
+ "date": "2026-12-14",
+ "title": "政府给体育拨款10亿：Norsk Tipping盈余拨给体育联合会1,000 mill. kr，比去年多35 mill. kr",
+ "lead": "挪威体育联合会（NIF）12月11日说，政府从Norsk Tipping的盈余中给体育分配1,000 mill. kr，比去年多35 mill. kr。最终怎么分到各项目和俱乐部，由体育联合会董事会12月15日至16日决定。",
+ "points": [
+  "总额1,000 mill. kr，比去年增加35 mill. kr；NIF当初为2027年申请了1,056 mill. kr",
+  "钱分给体育联合会（含奥运备战机构Olympiatoppen）、12个地区体育协会、55个单项协会和各地体育俱乐部",
+  "体育联合会董事会12月15日至16日开会决定具体分配",
+  "这笔钱来自国营博彩公司Norsk Tipping的盈余（spillemidler）"
+ ],
+ "body": [
+  "原消息：挪威体育联合会（Norges idrettsforbund，NIF）12月11日通过NTB发布新闻稿，说政府已从Norsk Tipping的盈余中给体育分配了1,000 mill. kr，比去年多35 mill. kr。",
+  "什么是spillemidler：Norsk Tipping是国营博彩公司，它的盈余由政府分给体育、文化和公益组织，称为spillemidler。体育拿到的这部分，会继续分给NIF本身（包括负责奥运备战的Olympiatoppen）、12个地区体育协会（idrettskretser）、55个单项体育协会（særforbund），以及各地的体育俱乐部（idrettslag）。",
+  "比申请的少：NIF为2027年申请了1,056 mill. kr，要求完全补偿物价和工资上涨，并为四个重点领域多拿一些钱。实际拨款比申请少约56 mill. kr。体育联合会主席Zaineb Al-Samarai在新闻稿中感谢政府的拨款。",
+  "接下来：体育联合会董事会12月15日至16日开会，决定这笔钱的具体分配。",
+  "对读者的意义：孩子在挪威参加足球、游泳、滑雪等俱乐部的家庭，俱乐部的部分经费就来自这笔钱。不少俱乐部还会通过“装备补助”和低收费活动帮助家庭减轻负担，具体可以问孩子所在的俱乐部。"
+ ],
+ "sources": [
+  [
+   "挪威体育联合会（NTB新闻稿）：Regjeringens spillemiddeltildeling sikrer fortsatt god fart i norsk idrett",
+   "https://kommunikasjon.ntb.no/pressemelding/19173476/regjeringens-spillemiddeltildeling-sikrer-fortsatt-god-fart-i-norsk-idrett?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "guxue-lunyu",
+ "book": "论语",
+ "fanti": {
+  "name": "論語",
+  "hook": "學生記下的老師語錄，影響了兩千年",
+  "quotes": [
+   "學而時習之，不亦說乎？有朋自遠方來，不亦樂乎？人不知而不慍，不亦君子乎？",
+   "學而不思則罔，思而不學則殆。",
+   "知之為知之，不知為不知，是知也。",
+   "三人行，必有我師焉。擇其善者而從之，其不善者而改之。",
+   "己所不欲，勿施於人。"
+  ]
+ },
+ "cat": "guxue",
+ "date": "2026-12-14",
+ "title": "古书一页｜《论语》：学生记下的老师语录，影响了两千年",
+ "lead": "《论语》是孔子的学生和再传学生，把孔子和弟子们的言行一条条记下来、整理成的书，大多是几句话的短对话。一句话概括：一位老师怎样教人好好学习、好好做人、好好与人相处，以及怎样把一个国家治理好。",
+ "points": [
+  "据《汉书·艺文志》，孔子去世后由弟子和再传弟子把记录汇集编纂而成，一般认为成书于战国前期；具体出自哪几位弟子之手，历来说法不一",
+  "现存20篇，每篇取开头两三个字作篇名（如《学而》《为政》）；全书一万多字，常见统计约一万二千七百字，各家算法略有出入",
+  "主要内容：学习方法、做人修身（“仁”和“礼”）、师生问答、为政之道；南宋朱熹把它列为“四书”之一",
+  "最有名的一句：学而时习之，不亦说乎"
+ ],
+ "body": [
+  "【浓缩成五句话】一、学习是一辈子的乐事：学了要时常温习、实践，还要边学边想。二、做人的核心是“仁”：爱别人，自己不想要的，不要强加给别人。三、要守“礼”：在家孝敬父母，在外守规矩、讲诚信。四、做君子：看重道义而不是只看利益，严格要求自己、宽以待人。五、治国靠德行：当官的先把自己做正，百姓自然跟从，比只靠刑罚管用。",
+  "【名句】学而时习之，不亦说乎？有朋自远方来，不亦乐乎？人不知而不愠，不亦君子乎？——学了以后按时温习、练习，不是很愉快吗？有志同道合的朋友从远方来，不是很快乐吗？别人不了解我，我也不生气，不也是君子的风度吗？（全书第一句，“说”同“悦”）",
+  "【名句】学而不思则罔，思而不学则殆。——只读书不动脑子，就会越学越糊涂；只空想不读书，就会想偏，很危险。",
+  "【名句】知之为知之，不知为不知，是知也。——知道就说知道，不知道就承认不知道，这才是真正的聪明。（孔子对学生子路说的话）",
+  "【名句】三人行，必有我师焉。择其善者而从之，其不善者而改之。——几个人一起走，里面一定有值得我学习的人。看到别人的优点就学，看到别人的缺点，就反省自己有没有、有就改。",
+  "【名句】己所不欲，勿施于人。——自己不愿意的事，不要强加给别人。（这句话在书里出现了两次，是孔子心目中做人的基本原则）",
+  "【书里的小故事】有一次，子路、曾皙、冉有、公西华四个学生陪孔子坐着，孔子让大家说说自己的志向。子路说要治理一个受困的国家，冉有和公西华说的是管理和礼仪方面的事。轮到正在弹瑟的曾皙，他说：暮春时节，穿上春装，和几个朋友带着孩子，到沂水边洗洗手脚，在舞雩台上吹吹风，一路唱着歌回家。孔子听了叹了口气说：“吾与点也”——我赞同曾点（曾皙）啊。这个故事让人看到，孔子不只是严肃的老师，也向往平和、快乐的生活。",
+  "【适合谁读、怎么读】适合所有想了解中国人思维方式的人，也很适合在海外的华人家庭和孩子一起读。全书都是短句，每天读一两章、聊一聊“这句话放到今天对不对”，比死记硬背有意思。初读可以挑《学而》《为政》《述而》《颜渊》几篇，再配一本白话注释本对照。"
+ ],
+ "sources": [
+  [
+   "维基百科：论语（成书、篇目、四书）",
+   "https://zh.wikipedia.org/wiki/%E8%AE%BA%E8%AF%AD"
+  ],
+  [
+   "中国哲学书电子化计划：《论语》原文",
+   "https://ctext.org/analects/zhs"
+  ]
+ ]
+},
+{
  "slug": "fake-police-kripos-sms-scam-fraud-statistics-december-2026",
  "cat": "shenghuo",
  "date": "2026-12-13",
