@@ -2,6 +2,92 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "e6-berkak-soknedal-opens-new-traffic-pattern-december-15-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-15",
+ "title": "Trøndelag新E6今天通车：Berkåk到Soknedal约15公里四车道，限速大部分110；开错方向千万别掉头",
+ "lead": "Nye Veier负责的E6 Berkåk–Vindåsliene路段12月15日（周二）通车，比原计划提前约十个月。从Oslo方向开车去Trondheim的人，经过Rennebu一带时行车路线有变化。",
+ "points": [
+  "新路约15公里，双向四车道、中间有隔离带，Berkåk和Soknedal之间没有出口",
+  "限速：开头约4公里90 km/h，之后110 km/h；总造价约2.3 mrd. kr，2024年春开工",
+  "北上去Soknedal及更北：在Berkåk市中心环岛右转上新E6；只去旧E6沿线地点则直行",
+  "Nye Veier提醒：上错路也不能掉头逆行，最近的合法掉头点在约15公里外的路口"
+ ],
+ "body": [
+  "据Nye Veier 12月7日和8日发布的新闻稿，Trøndelag南部的新E6 Berkåk–Vindåsliene路段在12月15日开放通车。当天上午11:00在新的Berkåk路口举行剪彩，中午在Rennebuhallen为当地居民办“蛋糕会”。",
+  "新路全长约15公里，从Berkåk到Soknedalen，是双向四车道、中间有隔离带的高标准公路。整段没有中途出口。限速方面，开头约4公里为90 km/h，之后主要是110 km/h。项目造价约2.3 mrd. kr，由Skanska Norge和Johs. J. Syltern组成的联合体承建，比原计划提前约十个月完工。新闻稿没有提到收费安排，是否收费以Nye Veier和公路部门公布为准。",
+  "通车后行车路线有变化。从南边（Oppdal、Oslo方向）北上的司机：如果要去Soknedal或更北的Trondheim，在Berkåk市中心环岛右转上新E6；如果只是去旧E6沿线的地点，在环岛直行，和以前一样。从北边南下、要去Soknedal和Berkåk之间旧路沿线地点的司机，要在Soknedal路口下E6，按指示牌先往Soknedal、再往Garli方向走。",
+  "Nye Veier项目经理Ole Gunnar Sølberg特别提醒：此前Kvithammar–Åsen路段通车时，有司机发现走错路后做出危险的选择。他说新E6上无论如何不要逆向掉头。上错路只能开到约15公里外的Berkåk或Soknedal路口再合法掉头。",
+  "对在Trondheim和Østlandet之间开车往返的读者来说，圣诞假期回家或出行时要留意新的路口和指示牌，最好提前在导航里更新地图。冬天路况多变，出发前可以用Statens vegvesen的路况服务查看实时信息，具体安排以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Nye Veier：Nytt kjøremønster: 15. desember åpner ny E6 mellom Soknedal og Berkåk",
+   "https://kommunikasjon.ntb.no/pressemelding/19168322/nytt-kjoremonster-15-desember-apner-ny-e6-mellom-soknedal-og-berkak?publisherId=14424980"
+  ],
+  [
+   "Nye Veier：Publikum og presse inviteres til veiåpning av E6 Berkåk-Vindåsliene",
+   "https://kommunikasjon.ntb.no/pressemelding/19170039/publikum-og-presse-inviteres-til-veiapning-av-e6-berkak-vindasliene?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "christmas-roads-hemsedalsfjellet-laerdalstunnelen-nappstraum-open-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-15",
+ "title": "最新进展：圣诞期间东西向开车更方便——Hemsedalsfjellet周三16:00起全天开放，Lærdalstunnelen 12月19日至1月3日不再夜间封闭",
+ "lead": "公路局（Statens vegvesen）今天下午宣布，因施工而经常封闭的rv. 52 Hemsedalsfjellet和E16 Lærdalstunnelen在圣诞期间放宽通行。新在哪里：本站此前报道的是封闭时间，今天公布的是圣诞开放的具体日期和时间。",
+ "points": [
+  "rv. 52 Hemsedalsfjellet：12月16日（周三）16:00起全天24小时开放；当天09:00–11:00和14:30–16:00仍封闭",
+  "E16 Lærdalstunnelen：12月19日（周六）06:00起全天开放，1月3日（周日）18:00起恢复每晚18:00–06:00封闭",
+  "rv. 5 Fodnestunnelen（Lærdal）12月17日起可自由通行；Lofoten的E10 Nappstraumtunnelen 12月18日06:00至1月3日23:00不用引导车",
+  "开放和封闭时间可能临时调整，出发前请查看官方路况，以Statens vegvesen公布为准"
+ ],
+ "body": [
+  "从Oslo一带开车去Bergen、Sogn和西海岸，最常走的两条路是rv. 52经Hemsedalsfjellet，以及E16经Lærdalstunnelen。今年秋冬这两条路都在施工，经常长时间封闭（本站12月初曾报道）。公路局12月15日下午发布新闻稿，标题就是问大家“圣诞回家吗”，公布了假期的放宽安排。",
+  "rv. 52 Hemsedalsfjellet：因为爆破施工，这段山路过去两个月每天封闭约13.5小时。公路局说，从12月16日（周三）16:00起，这条路将全天24小时开放，进入冬季运营；不过16日当天09:00–11:00和14:30–16:00仍有封闭。公路局表示1月没有计划新的长时间封闭。需要注意的是，Tuv和Venås之间整个冬天都是碎石路面，升级后的道路预计2027年秋完工。",
+  "E16 Lærdalstunnelen：这条长隧道11月16日起每周六晚封闭（18:00到次日06:00）。圣诞期间，12月19日（周六）06:00起全天开放，到2027年1月3日（周日）18:00再恢复夜间封闭。19日和1月3日交通管制切换时，可能要多等最多约15分钟。另外，Lærdal的rv. 5 Fodnestunnelen从12月17日起也可自由通行。",
+  "北部的Lofoten也有类似安排。据公路局12月4日的新闻稿，E10 Nappstraumtunnelen从12月18日（周五）06:00到1月3日（周日）23:00，双向全天通行，不需要跟随引导车；但因为路面、标线和照明还没达到完工标准，限速会降低。施工期间行人和骑自行车的人仍然不能进隧道。1月3日23:00起恢复夜间封闭和引导车通行。",
+  "公路局rv. 52项目负责人Pål-Steinar Karlsen提醒司机小心驾驶，并建议用“Vegvesen trafikk”应用查看实时路况。冬季山路可能因天气临时封闭或要求车队通行，出发前务必再确认一次，所有时间以Statens vegvesen官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen：Hjem til jul? Enklere å kjøre øst–vest i julen（2026-12-15）",
+   "https://kommunikasjon.ntb.no/pressemelding/19175807/hjem-til-jul-enklere-a-kjore-ost-vest-i-julen?publisherId=17847490"
+  ],
+  [
+   "Statens vegvesen：Juleåpen Nappstraumtunnel（2026-12-04）",
+   "https://kommunikasjon.ntb.no/pressemelding/19164598/juleapen-nappstraumtunnel?publisherId=17847490"
+  ]
+ ]
+},
+{
+ "slug": "word-of-the-year-2026-ro-spraakradet",
+ "cat": "shenghuo",
+ "date": "2026-12-15",
+ "title": "挪威2026年度词出炉：“ro!”当选，世界杯球迷的“划船”助威让这个词有了新意思",
+ "lead": "挪威语言委员会（Språkrådet）今天公布2026年度词：“ro!”（划船、划）。学挪威语的朋友可以顺便看看今年进入前十名的新词，了解挪威人今年都在聊什么。",
+ "points": [
+  "年度词由Språkrådet和NHH教授Gisle Andersen共同评选，标准是新近流行、有生命力、语言质量好、使用广泛",
+  "“ro!”本义是划船；2026年足球世界杯期间球迷的“heia-roing”助威动作让它有了比喻的新用法",
+  "前十名：ro!、boktober、KI-språk、maksing、kjipflasjon、skyggehotell、skuddtime、vikingestetikk、ploger、dieselbrøl",
+  "评选借助了Norce研究机构的数据工具，在报纸文本中找出今年的新词"
+ ],
+ "body": [
+  "据NTB 12月15日报道，Språkrådet把“ro!”选为2026年年度词。评选由Språkrådet和挪威经济学院（NHH）教授Gisle Andersen一起进行，标准包括：词要是近期流行的、有生命力、语言质量好，并且被广泛使用。",
+  "“ro”在挪威语里本来是“划船”的意思。今年夏天足球世界杯期间，挪威男足的官方球迷俱乐部Oljeberget带动了一种集体“划船”的助威方式，被叫做“heia-roing”，很快在全国流行开来。Språkrådet代理语言总监Nina Teigland认为，这个词今年在各个人群中被大量使用，而且有了新的比喻含义，起到了很强的凝聚作用。",
+  "进入前十的其他词也很有时代感。按NTB报道的排名依次是：boktober、KI-språk、maksing、kjipflasjon、skyggehotell、skuddtime、vikingestetikk、ploger和dieselbrøl。其中KI-språk和人工智能（KI）有关，kjipflasjon一听就和物价上涨有关。各词的具体解释可以看Språkrådet的官方说明。",
+  "此外还有一些候选词没能进前十，例如kakerlakkbevegelse、motspleis和vaier-gate。评选过程中还用到了Norce研究员Knut Hofland开发的数据工具，用来在报纸文本里搜出今年新出现的词。",
+  "对正在学挪威语的读者来说，年度词名单是了解当下挪威社会话题的一个小窗口：看到这些词时，不妨查一查它们背后的新闻和用法。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen/NTB：Ro! ble årets ord: – Lagt merke til i hele verden",
+   "https://www.dagsavisen.no/nyheter/ro-ble-arets-ord-lagt-merke-til-i-hele-verden/10683756"
+  ]
+ ]
+},
+{
  "slug": "part-time-extra-work-pay-expert-report-december-15-2026",
  "cat": "yaowen",
  "date": "2026-12-15",
