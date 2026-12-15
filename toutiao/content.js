@@ -2,6 +2,117 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "norgespris-2027-deadline-extended-january-20",
+ "cat": "shenghuo",
+ "date": "2026-12-15",
+ "title": "最新进展：明年Norgespris申请截止日放宽到1月20日，之前登记的都能从1月1日起算",
+ "lead": "能源部12月15日宣布，2027年国家固定电价Norgespris的“1月整月生效”申请期限，从原定的1月14日延长到1月20日。新在哪里：本站此前报道的截止日是1月14日，现在多给了六天。",
+ "points": [
+  "申请仍是2027年1月5日（周二）开放，所有人都要重新申请，包括现在的用户",
+  "1月20日前申请：Norgespris从1月1日起生效，到2027年底；之后申请从登记当天起算",
+  "电力在 minside.elhub.no 用电子身份（BankID等）申请；不方便上网的可联系电网公司",
+  "不申请的家庭继续享受原来的电费补贴（strømstønad）；具体条件以官方公布为准"
+ ],
+ "body": [
+  "挪威能源部（Energidepartementet）12月15日发布新闻稿，宣布把2027年Norgespris的申请期限放宽。按政府10月底的说法，想让Norgespris从1月1日开始生效，要在1月14日前申请；现在这个日期改成了1月20日。",
+  "新在哪里：本站11月底和12月初报道时写的是1月14日的期限，这次是新的变化。政府给出的理由是，要让不用数字服务的人和其他申请有困难的人，也能在1月份顺利办好。能源大臣Terje Aasland（工党）在新闻稿中确认，期限现在定为1月20日。",
+  "怎么申请：用电的家庭从2027年1月5日起，在Elhub的网站 minside.elhub.no 登录申请，需要电子身份认证。不使用数字服务的用户，可以直接联系自己所在地区的电网公司。1月20日前收到的申请，协议从1月1日起算，一直到2027年底；之后才申请的，从收到申请（或邮戳）那天起算。",
+  "区域供暖（fjernvarme）也可以申请Norgespris：1月20日前申请的从1月1日起生效，之后申请的从下个月1号起生效。住在住房合作社（borettslag）等的住户要注意，通常是合作社本身作为客户，由合作社决定是否申请。申请渠道是 norgespris-fjernvarme.no 或供暖公司。",
+  "价格方面，2027年国家预算提出不含增值税每度45 øre，预算协议维持这个水平，预算预计12月内最终通过。没有申请Norgespris的家庭，会继续留在原来的电费补贴（strømstønad）制度里。",
+  "提醒：选Norgespris、现货价还是固定价合同，要看自家用电习惯，本文不构成理财建议。具体规则和日期以能源部、Elhub和电网公司公布的为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Regjeringen utvider påmeldingsfristen for Norgespris（2026年12月15日）",
+   "https://www.regjeringen.no/no/aktuelt/regjeringen-utvider-pameldingsfristen-for-norgespris/id3197219/"
+  ]
+ ]
+},
+{
+ "slug": "grid-tariff-energy-component-cap-40-ore-2027",
+ "cat": "jingji",
+ "date": "2026-12-15",
+ "title": "电网费明年设上限：电价再高，电网费里的“电量部分”可封顶在每度40 øre，南部家庭受益最多",
+ "lead": "能源部12月15日决定，2027年全年允许电网公司给电网费（nettleie）中随电价浮动的电量部分（energiledd）设上限，每度40 øre，比征求意见稿的45 øre更低。新规定1月1日生效。",
+ "points": [
+  "上限每度40 øre，征求意见时提的是45 øre；政府在听取意见后下调",
+  "规定从2027年1月1日起生效，适用于2027年全年",
+  "2022年以来能源监管局RME一直给电网公司临时豁免，这项豁免今年底到期",
+  "能源大臣Aasland说，南部家庭和企业受益最大；工业企业明年可能省下数百万 kr"
+ ],
+ "body": [
+  "挪威能源部12月15日发布新闻稿：电网公司可以限制电价对电网费中“电量部分”（energiledd）的影响，上限定为每度40 øre，适用于2027年全年，从1月1日起生效。",
+  "背景：电网费的电量部分里有一块跟电力损耗有关，电价越高，这部分就越贵。2022年电价暴涨以来，能源监管局（RME）一直允许电网公司用一个“电价上限”来计算这部分费用，但这个临时豁免到2026年底就到期了。政府这次用正式规定把做法延续到明年。",
+  "新规定和征求意见稿相比更宽松：当时提的上限是每度45 øre，政府说征求意见中大多数反馈是正面的，最终把上限降到了40 øre。",
+  "谁受益：能源大臣Terje Aasland（工党）说，这对南部的家庭和企业最有利，因为那里电价通常比中部和北部高。政府还说，对一些工业企业来说，2027年可能意味着省下数百万 kr。挪威工业联合会（Norsk Industri）的Harald Solberg表示，这回应了工业界的担心。",
+  "对普通家庭来说，这项规定影响的是电网费账单里的一部分，不是电费本身。明年1月起电网费的固定部分和其他部分是否调整，要看各地电网公司（如Elvia、BKK等）自己的价格公告。",
+  "提醒：本文只整理官方公布的信息，不构成理财建议。具体收费以所在地区电网公司公布为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Begrenser energileddet i nettleien（2026年12月15日）",
+   "https://www.regjeringen.no/no/aktuelt/begrenser-energileddet-i-nettleien/id3197320/"
+  ]
+ ]
+},
+{
+ "slug": "ssb-trade-surplus-november-2026-gas-salmon",
+ "cat": "jingji",
+ "date": "2026-12-15",
+ "title": "挪威11月贸易顺差120.6 mrd. kr：天然气出口额近乎翻三倍，三文鱼出口量增约12%，进口创纪录",
+ "lead": "统计局（SSB）12月15日公布，11月挪威商品出口228.9 mrd. kr，比去年同期增长64.1%；进口108.4 mrd. kr，创历史新高，主要是数据中心设备拉动。",
+ "points": [
+  "出口228.9 mrd. kr（同比+64.1%），进口108.4 mrd. kr（同比+8.5%，史上最高）",
+  "天然气出口111.7 mrd. kr，约为去年同期的三倍，是2022年12月以来最高",
+  "三文鱼出口近14万吨、11.5 mrd. kr，量增11.7%；鱼类出口总额15.8 mrd. kr基本持平",
+  "数据存储设备进口7.6 mrd. kr，近乎去年三倍，仅次于汽车（8.7 mrd. kr）"
+ ],
+ "body": [
+  "挪威统计局（SSB）12月15日发布11月对外商品贸易数据，标题是“又一个高额顺差”。11月商品出口总额228.9 mrd. kr，比2025年11月增长64.1%；进口108.4 mrd. kr，增长8.5%；贸易顺差120.6 mrd. kr，是去年同期的三倍多。",
+  "出口大涨主要靠天然气。11月天然气出口额111.7 mrd. kr，差不多是一年前的三倍，为2022年12月以来最高；但出口量是99亿标准立方米，反而少了3.2%，说明主要是价格上涨。SSB解释，今年2月底霍尔木兹海峡冲突爆发后，中东液化天然气供应减少，加上欧盟储气水平偏低（11月1日为74.6%，去年同期82.8%），推高了气价。",
+  "原油出口43.7 mrd. kr，同比增长32.0%，但比10月少了16.6%；11月每桶均价912 kr。不含石油天然气的传统出口为72.9 mrd. kr，同比增长13.8%，接近今年3月的高点。",
+  "海产方面，鱼类出口总额15.8 mrd. kr，与去年基本持平。三文鱼出口近14万吨，价值11.5 mrd. kr，出口量增长11.7%，金额增长4.3%；鲱鱼也增加，鳕鱼、鲭鱼和绿青鳕下降。SSB这篇报告没有单独列出对中国的出口数字。",
+  "进口方面，11月是有记录以来最高，SSB说主要是数据中心相关设备。数据存储设备进口7.6 mrd. kr，几乎是去年的三倍，成为仅次于汽车（8.7 mrd. kr）的第二大进口商品类。另外据Norges Bank数据，按进口加权的克朗汇率比去年11月走强7.9%。",
+  "提醒：以上为统计数据解读，不构成投资建议。详细数字以SSB官网为准。"
+ ],
+ "sources": [
+  [
+   "SSB：Nok et høyt handelsoverskudd（2026年12月15日）",
+   "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/utenrikshandel-med-varer/artikler/nok-et-hoyt-handelsoverskudd"
+  ]
+ ]
+},
+{
+ "slug": "wideroe-smoke-cabin-flesland-havarikommisjonen-december-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-15",
+ "title": "Widerøe航班客舱冒烟，Flesland机场周日晚关闭两个多小时；事故调查委员会正评估是否立案调查",
+ "lead": "12月13日（周日）晚，一架从Sandefjord飞往Bergen的Widerøe航班在降落前客舱出现烟雾，Flesland机场22:35起暂时关闭，机上全部人员被送往Haukeland医院检查。据NTB报道，大多数人当晚已出院，没有重伤。",
+ "points": [
+  "据NTB报道，机上54名乘客加机组共约58人（另有报道称59人），全部送医检查",
+  "飞机在Flesland平安降落，机场22:35关闭，约01:00重新开放",
+  "现场指挥称烟雾可能来自一台发动机的交流发电机，原因尚未正式确认",
+  "事故调查委员会（Statens havarikommisjon）说正在收集信息，评估是否调查"
+ ],
+ "body": [
+  "据NTB 12月13日晚和14日的报道，一架Widerøe航班从Sandefjord飞往Bergen，在降落前约20分钟客舱里出现烟雾。飞机随后在Bergen的Flesland机场平安降落，机场从22:35起暂停起降，约在14日凌晨01:00重新开放。",
+  "机上人员全部被送到Haukeland大学医院做检查。NTB报道的人数是54名乘客和4名机组共58人，也有转载报道写成59人，具体人数以官方为准。Helse Bergen传播总监Erik Vigander说，病人接受了吸氧和验血等必要处理，抵达时都能自己行走；他之后对TV 2表示，大多数人当晚就出院了，少数人留院观察，没有重伤。Haukeland当晚启动了黄色应急等级。",
+  "原因方面，据警方日志，现场行动负责人说烟雾可能来自一台发动机上的交流（AC）发电机。这只是初步说法，正式原因尚未确认。",
+  "挪威事故调查委员会（Statens havarikommisjon）主任Ingvild K. Ytrehus对TV 2表示，委员会正在收集信息，会根据事件严重程度决定是否展开调查。截至本文发稿，本站没有查到Widerøe或Avinor就原因发布的正式说明。",
+  "实用提醒：圣诞前后坐国内航班的人多。如果在飞机上闻到烟味或看到烟雾，按机组指示做；航班临时备降或机场关闭时，改签和赔偿以航空公司的通知为准，可在Avinor网站或航空公司App查看实时航班状态。"
+ ],
+ "sources": [
+  [
+   "Fædrelandsvennen / NTB：58 personer til sykehus etter røykutvikling i Widerøe-fly（2026年12月13日）",
+   "https://www.fvn.no/norgeogverden/n/pMpgBj/flesland-er-stengt-for-flytrafikk"
+  ],
+  [
+   "Radio Haugaland / NTB：Havarikommisjonen varslet om røykutvikling på Widerøe-fly（2026年12月14日）",
+   "https://radioh.no/58-personer-til-sykehus-etter-roykutvikling-i-wideroe-fly/"
+  ]
+ ]
+},
+{
  "slug": "e6-berkak-soknedal-opens-new-traffic-pattern-december-15-2026",
  "cat": "jiaotong",
  "date": "2026-12-15",
