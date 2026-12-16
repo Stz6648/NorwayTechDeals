@@ -2,6 +2,158 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "skattekort-2027-phishing-warning-skatteetaten-december-16-2026",
+ "cat": "qian",
+ "date": "2026-12-16",
+ "title": "新税卡刚发出，冒充税务局的诈骗短信和邮件就来了：Skatteetaten提醒“更新税卡”链接千万别点",
+ "lead": "2027年的税卡（skattekort）12月15日已经发出，税务局（Skatteetaten）今天提醒：近来收到多起举报，有人冒充税务局发信，要求点链接“更新税卡”。",
+ "points": [
+  "税务局不会主动通过电子邮件或短信发送链接，也不会为税卡的事主动打电话",
+  "假消息越来越像真的：错别字少了，标志和措辞也更逼真",
+  "不确定时不要点链接，自己在浏览器里输入skatteetaten.no再登录查看",
+  "不要通过短信或邮件提供银行账号、验证码；谷歌搜索的“赞助”结果也可能指向假网站"
+ ],
+ "body": [
+  "据Skatteetaten 12月16日中午通过NTB发布的新闻稿，2027年的税卡已于12月15日发出，税务局当天通知了约440万人。税卡里写的是税务局对每个人明年收入的估算，雇主据此每月代扣税款。",
+  "就在税卡发出后，税务局陆续收到举报：有人发送冒充Skatteetaten的短信和电子邮件，催促收件人点击链接去“更新”税卡。税务局安全与应急负责人Ragna Fossen表示，这类假消息正变得越来越难分辨，错别字更少，标志和用语也更像真的。",
+  "税务局说得很明确：他们不会主动用电子邮件或短信给你发链接，也不会因为税卡主动打电话给你。所以凡是收到带链接、要求你“确认”“更新”“领取退税”的消息，都应先当作可疑处理。",
+  "税务局给出的防骗建议包括：拿不准就别点，直接在浏览器地址栏输入skatteetaten.no登录；核对发件人地址，和以前收到的真邮件对比，留意奇怪的地址、生硬的语言和拼写错误；任何人通过短信或邮件索要银行账号、验证码都不要给；不要打开陌生人发来的附件，用手机看消息时尤其要小心。",
+  "另外，税务局提醒，在谷歌上搜索时排在最前面的“赞助”结果有时会把人带到假网站，最稳妥的办法是自己把网址完整输进去。",
+  "如果确实需要修改税卡（比如明年收入、通勤或贷款利息变化较大），请登录官网“我的页面”办理。更多防骗说明可查看Skatteetaten官网的诈骗专页，具体以官方信息为准。"
+ ],
+ "sources": [
+  [
+   "Skatteetaten（NTB）：Slik prøver svindlere å lure deg når skattekortet sendes ut",
+   "https://kommunikasjon.ntb.no/pressemelding/19178945/slik-prover-svindlere-a-lure-deg-nar-skattekortet-sendes-ut?publisherId=1726411&lang=no"
+  ],
+  [
+   "Skatteetaten：Svindel（防骗说明）",
+   "https://www.skatteetaten.no/om-skatteetaten/sikkerhet/svindel/"
+  ]
+ ]
+},
+{
+ "slug": "foreign-investment-control-law-consultation-december-16-2026",
+ "cat": "yaowen",
+ "date": "2026-12-16",
+ "title": "政府提出外国投资审查新法：外资收购能源、数字基础设施等敏感企业10%以上股份需申报，可被附加条件或叫停",
+ "lead": "工业和渔业部今天把一部新的《投资审查法》草案公开征求意见：凡可能威胁挪威安全或公共秩序的外国投资，主管部门可以审查、附加条件，必要时禁止。",
+ "points": [
+  "涵盖能源、数字基础设施、交通、国防技术、先进技术和部分关键原材料（如某些金属和矿产）等安全敏感领域",
+  "外国投资者计划取得这类企业10%、50%或三分之二股权时须申报，审查结束前不能完成交易",
+  "不需申报的投资，如有理由怀疑存在安全风险，也可以被审查",
+  "征求意见截止2027年3月16日；拟由出口管制与制裁局（DEKSA）负责监管"
+ ],
+ "body": [
+  "据工业和渔业部（Nærings- og fiskeridepartementet）12月16日中午通过NTB发布的新闻稿，政府提出一部关于外国投资审查的通用法律草案，并开始公开征求意见。彭博社当天也报道了这一消息。",
+  "按草案，主管部门可以对可能威胁挪威国家安全或公共秩序的外国投资进行审查，并可以给投资附加条件，或者直接禁止。涉及的是安全敏感行业，包括能源、数字基础设施、交通、国防技术、先进技术，以及某些金属、矿产等关键原材料。",
+  "申报义务：外国投资者如果计划取得上述企业至少10%、50%或三分之二的所有权，或者通过其他方式获得相当的控制力和影响力，就必须事先申报。这既包括购买股份，也包括新设企业等情况。需要申报的投资在审查结束前不得完成。即使是不需要申报的投资，只要有理由怀疑存在安全风险，主管部门也可以主动审查。",
+  "草案还规定了审查期限和决定的要求，参照的是欧盟2026年6月通过的新外国投资审查条例。拟定的监管机构是出口管制与制裁局（DEKSA）。现行的《安全法》和各行业法规继续有效。",
+  "新闻稿由工业和渔业大臣Cecilie Myrseth所在的部门发布。草案目前只是征求意见稿，征求意见截止日期为2027年3月16日，最终内容和生效时间要等政府向议会提交法案并获通过，以官方公布为准。",
+  "这项法律主要影响企业并购和外国投资者，对普通居民日常生活没有直接影响；在挪威从事相关行业投资或与中国等外国资本合作的企业，可关注后续立法进展。"
+ ],
+ "sources": [
+  [
+   "Nærings- og fiskeridepartementet（NTB）：Regjeringen foreslår ny lov om investeringskontroll",
+   "https://kommunikasjon.ntb.no/pressemelding/19178845/regjeringen-foreslar-ny-lov-om-investeringskontroll?lang=no"
+  ],
+  [
+   "Bloomberg：Norway Proposes Tougher Screening of Foreign Investment on Security Grounds",
+   "https://www.bloomberg.com/news/articles/2026-12-16/norway-proposes-stricter-screening-of-foreign-investment"
+  ]
+ ]
+},
+{
+ "slug": "a-krim-grocery-store-inspections-results-december-16-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-16",
+ "title": "全国105家独立杂货店接受联合检查，80多家发现违规：收银、劳动合同、用电安全和食品卫生问题最多",
+ "lead": "税务局、劳动监察局、NAV、警方、食品安全局等组成的a-krim联合执法今天公布结果：今年秋天抽查的105家独立杂货店中，八成以上存在不同程度的违规。",
+ "points": [
+  "超过30家店收银或现金管理有问题，有“黑钱”营业额风险",
+  "劳动监察局在30多起案例中下达整改令，常见问题是没有劳动合同、没有工时记录",
+  "警方已立案6起；食品安全局发现46起违规并关闭2处经营场所；电气安全检查发现157处问题",
+  "后续跟进仍在进行，最终结果尚未确定"
+ ],
+ "body": [
+  "据税务局（Skatteetaten）代表a-krim联合执法机制于12月16日早上通过NTB发布的消息，执法部门在全国检查了105家独立经营的杂货店，大部分检查在10月进行，其中80多家存在某种形式的违规。新闻稿没有公布具体店名。",
+  "各部门的发现：税务局在30多家店发现收银机或现金处理有问题，可能导致营业额不入账，许多店可能被责令规范记账并被罚款；劳动监察局（Arbeidstilsynet）在30多起案例中下达整改令，问题包括没有书面劳动合同、没有工时记录或排班表；NAV在至少15起案例中发现违规迹象，主要是员工没有正确登记在雇佣登记系统（Aa-registeret）中，以及涉嫌骗取福利。",
+  "警方目前已就非法居留、侵占和严重收赃等涉嫌违法行为提出6起刑事立案，另有6起涉及无合法居留身份的人非法工作，更多案件仍在评估中。电气安全部门（El-tilsynet）发现157处问题，包括设备维护不足、大量使用插线板等；食品安全局（Mattilsynet）发现46起违规，关闭了2处经营场所；海关发现至少3起违规，主要是非法烟草和非法进口商品。",
+  "a-krim联合机制负责人Erik Nilsen表示，结果令人失望，今后可能会有更多类似检查。食品安全局负责食品与边境检查的主任Toril Kongsrud也参与了此次通报。",
+  "对在超市、小店打工的读者来说，有几件事值得留意：雇主必须和员工签书面劳动合同、记录工时，并把员工登记到Aa-registeret；可以登录NAV或Altinn查看自己是否已被正确登记。对开店的读者，规范收银、按规定记账和注意用电、食品安全，是这次检查重点关注的方面。具体要求以各主管部门公布的为准。"
+ ],
+ "sources": [
+  [
+   "Skatteetaten（NTB）：Fant regelverksbrudd hos de aller fleste over hele landet",
+   "https://kommunikasjon.ntb.no/pressemelding/19178214/fant-regelverksbrudd-hos-de-aller-fleste-over-hele-landet-nedslaende-resultater?publisherId=1726411&lang=no"
+  ]
+ ]
+},
+{
+ "slug": "fhi-flu-peak-before-christmas-december-16-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-16",
+ "title": "最新进展：FHI预计流感高峰可能在圣诞节前到来，高峰周或有700到800人住院",
+ "lead": "公共卫生研究院（FHI）预计，这一季流感高峰最早可能出现在圣诞前后，新年期间仍会有大量流感病毒传播。相比本月初的报道，这次FHI给出了高峰时间和住院人数预估。",
+ "points": [
+  "高峰周预计700–800人因流感住院，整个流感季预计6,000–8,000人住院",
+  "比一般流感季严重，但和过去两个冬天大致持平",
+  "这一波主要由较新的甲型H1N1变种推动",
+  "FHI此前表示，今年的流感和新冠疫苗与流行病毒匹配，对各年龄段都有保护作用"
+ ],
+ "body": [
+  "据NTB 12月16日上午的报道（科学网站forskning.no转载），FHI预计今年流感的高峰最早可能在圣诞节前后到来。这是对本站12月初报道“流感季开始”的最新进展：当时FHI刚宣布流感流行开始，如今给出了高峰时间和住院规模的预估。",
+  "具体数字：FHI预计高峰那一周会有700到800人因流感住院，整个流感季住院人数在6,000到8,000之间。这高于一般年份，但与过去两个流感季的水平差不多。",
+  "FHI成人疫苗接种项目负责人Kjersti Rydland对ABC Nyheter表示，新年期间仍会有相当多的流感病毒在传播。目前这一波主要由一个较新的甲型流感（H1N1）变种推动。",
+  "FHI代理部门主任Karoline Bragstad在12月3日的新闻稿中说，本季流感疫苗和新冠疫苗与正在流行的病毒相匹配，能为各年龄段提供保护。",
+  "圣诞假期很多人要探亲、聚会、出行。FHI一直建议65岁以上和高风险人群接种疫苗；生病时尽量留在家里、勤洗手、咳嗽时遮住口鼻，也能减少传染给家中老人和孩子。哪些人可以免费或优惠接种，请向所在kommune或医生咨询，以官方信息为准。"
+ ],
+ "sources": [
+  [
+   "forskning.no（NTB）：FHI forventer influensatopp før jul",
+   "https://forskning.no/influensa-ntb/fhi-forventer-influensatopp-for-jul/2755517"
+  ],
+  [
+   "ABC Nyheter：FHI om influensaen – toppen kan komme før jul",
+   "https://www.abcnyheter.no/nyheter/fhi-om-influensaen-toppen-kan-komme-for-jul/1764441"
+  ],
+  [
+   "FHI：Mye luftveisinfeksjoner kan gi belastning i helsetjenesten fremover（12月3日）",
+   "https://www.fhi.no/nyheter/2026/mye-luftveisinfeksjoner-kan-gi-belastning-i-helsetjenesten-fremover/"
+  ]
+ ]
+},
+{
+ "slug": "senterpartiet-flytoget-commuters-train-cuts-proposal-december-16-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-16",
+ "title": "最新进展：东部火车减班引发议会讨论，中间党提议让通勤者在Lillestrøm–Drammen之间坐Flytoget",
+ "lead": "针对明年1月下旬起东部多条火车线改大巴或缩短的计划，中间党（Senterpartiet）提出紧急提案，希望开放机场快线Flytoget给普通通勤乘客使用，并希望议会在本周五圣诞休会前讨论。",
+ "points": [
+  "背景：因列车短缺，铁路局要求Vy从2027年1月25日起减班，R22全线改大巴，R12等线路缩短",
+  "中间党提议允许通勤者在Lillestrøm和Drammen之间乘坐Flytoget",
+  "提案还包括增加列车维修车间能力、寻找减班以外的替代办法",
+  "提案能否在休会前审议、结果如何，目前尚未确定；减班安排以Vy和Entur公布为准"
+ ],
+ "body": [
+  "本站此前报道过：由于列车起火、刹车故障和新车交付延误，Vy缺少35组列车，铁路局（Jernbanedirektoratet）要求Vy在东部削减部分线路，把腾出的列车用到更拥挤的通勤线上。据The Local 12月11日的报道，从2027年1月25日起，R22（Oslo–Mysen–Rakkestad）全线改由大巴替代，R12等线路缩短，L1和L2的班次由15分钟一班减为30分钟一班，每天约12,000名乘客要改坐大巴。",
+  "今天的新进展：据The Local 12月16日早上的新闻综述（援引NTB），中间党提出紧急提案，主张开放Flytoget给普通通勤乘客，以减少东部的火车减班。该党交通事务发言人Geir Inge Lien认为政府的方案对受影响的乘客不公平。",
+  "中间党的具体主张包括：允许通勤者在Lillestrøm到Drammen之间乘坐Flytoget；扩大列车维修车间的能力；寻找减班以外的其他办法。该党希望议会能在本周五（12月18日）圣诞休会前审议这项提案。",
+  "需要说明的是，这只是一个政党的提案，议会是否会在休会前讨论、能否获得多数支持，目前都还不确定。政府方面此前表示，这些减班措施要持续到2027年较晚时候，直到延误的新列车陆续到位。",
+  "住在Mysen、Rakkestad、Kongsberg、Jessheim、Årnes一带、每天坐火车进Oslo的读者，可以继续关注后续消息。1月下旬起的具体时刻表和替代大巴安排，请以Vy和Entur的官方信息为准。"
+ ],
+ "sources": [
+  [
+   "The Local Norway：Today in Norway（12月16日新闻综述）",
+   "https://www.thelocal.no/20261216/today-in-norway-a-roundup-of-the-latest-news-on-wednesday-268"
+  ],
+  [
+   "The Local Norway：Trains replaced by buses on several routes in Eastern Norway（12月11日）",
+   "https://www.thelocal.no/20261211/today-in-norway-a-roundup-of-the-latest-news-on-friday-261"
+  ]
+ ]
+},
+{
  "slug": "tek17-building-rules-simplification-hearing-december-16-2026",
  "cat": "jingji",
  "date": "2026-12-16",
