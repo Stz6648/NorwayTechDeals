@@ -2,6 +2,154 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "avinor-christmas-rush-busiest-days-december-17-18-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-16",
+ "title": "圣诞出行高峰明天开始：Avinor说周五12月18日是节前最忙的一天，Gardermoen当天约8.3万人",
+ "lead": "Avinor今天公布今年圣诞新年期间各大机场的客流预测：明天（周四）起进入出行高峰，周五学校放假当天最挤，返程高峰在1月3日。",
+ "points": [
+  "Avinor预计圣诞新年期间旗下机场约250万旅客，其中Oslo（Gardermoen）近130万",
+  "节前最忙是周五12月18日：Oslo、Bergen、Stavanger、Trondheim四大机场合计约12.7万人，周四12月17日约11.6万人",
+  "返程最忙是周日1月3日，Gardermoen预计超过8.4万人；Flesland当天约1.94万人，是整个假期最高",
+  "带液体的礼物（香水、乳霜等）照样受手提行李100毫升规定限制；充电宝只能放手提行李"
+ ],
+ "body": [
+  "Avinor 12月16日上午发布新闻稿，公布今年圣诞和新年期间的客流预测。Avinor估计整个假期约有250万人次经过旗下机场，其中Oslo机场Gardermoen接近130万人次。",
+  "按Avinor列出的四大机场（Oslo、Bergen、Stavanger、Trondheim）每日数字，节前最忙的是周五12月18日，合计约12.67万人次，其中Gardermoen约8.3万；这一天也是很多学校放假的日子。明天周四12月17日也不轻松，四大机场合计约11.63万人次。相对清闲的是周六12月19日（约7.2万）和平安夜12月24日（约3.5万）。",
+  "返程方面，周日1月3日是另一个高峰，四大机场合计约12.65万人次，Gardermoen预计超过8.4万人；12月27日、12月28日和1月4日也都在11万人次以上。",
+  "Bergen的Flesland单独发布了数字：12月16日到1月5日预计约30.3万人次，12月18日约1.85万，1月3日约1.94万，是整个时段最多的一天。Trondheim的Værnes预计假期约18.7万人次，12月18日约1.38万、12月17日约1.3万最忙。",
+  "Avinor的提醒主要几条：留足时间，按航空公司建议的时间到机场；排队安检时就把液体和电子产品准备好；礼物里如果有香水、乳霜或某些食品，同样算液体，最好放托运行李；手提行李里别带包好的礼物，万一安检要打开会很麻烦；充电宝和散装锂电池只能放手提行李，不能托运。Flesland还建议开车去的人提前预订停车位。",
+  "Værnes机场负责人还提醒，冬季天气可能同时影响道路和航班，出发前留意航空公司的航班变动通知。具体航班时间以航空公司和Avinor的最新信息为准。"
+ ],
+ "sources": [
+  [
+   "Avinor：Juleutfarten: Dette blir de travleste dagene（NTB Kommunikasjon）",
+   "https://kommunikasjon.ntb.no/pressemelding/19175658/juleutfarten-dette-blir-de-travleste-dagene?lang=no"
+  ],
+  [
+   "Avinor：Over 300 000 skal reise gjennom Flesland i julen",
+   "https://kommunikasjon.ntb.no/pressemelding/19177810/over-300-000-skal-reise-gjennom-flesland-i-julen?lang=no"
+  ],
+  [
+   "Avinor：Juleutfarten på Værnes: Mange skal hjem til jul",
+   "https://kommunikasjon.ntb.no/pressemelding/19178766/juleutfarten-pa-vaernes-mange-skal-hjem-til-jul?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "sparebank-committee-government-keeps-customer-dividend-december-16-2026",
+ "cat": "jingji",
+ "date": "2026-12-16",
+ "title": "储蓄银行的“客户分红”不取消：财政大臣Stoltenberg说不采纳专家委员会建议，也不让储蓄银行自由改成股份公司",
+ "lead": "财政大臣Jens Stoltenberg今天下午在议会大楼举行记者会，宣布政府对储蓄银行改革的方向：保住传统储蓄银行模式，不禁止部分银行给客户发的“kundeutbytte”。",
+ "points": [
+  "政府不采纳储蓄银行委员会（Sparebankutvalget）关于储蓄银行可自由转为股份公司的建议",
+  "不禁止客户分红（kundeutbytte），但其资金来源怎么安排，政府说还要在法案里再处理",
+  "全国约70家储蓄银行，目前有7家发客户分红，按客户的贷款和存款多少来分",
+  "修改储蓄银行法的法案计划在2027年秋季提交议会，以官方公布为准"
+ ],
+ "body": [
+  "财政部12月16日发布新闻稿，题为政府要“保住储蓄银行传统”。财政大臣Jens Stoltenberg当天16:45在议会大楼举行记者会，说明对储蓄银行委员会报告的后续处理。这个委员会2023年成立，2024年交出报告NOU 2024: 22。",
+  "委员会当时建议统一和简化规则，让储蓄银行可以比较自由地转制为股份公司，并认为客户分红扭曲竞争、让银行定价不透明，应当取消。据NTB报道，政府这次在这两点上都没有跟随委员会。",
+  "按政府的决定，储蓄银行仍以传统模式为主：要么只有“社会资本”（samfunnskapital），要么再加上权益证（egenkapitalbevis）。Stoltenberg表示，委员会的建议合在一起，可能导致太多储蓄银行变成股份制银行。",
+  "所谓客户分红，是少数储蓄银行把一部分利润按客户的贷款和存款额返还给客户。全国约70家储蓄银行中目前有7家这样做。政府说不会禁止，但分红从哪部分资本里出，存在一些两难问题，会在正式法案里再讨论。",
+  "背景是欧洲银行管理局（EBA）2025年曾质疑挪威权益证的规则是否符合EEA的资本要求。Stoltenberg说已要求与议会的欧洲事务委员会（europautvalget）商讨，希望在遵守EEA规则的前提下取得尽可能广泛的共识。法案计划2027年秋季提交，具体以官方后续公布为准。",
+  "据NTB报道，储蓄银行协会（Sparebankforeningen）称这是积极信号；金融业协会Finans Norge则表示，除非欧盟资本要求规定确有需要，否则不应改动现行模式。对普通储户和贷款人来说，眼下不会有直接变化。本文仅为新闻信息，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Oppfølging av Sparebankutvalget: Regjeringen vil bevare sparebanktradisjonen",
+   "https://www.regjeringen.no/no/aktuelt/regjeringen-vil-bevare-sparebanktradisjonen/id3197588/"
+  ],
+  [
+   "Fædrelandsvennen/NTB：Regjeringen trosser sparebankutvalget – avskaffer ikke kundeutbytte",
+   "https://www.fvn.no/norgeogverden/n/Vx1gX6/regjeringen-trosser-sparebankutvalget-avskaffer-ikke-kundeutbytte"
+  ]
+ ]
+},
+{
+ "slug": "everspring-gift-card-data-breach-norgesgruppen-december-16-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-16",
+ "title": "礼品卡供应商Everspring遭数据入侵：网上买过礼品卡的客户邮箱和电话可能外泄，Norgesgruppen暂停店内卖礼品卡",
+ "lead": "为北欧多家大型零售商提供礼品卡系统的Everspring发生数据入侵，网上购买礼品卡的客户联系方式可能被获取；公司称付款信息不受影响。",
+ "points": [
+  "入侵在12月11日被发现，可能涉及网上买礼品卡客户的电子邮箱和手机号",
+  "Everspring说付款信息没有受影响，已向数据监管局Datatilsynet和警方报案",
+  "Norgesgruppen（旗下有Kiwi、Meny、Joker、Spar）确认受影响，暂时停止在店里卖礼品卡",
+  "已买的礼品卡仍可在店里使用；近期留意冒充商家的诈骗短信和邮件"
+ ],
+ "body": [
+  "据E24 12月16日下午的报道，礼品卡服务商Everspring发生数据入侵。这家公司为挪威、瑞典和丹麦多家大型零售商运营礼品卡系统。入侵于12月11日被发现。",
+  "Everspring表示，网上购买礼品卡的客户，其电子邮箱和电话号码可能已被泄露，但付款信息没有受到影响。公司已向挪威数据监管局（Datatilsynet）和警方报案。",
+  "杂货连锁集团Norgesgruppen确认自己是受影响的客户之一，旗下包括Kiwi、Meny、Joker和Spar。公司传播总监Stein Rømmerud表示，已暂时停止在门店出售礼品卡，正和供应商一起摸清情况，并照顾好买过礼品卡的顾客。他强调，与门店购买的礼品卡相关的个人信息应该不受影响。",
+  "据报道，网上礼品卡的销售仍在继续，已经买到手的礼品卡可以照常在店里使用。事件仍在调查中，受影响的范围以公司和官方后续公布为准。",
+  "圣诞前正是买礼品卡的高峰。如果你在网上买过超市或商店的礼品卡，接下来几周要特别小心以商家名义发来的短信、邮件或电话，尤其是要求点链接、“验证”礼品卡或提供银行信息的。拿不准时，直接去商家官网或App核实，不要点消息里的链接。"
+ ],
+ "sources": [
+  [
+   "Head Topics（转述E24）：Datainnbrudd hos Everspring kan ha avslørt kundeopplysninger i Norge",
+   "https://no.headtopics.com/news/datainnbrudd-hos-everspring-kan-ha-avsl-rt-90795563"
+  ]
+ ]
+},
+{
+ "slug": "storting-nobel-committee-frydnes-not-renewed-new-members-december-16-2026",
+ "cat": "yaowen",
+ "date": "2026-12-16",
+ "title": "议会正式表决诺贝尔委员会新成员：现任主席Frydnes不获连任，牧师Sturla Stålsett明年1月1日接替",
+ "lead": "挪威议会（Stortinget）今天表决通过诺贝尔委员会的新任命，现任委员会主席Jørgen Watne Frydnes的任期年底结束后不再续任。",
+ "points": [
+  "工党12月2日决定不再提名Frydnes连任，没有公开说明理由；议会今天正式表决",
+  "Frydnes六年任期12月31日结束；工党提名的Sturla Stålsett 2027年1月1日起接任委员",
+  "进步党前政治人物Kenneth Svendsen成为新委员，Kristin Clemet获得第二个、也是最后一个任期",
+  "委员会主席由五名委员自己选出，新主席人选尚未确认"
+ ],
+ "body": [
+  "据路透社12月16日报道，挪威议会当天表决通过诺贝尔委员会的人事任命，委员会主席Jørgen Watne Frydnes在任期结束后不再续任。路透社说这次表决是一致通过。挪威诺贝尔委员会共五名委员，都由议会任命，负责评选诺贝尔和平奖。",
+  "执政的工党此前在12月2日决定不再提名Frydnes连任，当时没有给出理由。路透社称，在一个重视透明的国家，这样不作解释的做法很不寻常；为委员会辩护的人认为，这可能损害外界对委员会独立于政治的看法。",
+  "Frydnes的六年任期到12月31日结束。按路透社报道，接替他的是工党提名的Sturla Stålsett，曾任非政府组织负责人，路透社称他为牧师，2027年1月1日起就任。进步党（FrP）前政治人物Kenneth Svendsen成为新委员，保守党前政治人物Kristin Clemet则获得第二个、也是最后一个任期。另有报道说新任期到2032年底，以议会公布为准。",
+  "另据报道，委员会主席由五名委员自行选举产生，议会这次并没有任命新主席，所以谁接任主席目前尚未确认。",
+  "路透社还提到，议会原本安排了对这些任命的辩论，但罕见地没有议员要求发言。今年的和平奖已在12月10日于Oslo颁发给南非法官Navi Pillay。"
+ ],
+ "sources": [
+  [
+   "ThePrint（路透社）：Norway's parliament formally ousts head of Nobel Peace Prize body",
+   "https://theprint.in/world/norways-parliament-formally-ousts-head-of-nobel-peace-prize-body/3128756/"
+  ],
+  [
+   "Antigua News：Norway's parliament declines to renew Nobel Peace Prize chair's term",
+   "https://antigua.news/2026/12/16/norway-nobel-peace-prize-frydnes-parliament-term"
+  ]
+ ]
+},
+{
+ "slug": "public-procurement-corruption-risk-study-nfd-december-16-2026",
+ "cat": "yaowen",
+ "date": "2026-12-16",
+ "title": "政府要摸清公共采购里的腐败风险：贸工部招标找机构调查“裙带关系”，报告2027年6月15日前交出",
+ "lead": "贸工部（Nærings- og fiskeridepartementet）今天宣布，要委托外部机构调查公共采购中腐败和类似腐败行为有多普遍，并提出降低风险的措施。",
+ "points": [
+  "调查任务已于12月15日在公共采购平台Doffin上招标，投标截止2027年1月15日",
+  "研究内容：公共采购中腐败和“kameraderi”（拉关系、裙带）的程度，以及可行的防范措施",
+  "最终报告要求在2027年6月15日前完成",
+  "贸工大臣Cecilie Myrseth说，腐败会削弱竞争、抬高成本、降低质量"
+ ],
+ "body": [
+  "贸工部12月16日发布新闻稿，说政府希望更清楚地了解公共采购在多大程度上暴露于腐败和“kameraderi”（拉关系、照顾熟人）的风险，以及哪些措施能降低这种风险。",
+  "为此，贸工部已在12月15日通过公共采购平台Doffin发布招标，寻找机构来承担这项研究：一是评估公共采购中腐败和类似腐败行为的范围，二是评估可能的防范措施。",
+  "按新闻稿的时间表，投标截止日期是2027年1月15日，最终报告要在2027年6月15日前交出。具体安排以贸工部和Doffin上的公告为准。",
+  "贸工大臣Cecilie Myrseth在新闻稿中表示，腐败可能削弱竞争、推高成本、降低质量，并损害人们对公共部门的信任。新闻稿还提到，经合组织（OECD）把公共采购列为腐败风险特别高的领域之一。",
+  "挪威各级政府每年通过采购购买大量商品和服务，从建筑工程到IT系统都有。对在挪威做生意、参与政府项目投标的华人企业来说，这项研究以后可能带来新的规则或要求，值得留意后续结果。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Vil undersøke korrupsjonsrisikoen i offentlege anskaffingar",
+   "https://www.regjeringen.no/no/aktuelt/vil-undersoke-korrupsjonsrisikoen-i-offentlege-anskaffingar/id3197484/"
+  ]
+ ]
+},
+{
  "slug": "skattekort-2027-phishing-warning-skatteetaten-december-16-2026",
  "cat": "qian",
  "date": "2026-12-16",
