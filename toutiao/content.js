@@ -2,6 +2,251 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "tek17-building-rules-simplification-hearing-december-16-2026",
+ "cat": "jingji",
+ "date": "2026-12-16",
+ "title": "盖房规定要松绑：政府今天公布TEK17修改征求意见稿，涉及采光、视野、通风和文件要求",
+ "lead": "住房部长Bjørnar Skjæran和建筑质量局（DiBK）今天上午在Oslo公布对建筑技术规定TEK17的修改建议并开始公开征求意见，目的是让盖房更简单、更便宜，帮助实现2030年前开工13万套住房的目标。",
+ "points": [
+  "时间地点：12月16日（周三）上午9点，DiBK在Oslo的Schweigaards gate 15举行发布会",
+  "首批修改四个方面：采光（dagslys）、视野（utsyn）、通风（ventilasjon）和证明符合规定的文件要求",
+  "政府目标：2030年前开工建设13万套住房",
+  "声音、氡气、无障碍等要求预计2027年再审查；具体条文以DiBK公布的征求意见稿为准"
+ ],
+ "body": [
+  "TEK17（byggteknisk forskrift）是挪威盖房子必须遵守的技术规定，从房间要有多少自然光、窗外要能看到什么，到通风量多大、防火和隔音标准，都有具体要求。开发商和建筑行业多年来抱怨规定越来越细、证明文件越来越多，推高了新房成本。",
+  "据政府网站12月10日发出的邀请，住房部长Bjørnar Skjæran（工党）今天上午9点在DiBK出席发布会，由DiBK把简化TEK17的建议正式送出征求意见（høring），并向媒体和建筑行业说明拟修改的要求和指导意见。",
+  "这次修改早有预告。据行业媒体NemiTek今年4月28日报道，DiBK当时公布了首批要审查的四个领域：采光和视野（第13-7、13-8条）准备简化、澄清或放宽；通风（第13-1至13-3条）拟改为更注重功能的要求，允许用分析计算代替固定的通风量；建筑文件要求（TEK第2章）做整体检查；同时改进TEK17的文件指导。",
+  "报道还说，声音（第13-6条）、氡气（第13-5条）和无障碍（第12章）的要求计划在2027年审查，防火（第11章）另外单独修订。政府还打算修改建筑法规本身，例如只在对生命、健康、安全和环境特别重要的地方保留资质要求。",
+  "对普通人的意义：如果规定放宽，理论上新房的建造成本可能下降，但也有不同声音。研究机构SINTEF曾发文提醒，放宽通风和采光要求不一定能让房子变便宜。最终会改哪些条款、改多少，要等征求意见结束、政府作出决定后才知道。",
+  "征求意见稿的全文、截止日期和预计生效时间以DiBK和政府网站公布为准，挪威头条会继续关注。本文只整理公开信息，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Presenterer endringar i byggereglane（12月10日）",
+   "https://www.regjeringen.no/no/aktuelt/presenterer-endringar-i-byggereglane/id3196761/"
+  ],
+  [
+   "regjeringen.no：Kommunal- og distriktsministeren presenterer endringer i byggereglene（日程）",
+   "https://www.regjeringen.no/no/aktuelt/kommunal-og-distriktsministeren-presenterer-endringer-i-byggereglene/id3197060/"
+  ],
+  [
+   "NemiTek：Dette er TEK-kravene DiBK nå skal forenkle（4月28日）",
+   "https://www.nemitek.no/byggenaeringen-dibk-tek17/dette-er-tek-kravene-dibk-na-skal-forenkle/428750"
+  ],
+  [
+   "SINTEF：Lemping av krav til ventilasjon og dagslys i TEK17",
+   "https://www.sintef.no/publikasjoner/publikasjon/01a0005a6c51-c3fe9f49-b0b2-480e-84da-86893e48fff6/"
+  ]
+ ]
+},
+{
+ "slug": "bostotte-nou-handover-december-16-2026",
+ "cat": "qian",
+ "date": "2026-12-16",
+ "title": "住房补贴（bostøtte）要不要改？专家委员会今天把研究报告交给住房部长",
+ "lead": "政府去年底任命的住房补贴专家委员会（Bostøtteutvalget）今天上午在Oslo向住房部长Bjørnar Skjæran提交官方研究报告（NOU），内容涉及住房补贴的作用、和其他福利的关系以及对工作积极性的影响。",
+ "points": [
+  "时间：12月16日（周三）10:30–11:30，在政府大楼R5礼堂交接，并有网络直播",
+  "委员会由8人组成，主席是OsloMet福利与劳动研究中心的研究员Kristin Aarland",
+  "研究范围：住房补贴今天的作用和目的、与收入保障体系和租房市场其他工具的配合、对工作积极性的影响",
+  "报告只是建议，政府是否修改、怎么修改，要等后续征求意见和决定"
+ ],
+ "body": [
+  "住房补贴（bostøtte）是国家给收入低、住房开支高的家庭的补助，由国家住房银行（Husbanken）发放。政府网站的邀请里说，住房补贴的目的是帮助低收入家庭获得并保住合适的住房。",
+  "据政府网站，这个专家委员会是2025年12月19日任命的，按要求在2026年12月31日前向地方和区域发展部交出一份官方研究报告（NOU）。委员会主席Kristin Aarland今天上午10:30在Oslo政府大楼R5礼堂当面向住房部长Bjørnar Skjæran介绍并提交报告，之后两人接受采访。",
+  "委员会的任务包括：评估住房补贴今天起什么作用；它和失业金、社会救济、残障金等收入保障制度怎样配合；和租房市场里其他政策工具的关系；会不会让人少工作；以及对住房开支很高的低收入家庭，补贴应该按什么原则设计。",
+  "需要注意的是，NOU只是专家建议，不会马上改变任何人的补贴。按挪威的惯例，政府通常会把NOU送出公开征求意见，再决定是否向议会提出修改，整个过程一般需要较长时间。",
+  "正在领或打算申请住房补贴的读者，目前的申请条件和金额仍按Husbanken现行规定执行。报告公布后的具体建议内容，以政府网站发布的NOU全文为准，挪威头条会跟进报道。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Overlevering av NOU om bustøtte（邀请，12月9日）",
+   "https://www.regjeringen.no/no/aktuelt/overlevering-av-nou-om-bustotte/id3196486/"
+  ],
+  [
+   "regjeringen.no：Utvalg skal vurdere bostøttens rolle（2025年12月19日）",
+   "https://www.regjeringen.no/no/aktuelt/utvalg-skal-vurdere-bostottens-rolle/id3144145/"
+  ],
+  [
+   "Bostøtteutvalget 官方网页",
+   "https://nettsteder.regjeringen.no/bostotteutvalget/"
+  ]
+ ]
+},
+{
+ "slug": "energy-minister-aasland-week-51-power-situation-petroleum",
+ "cat": "yaowen",
+ "date": "2026-12-16",
+ "title": "电价高企下，能源大臣本周密集开会：先后会见工业界和可再生能源行业谈电力形势，周五接收石油研发效果研究",
+ "lead": "能源部公布的大臣Terje Aasland本周日程显示，他周二分别和挪威工业协会、可再生能源行业协会讨论电力形势，周三参加石油政策白皮书的意见征集会，周五接收一份关于石油研发效果的研究。",
+ "points": [
+  "周二（15日）：12点与Norsk Industri、13点与Fornybar Norge开会，主题都是电力形势（kraftsituasjonen）",
+  "周三（16日）10:15：与Bergen Næringsråd合办线上会议，为议会石油政策白皮书征集意见",
+  "周五（18日）10:00：接收挪威研究理事会和Rystad Energy关于石油相关研发效果的研究",
+  "周一（14日）大臣已在议会参加能源部预算的审议"
+ ],
+ "body": [
+  "能源部12月14日在政府网站公布了能源大臣Terje Aasland（工党）第51周的日程摘要。今年冬天挪威南部电价处在多年高位，政府本月也刚宣布了限制电网费中电量部分的措施，电力问题是这几天的重点。",
+  "周二中午12点和下午1点，Aasland先后与挪威工业协会（Norsk Industri）和可再生能源行业协会（Fornybar Norge）开会，主题都是“电力形势”。日程没有公布会谈内容。工业界关心电价对工厂竞争力的影响，可再生能源行业则关注发电和电网建设。",
+  "周三上午10:15，他和Bergen Næringsråd合办一场线上意见征集会，为政府准备向议会提交的石油政策白皮书（stortingsmelding）收集意见。石油和天然气仍是挪威最大的出口行业，这份白皮书会影响未来的油气开发政策。",
+  "周五上午10点，Aasland将接收挪威研究理事会（Forskningsrådet）和咨询公司Rystad Energy完成的一份研究，内容是石油相关研发投入产生了哪些效果。",
+  "以上都是能源部公布的日程，会谈结果和研究结论要等官方发布。挪威头条会关注其中与电价和家庭用电有关的新消息。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Utdrag frå energiminister Terje Aaslands kalender for veke 51",
+   "https://www.regjeringen.no/no/aktuelt/utdrag-fra-energiminister-terje-aaslands-kalender-for-veke-51/id3197182/"
+  ],
+  [
+   "regjeringen.no：Begrenser energileddet i nettleien",
+   "https://www.regjeringen.no/no/aktuelt/begrenser-energileddet-i-nettleien/id3197320/"
+  ]
+ ]
+},
+{
+ "slug": "alesund-e136-sornestunnelen-night-closure-until-december-18-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-16",
+ "title": "Ålesund的E136 Sørnestunnelen每晚封闭到本周五（12月18日）：晚上绕行fv. 536，白天限速通行",
+ "lead": "公路局（Statens vegvesen）说，E136 Sørnestunnelen的维修工程比原计划拖长，预计12月18日完工；在那之前隧道每晚封闭，车辆绕行fv. 536。",
+ "points": [
+  "白天06:00–20:00开放，但要减速慢行",
+  "晚上和夜间封闭并绕行fv. 536：关键工序时20:00–06:00封闭，其他时候21:00–06:00",
+  "周末不再连续施工，施工队圣诞前按周一到周五排班",
+  "工程延期原因：要新建供电，天气冷又推迟了混凝土施工；完工日期以公路局通知为准"
+ ],
+ "body": [
+  "Sørnestunnelen位于Ålesund的E136公路上，是一条长242米的单管岩石隧道，1986年通车。公路局委托承包商Mesta AS从10月12日开始在隧道里施工维修。",
+  "据公路局11月27日通过NTB发布的消息，工程原定更早结束，但因为需要新建一条供电线路，加上天气寒冷推迟了混凝土作业，完工时间推迟到12月18日（本周五）。",
+  "通行安排：白天6点到晚上8点隧道开放，限速降低；晚上和夜里封闭，车辆改走fv. 536绕行。施工中关键工序进行时，从晚上8点封到早上6点；其他晚上从9点封到早上6点。",
+  "公路局还说，施工方不再安排连续的周末作业，圣诞节前改为每周一到周五四天班。也就是说，周末晚上通行一般不受这项工程影响，但仍建议出发前查看公路局的实时路况。",
+  "住在Ålesund或者这几天要开车经过的读者，晚上出门请预留绕行时间。具体封闭时间和完工日期以Statens vegvesen的通知和实时交通信息（vegvesen.no/trafikk）为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen（NTB）：Arbeidene i E136 Sørnestunnelen forlenges til 18. desember",
+   "https://kommunikasjon.ntb.no/pressemelding/19156862/arbeidene-i-e136-sornestunnelen-forlenges-til-18-desember?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "china-electronic-health-certificate-norwegian-seafood-december-2026",
+ "cat": "zhongbei",
+ "date": "2026-12-16",
+ "title": "最新进展：中国首次用电子卫生证书核查放行一批挪威海产，有望让三文鱼和冷水虾出口更顺",
+ "lead": "据海产行业媒体Undercurrent News 12月14日报道，中国已首次通过电子卫生证书核查放行一批挪威海产。挪威食品安全局（Mattilsynet）10月底曾表示，正在和中国主管部门推进海产电子证书。",
+ "points": [
+  "Undercurrent News 12月14日报道：中国首次用电子卫生证书核查放行挪威海产",
+  "报道认为，这可能便利对华贸易，挪威三文鱼和冷水虾对华出口还在增长",
+  "背景：10月29日挪中在北京签新议定书，开放鲱鱼类、贻贝、龙虾、海胆、海参等多种野生海产输华",
+  "首批货物的口岸、品种和电子证书正式全面实施的时间，报道未公开详情，尚未确认"
+ ],
+ "body": [
+  "出口海产到中国，每批货都要附上出口国官方出具的卫生证书，中国海关核对后才能放行。过去大多用纸质证书，寄送和核对都要时间，对讲究新鲜的三文鱼等生鲜产品来说，通关快慢直接影响价格和品质。",
+  "据Undercurrent News 12月14日的报道，中国已首次通过电子卫生证书核查，放行了一批挪威海产。报道说，这一步可能便利双边贸易，因为挪威对华的三文鱼和冷水虾出口仍在增长。这篇报道的正文需要付费阅读，首批货物从哪个口岸入境、是什么品种等细节，挪威头条尚未能核实。",
+  "这件事有前因。据Mattilsynet 10月29日发布的新闻稿，挪威和中国当天在北京签署新议定书，向中国市场开放多种挪威野生海产，包括黍鲱（brisling）、鲱鱼、绿青鳕、贻贝、挪威海螯虾、欧洲龙虾、蓝鳍金枪鱼、海胆和海参等。Mattilsynet总裁Ingunn Midttun Godal当时表示，该局正和中国主管部门合作，推动为挪威海产引入电子证书。",
+  "今年挪中之间的海产和食品往来比较频繁：渔业大臣Marianne Sivertsen Næss 10月访华，贸易大臣Cecilie Myrseth 11月带企业代表团参加上海进博会，挪威奶制品（包括棕奶酪brunost）也获准进入中国市场。",
+  "对在挪威做中挪贸易的华人企业来说，电子证书如果全面推开，可能缩短通关时间、减少文件差错。具体适用范围和实施时间以Mattilsynet和中国海关总署的正式公告为准。"
+ ],
+ "sources": [
+  [
+   "Undercurrent News：China clears first Norwegian seafood shipment using electronic health certificate checks（12月14日）",
+   "https://www.undercurrentnews.com/2026/12/14/china-clears-first-norwegian-seafood-shipment-using-electronic-health-certificate-checks/"
+  ],
+  [
+   "Mattilsynet（NTB）：Markedsadgang for mer norsk sjømat til Kina（10月29日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19122708/markedsadgang-for-mer-norsk-sjomat-til-kina?lang=no"
+  ],
+  [
+   "regjeringen.no：Næringsminister Myrseth til Kina med brunost og ostehøvel i bagasjen（11月6日）",
+   "https://www.regjeringen.no/no/aktuelt/naringsminister-myrseth-til-kina-med-brunost-og-ostehovel-i-bagasjen/id3191900/"
+  ]
+ ]
+},
+{
+ "slug": "guide-child-born-in-norway-residence-permit",
+ "cat": "yimin",
+ "date": "2026-12-16",
+ "title": "移民规则｜孩子在挪威出生怎么办居留：出生后尽快申请、最晚一年内，许可类型跟着妈妈的居留走",
+ "lead": "父母都不是挪威公民、孩子在挪威出生时，孩子不会自动拿到居留，父母要替孩子申请居留许可（或作为欧盟/欧洲经济区公民登记）。UDI要求出生后尽快办理，税务局（Skatteetaten）写明要在孩子出生第一年内申请。",
+ "points": [
+  "谁来办：父母为孩子申请；UDI负责审批",
+  "什么时候：UDI说出生后尽快，Skatteetaten说要在孩子一周岁之前申请",
+  "办哪种居留：主要看母亲的身份（永居、家庭团聚、工作、学习、欧盟/EEA等），可用UDI网站的问答工具查",
+  "费用（UDI收费表）：未满18岁首次家庭团聚5,950 kr；未满18岁永居2,000 kr；欧盟/EEA家属居留卡免费"
+ ],
+ "body": [
+  "基本规则：据UDI网站，外国父母的孩子在挪威出生后，父母必须为孩子申请居留许可；如果父母是欧盟/欧洲经济区（EU/EØS）公民，则为孩子登记为EU/EØS公民，或者申请欧盟公民家属居留卡。UDI的要求是出生后尽快办理。Skatteetaten关于“父母不是挪威公民的孩子在挪威出生”的页面也写明，孩子的居留申请要在孩子出生第一年内提出。",
+  "孩子该申请哪一种居留：UDI按母亲的情况来分，选项包括：母亲有永久居留（或已申请）；有家庭团聚居留；有工作居留；有学习居留；获得保护（难民）；因人道原因获得居留；正在申请庇护；被拒；是EU/EØS公民或有永久居住权；持EU/EØS公民家属居留卡；是挪威公民；或母亲没有监护权、已去世。不同情况对应的申请类别不同，建议在UDI网站“在挪威出生的孩子的居留许可”页面按实际情况选择，系统会告诉你该申请哪一种。",
+  "费用：据UDI当前收费表，未满18岁孩子首次申请家庭团聚居留5,950 kr（成人11,900 kr）；孩子已有家庭团聚居留、在到期前改按其他条款申请的，2,200 kr；未满18岁申请工作居留3,150 kr、学习居留2,700 kr；未满18岁申请永久居留2,000 kr。EU/EØS公民的家属申请居留卡免费，未满18岁申请挪威国籍或作国籍申报也免费。通过签证申请中心递交的，可能另收服务费。",
+  "孩子的永居：Skatteetaten页面说，如果父母双方在申请时都已有永久居留、是挪威公民，或已申请永居并符合条件，可以直接为孩子申请永久居留。UDI永居页面对未满18岁孩子的一般要求是：在挪威连续住满3年或5年（或符合例外），期间持有可以计入永居的居留许可并一直符合条件。",
+  "实用提醒：在人口登记处（Folkeregisteret）登记出生不等于有了居留许可，父母仍要单独向UDI申请。申请时一般要证明身份，并用出生证明证明亲子关系，UDI在需要时可能要求DNA检测。Skatteetaten写明的期限是一周岁之前，最好尽早办。",
+  "以上根据UDI和Skatteetaten官网当前页面整理，费用和规则可能调整，具体以UDI官网为准。"
+ ],
+ "sources": [
+  [
+   "UDI：Oppholdstillatelser for barn som er født i Norge",
+   "https://www.udi.no/ord-og-begreper/oppholdstillatelser-for-barn-som-er-fodt-i-norge/"
+  ],
+  [
+   "UDI：Gebyr（收费表）",
+   "https://www.udi.no/ord-og-begreper/gebyr/"
+  ],
+  [
+   "Skatteetaten：Barn født i Norge av foreldre uten norsk statsborgerskap",
+   "https://www.skatteetaten.no/person/folkeregister/fodsel-og-navnevalg/barn-fodt-i-norge/barn-fodt-i-norge-av-foreldre-uten-norsk-statsborgerskap/"
+  ],
+  [
+   "UDI：Permanent oppholdstillatelse – barn under 18 år",
+   "https://www.udi.no/skal-soke/permanent-opphold/permanent-oppholdstillatelse/barn-under-18-ar/"
+  ]
+ ]
+},
+{
+ "slug": "guxue-zuozhuan",
+ "book": "左传",
+ "fanti": {
+  "name": "左傳",
+  "hook": "唇亡齒寒、一鼓作氣，原來都出自這本書",
+  "quotes": [
+   "多行不義，必自斃，子姑待之。",
+   "夫戰，勇氣也。一鼓作氣，再而衰，三而竭。",
+   "人誰無過？過而能改，善莫大焉。",
+   "居安思危，思則有備，有備無患。"
+  ]
+ },
+ "cat": "guxue",
+ "date": "2026-12-16",
+ "title": "古书一页｜《左传》：唇亡齿寒、一鼓作气，原来都出自这本书",
+ "lead": "《左传》全名《春秋左氏传》，是给《春秋》“讲故事”的书：《春秋》一句话带过的大事，它把前因后果、人物对话都写了出来。一句话概括：用生动的叙事记录春秋时代两百多年的战争、外交和人物，是中国第一部叙事详细的编年体史书。",
+ "points": [
+  "作者：传统说法是春秋末年鲁国的左丘明（相传是与孔子同时代的史官）所作，但证据不多；现代学者多认为它大约成书于战国时期（约公元前4世纪），后来才被编排成解释《春秋》的“传”，存疑",
+  "篇幅：记事从公元前722年（鲁隐公元年）到公元前468年（鲁哀公二十七年），比《春秋》多出十几年；通行本30卷，全书近二十万字，各家统计不一",
+  "主要内容：春秋各国的战争、会盟、外交辞令、宫廷斗争和人物言行；与《公羊传》《穀梁传》合称“春秋三传”，列入“十三经”",
+  "最有名的一句：一鼓作气，再而衰，三而竭"
+ ],
+ "body": [
+  "【浓缩成五句话】一、它按鲁国国君的年份排列，逐年讲述当时各诸侯国发生的事。二、和《春秋》只记标题不同，《左传》写清楚了事情怎么发生、谁说了什么、结果如何。三、书里有大量战争描写，如城濮之战、崤之战、鞌之战，打仗前后的谋划和心理都写得很细。四、外交场合的对话写得特别精彩，使者几句话就能化解危机或说服对方，后人把它当作说话和写文章的范本。五、它常借“君子曰”发表评论，讲诚信、礼义和民心，体现了作者对是非的判断。",
+  "【名句】多行不义，必自毙，子姑待之。——坏事做多了，一定会自己摔跟头，你暂且等着看吧。（郑庄公对大臣说的话，指他那位不断扩张势力的弟弟共叔段，出自隐公元年“郑伯克段于鄢”的故事。）",
+  "【名句】夫战，勇气也。一鼓作气，再而衰，三而竭。——打仗靠的是士气。第一次擂鼓，士气最旺；第二次擂鼓，士气就减弱；第三次擂鼓，士气已经耗尽。（出自“曹刿论战”。鲁国人曹刿等齐军擂了三通鼓、士气泄掉后才下令进攻，结果以弱胜强。成语“一鼓作气”就来自这里。）",
+  "【名句】人谁无过？过而能改，善莫大焉。——谁能不犯错？犯了错能改正，就是最大的好事。（晋国大臣士季劝晋灵公改过时说的话，出自宣公二年。）",
+  "【名句】居安思危，思则有备，有备无患。——平安的时候要想到可能的危险，想到了就会去准备，有了准备就不怕祸患。（晋国大臣魏绛劝晋悼公时引用的话，出自襄公十一年，“居安思危”“有备无患”两个成语都由此而来。）",
+  "【书里的小故事】晋国想灭掉虢国，可中间隔着虞国，于是送给虞国国君美玉和良马，请求借路。虞国大臣宫之奇劝阻说：虞和虢就像面颊和牙床互相依存，嘴唇没了，牙齿就会受冻，虢国一亡，虞国也保不住。虞君贪图礼物，不听劝告，还是借了路。宫之奇带着族人离开了虞国。结果晋军灭了虢国，回师途中顺手把虞国也灭了。这就是“唇亡齿寒”和“假途灭虢”两个成语的来历（僖公五年）。",
+  "【适合谁读、怎么读】喜欢历史故事、想知道很多成语出处的人，都适合读《左传》。全书篇幅大，初读不必从头到尾，可以先读选本，比如《古文观止》里收的“郑伯克段于鄢”“曹刿论战”“宫之奇谏假道”“烛之武退秦师”等名篇，再配合白话注释。读的时候可以把它和前一篇介绍的《春秋》对照：先看《春秋》那一句，再看《左传》怎么把它讲成一个完整的故事。"
+ ],
+ "sources": [
+  [
+   "Wikiwand（维基百科）：Zuo zhuan（左传）",
+   "https://wikiwand.com/en/Zuo_zhuan"
+  ],
+  [
+   "维基文库：《春秋左氏传·哀公》",
+   "https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3/%E5%93%80%E5%85%AC"
+  ]
+ ]
+},
+{
  "slug": "norgespris-2027-deadline-extended-january-20",
  "cat": "shenghuo",
  "date": "2026-12-15",
