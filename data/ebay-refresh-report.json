@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-16T21:12:46.876Z",
+  "fetchedAt": "2026-12-17T06:05:03.019Z",
   "mode": "live",
   "apiCalls": 208,
-  "rawItems": 8128,
-  "kept": 4180,
-  "previous": 4187,
+  "rawItems": 8142,
+  "kept": 4192,
+  "previous": 4180,
   "byCategory": {
-    "Graphics Cards": 1615,
-    "Gaming PCs": 169,
-    "Desktop PCs": 142,
+    "Graphics Cards": 1616,
+    "Gaming PCs": 165,
+    "Desktop PCs": 146,
     "Laptops": 800,
-    "Processors": 916,
-    "Memory": 178,
-    "Storage": 186,
-    "Monitors": 174
+    "Processors": 927,
+    "Memory": 179,
+    "Storage": 184,
+    "Monitors": 175
   },
   "byCondition": {
-    "New": 1256,
-    "Brand New": 2,
-    "Open box": 1086,
+    "New": 1258,
+    "Brand New": 3,
+    "Open box": 1090,
     "New – Open box": 4,
     "Opened – never used": 4,
-    "Used": 1258,
-    "Excellent - Refurbished": 273,
-    "Good - Refurbished": 54,
-    "Very Good - Refurbished": 143,
+    "Used": 1257,
+    "Excellent - Refurbished": 285,
+    "Good - Refurbished": 55,
+    "Very Good - Refurbished": 137,
     "Certified refurbished": 3,
-    "Certified - Refurbished": 97
+    "Certified - Refurbished": 96
   },
   "failures": []
 }
