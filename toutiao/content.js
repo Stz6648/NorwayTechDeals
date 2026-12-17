@@ -2,6 +2,100 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "norges-bank-holds-rate-4-5-signals-possible-hike-december-17-2026",
+ "cat": "jingji",
+ "date": "2026-12-17",
+ "title": "房价走势｜央行利率维持4.5%不变，但警告“可能还要加息”：11月通胀3.3%，回到2%目标要等到2029年",
+ "lead": "Norges Bank今天（12月17日）公布今年最后一次利率决定，政策利率保持4.5%不变，符合多数预期；但央行明确表示，按目前形势可能需要再次加息，背房贷的家庭要有心理准备。",
+ "points": [
+  "政策利率维持4.5%：11月按兵不动后，12月再次不变；今年此前已在两次加息后升到这一水平，最近一次在9月",
+  "央行行长Ida Wolden Bache表示，按目前看可能有必要把利率再调高，是否加息取决于经济发展",
+  "11月通胀为3.3%（与去年同月相比），央行预计通胀到2029年才回到2%的目标",
+  "统计局SSB本周早些时候则认为利率已经到顶，预计2027年秋天第一次降息，双方看法不同"
+ ],
+ "body": [
+  "挪威央行Norges Bank周四上午10点宣布，政策利率维持在4.5%不变。这是今年最后一次利率会议。据NTB报道，此前专家普遍预计这次不会调整利率。央行11月也没有动利率，9月那次加息是今年的第二次加息。",
+  "这次决定最值得注意的是央行对未来的表态。据NTB报道，央行行长Ida Wolden Bache说，按目前的情况看，央行认为“可能需要把利率调高”，以便在合理时间内把通胀压回目标；至于最终会不会再加息，要看接下来的经济数据。",
+  "央行给出的理由主要是通胀太高、太顽固：物价上涨已经连续几年高于目标，过去几年企业成本大幅上升，可能会让通胀在未来一段时间内保持在高位，而新信息显示通胀可能比之前预计的持续得更久。11月通胀为3.3%（与去年同月相比）。央行预计通胀要到2029年才回落到2%的目标。",
+  "另一方面，央行也承认经济在逐步降温，产能利用率看起来略低于正常水平，工资增长也在放缓。也就是说，央行在“压通胀”和“别把经济压得太狠”之间权衡，目前更担心的是通胀。",
+  "值得注意的是，统计局SSB本周一发布的经济预测认为利率已经见顶，预计2027年秋天才第一次降息。央行今天的表态则更偏向“可能还要加”，两家机构对明年利率走向的判断不一样，最终以央行后续决定为准。",
+  "对普通家庭来说：浮动利率房贷暂时不会因为这次决定而变化；但如果央行明年真的加息，银行通常会在几周后跟着上调房贷和存款利率。正在考虑买房、或者房贷压力较大的读者，可以提前算一算利率再上升一些时每月要多付多少。",
+  "以上为央行决定和媒体报道的整理，具体以Norges Bank官方公布为准。不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Norges Bank holder renten uendret – varsler renteøkning（2026年12月17日）",
+   "https://www.dagsavisen.no/nyheter/norges-bank-holder-renten-uendret-varsler-renteokning/10688938"
+  ],
+  [
+   "Adresseavisen（NTB）：Norges Bank holder styringsrenten uendret på 4,5 prosent",
+   "https://www.adressa.no/nyheter/innenriks/i/nLwGQQ/norges-bank-holder-styringsrenten-uendret-paa-4-5-prosent"
+  ],
+  [
+   "Xinhua：Norway's central bank keeps policy rate unchanged, signals possible further hike",
+   "https://english.news.cn/20261217/d3643fec75ea4661879290220f71a0f2/c.html"
+  ],
+  [
+   "Norges Bank：Rentebeslutning desember 2026",
+   "https://www.norges-bank.no/tema/pengepolitikk/Rentemoter/2026/desember-2026/"
+  ]
+ ]
+},
+{
+ "slug": "social-media-age-limit-16-law-proposal-store-december-17-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-17",
+ "title": "孩子用社交媒体要设16岁门槛：首相Støre宣布政府周五提交法案，TikTok、Snapchat、Roblox都可能受影响",
+ "lead": "首相Jonas Gahr Støre在周四的半年总结记者会上宣布，政府将在周五（12月18日）提出给社交媒体设16岁年龄限制的法案。家里有孩子的读者值得关注。",
+ "points": [
+  "年龄限制按出生年份算：从孩子满16岁那一年的1月1日起才可以使用",
+  "法案按“对孩子的伤害风险”来界定，所以不只是纯社交媒体，也可能包括游戏和聊天软件；报道举例TikTok、Roblox和Snapchat",
+  "怎么核实年龄由科技公司自己想办法，但必须符合隐私规定；报道没有提到具体用BankID还是别的方式",
+  "法律什么时候生效尚未确认，还要经过议会程序，以官方公布为准"
+ ],
+ "body": [
+  "据NTB报道，首相Jonas Gahr Støre（工党）周四在每半年一次的总结记者会上说，政府将在周五正式提出法案，为社交媒体设立16岁的年龄下限。他称这是一个“里程碑”，会让挪威在欧洲保护儿童上网安全方面走在前面。",
+  "按照报道，年龄限制从孩子满16岁那一年的1月1日开始算，也就是说看的是出生年份，而不是具体生日。由于法案的用词是看服务对孩子有没有“伤害风险”，所以覆盖范围不只限于传统社交媒体，一些游戏和聊天服务也可能被包括进来。报道中点名的典型平台有TikTok、Roblox和Snapchat。",
+  "儿童和家庭大臣Lene Vågslid（工党）表示，现在的数字世界是围绕抓住孩子注意力设计的，孩子容易接触到有害内容，以及来自陌生人的不良联系；她说这部法律能让孩子的数字生活更安全。",
+  "在执行方面，政府把核实用户年龄的责任交给科技公司，由它们找出合适的办法，但必须遵守全部隐私规定。具体用什么技术、平台不遵守会怎样处罚，报道中还没有细节，要等周五法案正式公布。",
+  "国外也有类似做法：报道提到，澳大利亚在2025年12月实行了16岁限制，但目前效果并不理想；英国有类似提案，最快明年5月生效；希腊通过了15岁以下禁用的规定，新年起生效；美国加州的16岁相关法律将于2027年1月1日生效。",
+  "对在挪威的华人家庭来说，这个法案如果通过，孩子用的不少App可能都要做年龄验证。目前只是政府提案，法律何时生效、具体规则如何，以政府和议会正式公布为准。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Støre: Nå kommer lovforslaget om 16-årsgrense for sosiale medier（2026年12月17日）",
+   "https://www.dagsavisen.no/nyheter/store-na-kommer-lovforslaget-om-16-arsgrense-for-sosiale-medier/10689422"
+  ]
+ ]
+},
+{
+ "slug": "research-security-sensitive-technology-competence-centre-december-17-2026",
+ "cat": "yaowen",
+ "date": "2026-12-17",
+ "title": "政府加强“研究安全”：成立敏感技术国家能力中心，5年投入25 mill. kr，人工智能、能源和水下技术在列",
+ "lead": "教育部今天（12月17日）宣布，设立一个关于敏感技术和研究安全的国家能力中心，帮助大学、研究机构和企业判断哪些研究可能被外国用于军事或战略目的。在挪威读书、做科研的华人可以留意后续规则。",
+ "points": [
+  "5年共投入25 mill. kr，由研究理事会Forskningsrådet牵头，与国家安全局NSM和国防研究所FFI协调",
+  "列出六项风险标准：外国行为者的接触、监管控制、军事或战略利用、关键基础设施、经济安全、尊重人的尊严",
+  "举例的技术领域包括人工智能、能源技术（海上、氢能、油气）和水下技术",
+  "公告没有点名具体国家，也没有对大学、研究人员或外国留学生提出新的硬性规定"
+ ],
+ "body": [
+  "据政府网站发布的新闻稿，Kunnskapsdepartementet（教育部）宣布成立一个关于敏感技术和研究安全的国家能力中心。它的任务是积累知识、开发工具，帮助公共和私人机构判断自己的研究和技术是否敏感、风险在哪里。",
+  "这个中心建立在2024–2026年的KVAST项目基础上，该项目专门研究如何评估敏感技术。政府为新中心安排了5年共25 mill. kr的经费，由研究理事会Forskningsrådet负责协调，并与国家安全局NSM和国防研究所FFI合作。",
+  "新闻稿列出了判断一项技术是否敏感的六个标准：是否会被外国行为者接触或获取、是否受监管控制、是否可能被用于军事或战略目的、是否涉及关键基础设施、是否关系经济安全，以及是否涉及对人的尊严的尊重。文中举的例子包括人工智能、能源技术（海上、氢能、油气）和水下技术。",
+  "研究和高等教育大臣Eileen Fugelsnes说，挪威的研究和技术“必须得到更好的保护”。司法和应急大臣Astri Aas-Hansen、国防大臣Tore Sandvik也在新闻稿中发表了看法，其中国防大臣提到要让军方更容易获得研究成果。",
+  "需要说明的是，公告没有点名任何国家，只是笼统地说这些技术可能对其他国家具有安全政策上的意义。公告也没有对大学、研究人员或外国学生规定新的申请程序、截止日期或限制。此前政府已在2025年的白皮书《不确定世界中的安全知识》和今年1月的公告中提出要更好地保护敏感技术。",
+  "对在挪威读研、读博或从事科研工作的华人来说，目前这一消息本身不改变签证或入学规则。今后各校如何落实研究安全审查，以学校和政府正式公布为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Regjeringen styrker arbeidet med sensitive teknologier og forskningssikkerhet（2026年12月17日）",
+   "https://www.regjeringen.no/no/aktuelt/regjeringen-styrker-arbeidet-med-sensitive-teknologier-og-forskningssikkerhet/id3197618/"
+  ]
+ ]
+},
+{
  "slug": "fus-kindergarten-strike-648-employees-56-kindergartens-december-2026",
  "cat": "shenghuo",
  "date": "2026-12-17",
