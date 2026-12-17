@@ -2,6 +2,122 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "yellow-snow-warning-agder-telemark-vestfold-buskerud-ice-nordland-troms-december-18-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-17",
+ "title": "明天（周五）开车注意：Agder、Telemark、Vestfold和Buskerud部分地区发黄色降雪预警，局部15到25厘米；北部Nordland和Troms内陆防结冰",
+ "lead": "气象局Meteorologisk institutt发布黄色降雪预警，从周五（12月18日）13:00到周六13:00，南部四个郡的部分地区可能下15到25厘米雪；北部Nordland和Troms内陆则有冻雨结冰的黄色预警。正好赶上圣诞出行高峰，开车的读者要多留时间。",
+ "points": [
+  "降雪预警：Agder、Telemark、Vestfold和Buskerud部分地区，周五13:00至周六13:00，局部15–25厘米",
+  "雪主要下在海拔约200到500米以上的地方，气象局提醒可能出现难开的路况",
+  "北部：Nordland和Troms内陆发布黄色结冰预警，过冷雨落地结冰，周五雨下在积雪路面上会很滑",
+  "气象局建议预留更多出行时间、使用合适的冬季轮胎；具体预警范围以yr.no和气象局最新发布为准"
+ ],
+ "body": [
+  "据NTB周四中午报道，气象局Meteorologisk institutt对南部几个郡发布了黄色降雪预警（gult farevarsel om snø）。预警时间从周五（12月18日）下午13:00开始，到周六（12月19日）13:00结束。",
+  "预警覆盖Agder、Telemark、Vestfold和Buskerud的部分地区，局部降雪量可达15到25厘米。雪线大致在海拔200到500米，也就是说海边低处可能以雨或雨夹雪为主，而稍高一点的内陆和山区路段更容易积雪。气象局在预警中提醒司机小心驾驶，可能出现难开的路况。",
+  "这次降雪正好碰上圣诞前的出行高峰。Avinor此前说周五是节前机场最忙的一天，不少人也会在周五下午开车回家过节。要走E18、E39、E134等经过这几个郡的路线，或者要开车去山上小屋的读者，最好提前查看路况，尽量避开下雪最大的时段。",
+  "北部方面，据iTromsø周四晚上报道，气象局还对Nordland和Troms的内陆地区发布了黄色结冰预警（gult farevarsel for is）。过冷的雨落到地面会立即结冰，局部可能很难开车；周五降雨落在积雪的路面上，路面也会变得很滑。气象局特别提醒，这种冰可能很难用肉眼看出来。",
+  "实用建议：出门前在yr.no查看所在地区的预警，在Statens vegvesen的路况服务（vegvesen.no/trafikk或电话175）查道路是否封闭或排队通行；车上带好铲雪工具、保暖衣物和充满电的手机。走路的人也要注意防滑。",
+  "预警可能随天气变化而调整、升级或取消，一切以Meteorologisk institutt和yr.no的最新发布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Gult farevarsel om snø i deler av Sør-Norge（2026年12月17日）",
+   "https://www.adressa.no/nyheter/innenriks/i/3B6qGA/gult-farevarsel-om-snoe-i-deler-av-soer-norge"
+  ],
+  [
+   "Radio Haugaland（NTB）：Gult farevarsel om snø i deler av Sør-Norge",
+   "https://radioh.no/gult-farevarsel-om-sno-i-deler-av-sor-norge/"
+  ],
+  [
+   "iTromsø：Nå blir det skumle kjøreforhold（2026年12月17日）",
+   "https://itromso.no/nyheter/s/z0r889/naa-blir-det-skumle-kjoereforhold"
+  ]
+ ]
+},
+{
+ "slug": "datatilsynet-breach-reports-november-700-holiday-attacks-december-17-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-17",
+ "title": "节日前网络攻击暴增：数据保护局11月收到近700起数据泄露报告，约是8、9月的10倍，酒店、订票和航空公司都在其中",
+ "lead": "挪威数据保护局Datatilsynet警告，节日季正是网络攻击高发期。11月收到的个人数据泄露报告接近700起，其中至少500起与网络攻击有关。圣诞前网购、订酒店和机票的读者要格外留心。",
+ "points": [
+  "8月和9月每月约70起报告，10月升到126起，11月猛增到近700起",
+  "至少500起记录在案的事件与数字攻击有关",
+  "受害对象包括酒店、订票平台、航空公司、理发店和学校，大量客户资料外泄",
+  "局长Line Coll称这些数字“令人不安”"
+ ],
+ "body": [
+  "据newsinenglish.no周四报道，挪威数据保护局Datatilsynet表示，圣诞和新年前后是网络攻击的高峰季节。机构收到的个人数据泄露报告（avviksmeldinger）在11月接近700起，而8月和9月每月只有大约70起，相当于翻了约10倍。",
+  "报告数量从10月就开始上升，当月为126起，到了11月才出现大幅跳升。Datatilsynet说，在已记录的事件中，至少有500起涉及数字攻击。",
+  "据报道，被攻击的对象很分散：酒店、订票和预订服务、航空公司、理发店，以及学校都在其中，很多客户数据因此流失。Datatilsynet局长Line Coll表示，这些数字令人不安，攻击正在波及挪威的许多人和机构。",
+  "这对普通人意味着什么？如果你在被攻击的公司留过姓名、邮箱、电话或订单信息，这些资料可能落到骗子手里，随后被用来发送看起来很“真”的诈骗短信或邮件，比如假冒酒店要求“确认订单”、假冒航空公司说“退款需要填写银行卡”等。本站前几天也报道过礼品卡供应商Everspring的数据入侵，以及冒充税务局的“更新税卡”诈骗。",
+  "实用提醒：收到涉及订单、退款、包裹或账户的消息时，不要直接点链接，而是自己打开官方网站或App核对；不要把BankID密码、银行卡验证码告诉任何人；不同网站尽量用不同密码并开启两步验证。如果怀疑自己的资料被泄露，可以联系相关公司，并留意银行账户的异常交易。",
+  "以上内容根据媒体报道整理，数字以Datatilsynet公布为准。"
+ ],
+ "sources": [
+  [
+   "newsinenglish.no：Digital attacks soar as holidays approach（2026年12月17日）",
+   "https://www.newsinenglish.no/2026/12/17/digital-attacks-soar-as-holidays-approach/"
+  ]
+ ]
+},
+{
+ "slug": "oslo-district-heating-pipe-burst-rosenkrantz-gate-december-16-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-17",
+ "title": "Oslo市中心区域供暖热水管爆裂：一名路人被烫成重伤，大片地区一夜没有热水和暖气，六周内第二次",
+ "lead": "周三（12月16日），Oslo市中心Rosenkrantz gate的区域供暖（fjernvarme）热水主管爆裂，一名路过的男子被滚烫的热水严重烫伤，附近一家酒店被疏散，Hafslund Celsio的数千个用户停供到周四凌晨。",
+ "points": [
+  "事发地点在市政厅（Rådhuset）附近的Rosenkrantz gate，现场一度封锁，旁边一家Scandic酒店被疏散",
+  "一名路人被烫成重伤送往Ullevål医院，据报道周四情况严重但没有生命危险",
+  "Oslo大片地区没有热水和暖气，直到周四凌晨4点左右才恢复",
+  "这是六周内Oslo第二起类似事故，Hafslund Celsio将请外部机构调查原因"
+ ],
+ "body": [
+  "据newsinenglish.no周四报道，周三Oslo市中心的Rosenkrantz gate发生区域供暖热水主管爆裂。这条管道属于市政所有的供热公司Hafslund Celsio，爆裂导致数千个用户的热水和暖气供应中断。",
+  "一名路过的男子被喷出的滚烫热水严重烫伤，被送往Ullevål大学医院。据报道，他的情况在周四被描述为严重，但没有生命危险。事发地旁边的一家Scandic酒店被疏散，周边区域也被封锁。",
+  "受影响的范围不小：Oslo大片地区整夜没有热水和暖气，直到周四凌晨4点左右才恢复供应。正值寒冬，对家里有老人和小孩的家庭影响尤其大。",
+  "据报道，这是Oslo在六周内发生的第二起类似事故，上一次是在11月初。Hafslund Celsio表示将启动外部调查，查明这次爆管的原因。调查结果目前尚未公布。",
+  "实用提醒：如果你住的楼使用区域供暖，遇到突然停热水或暖气，可以先看Hafslund Celsio官网或物业通知了解情况；在街上看到地面冒出大量蒸汽或热水，要马上远离，不要靠近查看，并拨打110或112报警。",
+  "以上内容根据媒体报道整理，具体以Hafslund Celsio和警方公布为准。"
+ ],
+ "sources": [
+  [
+   "newsinenglish.no：New water main burst, man injured（2026年12月17日）",
+   "https://www.newsinenglish.no/2026/12/17/new-water-main-burst-man-injured/"
+  ]
+ ]
+},
+{
+ "slug": "economists-expect-rate-hike-march-2027-after-norges-bank-december-17-2026",
+ "cat": "jingji",
+ "date": "2026-12-17",
+ "title": "房价走势｜最新进展：央行按兵不动后，银行经济学家多数预计明年3月加息到4.75%，也有人说1月就可能动",
+ "lead": "今天上午Norges Bank把利率维持在4.5%、同时暗示可能加息后，几家大银行的经济学家下午给出预测：多数认为下一次加息会在明年3月，利率升到4.75%。这是在本站上午报道基础上的新进展。",
+ "points": [
+  "SB1 Markets高级策略师Dane Cekov预计3月加息到4.75%，之后整个2027年保持不变",
+  "Handelsbanken预计3月加息，不排除1月；预计4.75%维持到2027年底，2028年第一季度再降到4.5%（据DN）",
+  "Nordea Markets首席经济学家Kjetil Olsen认为会在“1月或3月”加息",
+  "央行行长Ida Wolden Bache说，是否加息取决于经济怎么发展；以上均为预测，不构成投资建议"
+ ],
+ "body": [
+  "本站上午报道了Norges Bank今年最后一次利率决定：政策利率维持4.5%，但央行表示按目前形势可能需要再加息。新在哪里：据NTB周四中午报道，几家主要银行的经济学家随后给出了对下一步的具体判断。",
+  "SB1 Markets的高级策略师Dane Cekov预计，央行会在明年3月把利率上调到4.75%，然后在2027年剩下的时间里保持不变。",
+  "据NTB引述Dagens Næringsliv的报道，Handelsbanken同样预计3月加息，但也不排除1月就动手；该行预计4.75%的利率会维持到2027年底，到2028年第一季度再降回4.5%。Nordea Markets的首席经济学家Kjetil Olsen则认为，利率会在1月或3月上调。",
+  "央行方面，行长Ida Wolden Bache表示，是否真的需要加息，要看经济接下来怎么发展。也就是说，银行经济学家的看法只是预测，并非央行已经做出的决定；本周早些时候统计局SSB还认为利率已经见顶，各方判断并不一致。",
+  "对背房贷的家庭来说，如果明年真的加息0.25个百分点，银行一般会在几周后跟进上调浮动房贷利率。可以按自己的贷款余额粗算一下：贷款越多，每月多付的利息越多，提前做好预算会更从容。",
+  "下一次利率决定的具体日期以Norges Bank官网公布为准。本文只整理公开报道中的预测，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Ekspertene tror på renteheving i mars（2026年12月17日）",
+   "https://www.adressa.no/nyheter/innenriks/i/ezPa2g/ekspertene-tror-paa-renteheving-i-mars"
+  ]
+ ]
+},
+{
  "slug": "norges-bank-holds-rate-4-5-signals-possible-hike-december-17-2026",
  "cat": "jingji",
  "date": "2026-12-17",
