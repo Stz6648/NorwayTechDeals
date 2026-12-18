@@ -2,6 +2,172 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "ukraine-collective-protection-extended-7-years-prop-42-l-december-18-2026",
+ "cat": "yimin",
+ "date": "2026-12-18",
+ "title": "乌克兰难民集体保护最长从5年延到7年：政府今天向议会提交修法，居留仍是临时性质，不能转永居",
+ "lead": "政府在今天（12月18日）的内阁会议上提出修改移民法（utlendingsloven），把乌克兰难民“临时集体保护”可以发放的最长年限从5年提高到7年。最早一批来挪威的乌克兰人明年3月就满5年。",
+ "points": [
+  "法案编号Prop. 42 L (2026–2027)，由司法与应急部提出，还需要议会表决通过",
+  "原因：2022年全面入侵后最早来的乌克兰人到2027年3月将满5年，现行法律不允许再延长",
+  "延长后的居留仍是临时居留，不会因此获得永久居留权",
+  "政府可以在7年期满前决定提前结束这项安排，具体以UDI和政府公告为准"
+ ],
+ "body": [
+  "据NTB报道，政府周五（12月18日）提出修法建议，把对乌克兰难民的“临时集体保护”（midlertidig kollektiv beskyttelse）最长期限从5年延长到7年。相关法案Prop. 42 L已在当天的内阁会议（statsråd）上通过，接下来交给议会审议。",
+  "为什么现在要改？按现行移民法，这种集体保护下的居留最多只能给5年。2022年俄罗斯全面入侵乌克兰后，第一批来到挪威的人将在2027年3月满5年。如果不修法，这部分人的居留到时将无法再按原来的方式延长。",
+  "需要注意的是，政府强调，即使延长，这种居留仍然是临时性质，不会直接带来永久居留权。NTB援引的说法是：这项安排一直有效，直到政府决定取消为止——也就是说，政府也可以在满7年之前就提前结束。",
+  "此前政府已经宣布，集体保护安排在2027年不会取消（UDI在秋季也发布过相关通知）。今天的修法建议则是在法律层面给“满5年以后怎么办”留出空间。",
+  "对在挪威的乌克兰朋友、同事或租客来说，最实际的一点是：明年3月前后居留到期的人，后续延长办法要等议会表决和UDI的具体通知，目前还不能当成已经确定。",
+  "此外，同一天内阁还批准了另一项移民法修改（关于与未成年子女的家庭团聚），将在2027年2月1日生效，本站另有文章介绍。"
+ ],
+ "sources": [
+  [
+   "Regjeringen vil gi fordrevne ukrainere lengre opphold (Adresseavisen/NTB)",
+   "https://www.adressa.no/nyheter/innenriks/i/wd8x9n/regjeringen-vil-gi-fordrevne-ukrainere-lengre-opphold"
+  ],
+  [
+   "Offisielt fra statsråd 18. desember 2026 (regjeringen.no)",
+   "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-18.-desember-2026/id3197912/"
+  ],
+  [
+   "Avvikler ikke kollektiv beskyttelse i 2027 (UDI)",
+   "https://www.udi.no/aktuelt/avvikler-ikke-kollektiv-beskyttelse-i-2027/"
+  ]
+ ]
+},
+{
+ "slug": "family-reunification-children-new-rules-february-1-2027",
+ "cat": "yimin",
+ "date": "2026-12-18",
+ "title": "移民规则｜与未成年子女家庭团聚的新规定明年2月1日生效：孩子成年后自己成家，父母和兄弟姐妹可能被拒",
+ "lead": "国王在今天的内阁会议上批准了议会12月8日通过的移民法修改，涉及父母和兄弟姐妹来挪威与未成年孩子团聚的规则，生效日期定为2027年2月1日。",
+ "points": [
+  "新法生效日：2027年2月1日（据12月18日内阁会议公告，以官方为准）",
+  "按政府原提案：在挪威的孩子如果已经结婚、同居等组建了自己的家庭，父母和兄弟姐妹的团聚申请可被拒绝",
+  "按原提案：获得保护的无人陪伴未成年人，如果团聚不符合“孩子的最大利益”，也可拒绝",
+  "按原提案：只有一方父母获批时，未成年兄弟姐妹来团聚需要另一方同意"
+ ],
+ "body": [
+  "据政府12月18日公布的内阁会议（statsråd）决定，议会12月8日通过的移民法修改（主题为“与子女的家庭团聚等”）已获国王批准，从2027年2月1日起生效。",
+  "这项修法来自司法与应急部6月提交的Prop. 108 L (2025–2026)。按政府当时的新闻稿，修改主要有三点。第一，现在的情况是：未成年人在申请处理期间满18岁并结婚或同居，父母和兄弟姐妹仍然有权获得居留；新规下，如果在挪威的这个人已经组建了自己的小家庭，父母和兄弟姐妹的申请可以被拒绝。",
+  "第二，针对获得庇护或集体保护的无人陪伴未成年人：如果与父母、兄弟姐妹团聚不符合孩子的最大利益（barnets beste），例如可能让孩子面临暴力、虐待或严重忽视，可以拒绝发放居留。",
+  "第三，如果只有一方父母获得在挪威的居留，未成年的兄弟姐妹要来团聚时，需要满足“同意”要求，目的是避免移民规则被用来绕过父母之间的监护权纠纷或造成带走孩子的情况。",
+  "需要提醒的是，以上内容依据的是政府的提案；议会最终通过的条文细节和UDI的执行办法，请以Lovdata上的正式法律文本和UDI通知为准。已经递交、正在处理中的申请如何适用新规，目前我们没有查到明确说明。",
+  "如果你或家人正打算申请这类家庭团聚，建议在2月1日前后留意UDI网站的更新，必要时咨询律师或相关机构。"
+ ],
+ "sources": [
+  [
+   "Offisielt fra statsråd 18. desember 2026 (regjeringen.no)",
+   "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-18.-desember-2026/id3197912/"
+  ],
+  [
+   "Ap-regjeringen foreslår endringer i regelverket for familiegjenforening (regjeringen.no, 19.06.2026)",
+   "https://www.regjeringen.no/no/aktuelt/ap-regjeringen-foreslar-endringer-i-regelverket-for-familiegjenforening/id3166960/"
+  ]
+ ]
+},
+{
+ "slug": "social-media-age-limit-bill-prop-40-l-submitted-december-18-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-18",
+ "title": "最新进展：社交媒体16岁门槛法案今天正式送交议会，按年份算——满16岁那一年的1月1日起才能用",
+ "lead": "昨天首相宣布的社交媒体年龄限制法（so-me-loven）今天在内阁会议上正式通过并送交议会。新在哪里：法案文本已公布，年龄按“出生年份”计算，并只针对被认定为“有害”的平台。",
+ "points": [
+  "法案编号Prop. 40 L (2026–2027)，12月18日内阁批准，接下来由议会审议",
+  "年龄线：孩子在满16岁那一年的1月1日之前，不应使用“有害的社交媒体”",
+  "据NTB，按目前的运作方式，TikTok、Snapchat、Roblox属于会受影响的典型平台；有害的游戏和聊天服务也可能被涵盖",
+  "据儿童与家庭大臣Lene Vågslid公开说法，如议会通过，计划2027年7月1日生效，以官方为准"
+ ],
+ "body": [
+  "本站昨天报道了首相Støre宣布政府将提交社交媒体年龄限制法案。今天（12月18日）该法案已在内阁会议上获批，以Prop. 40 L (2026–2027)的编号送交议会。",
+  "和昨天相比，新的信息主要是法案的基本框架。按政府公布的摘要，年龄不是按生日算，而是按年份算：孩子要到满16岁那一年的1月1日起，才可以使用被认定为“有害”的社交媒体。也就是说，同一年出生的孩子会在同一天“解禁”。",
+  "法律只针对被认为有风险、有害的服务，而不是所有网络平台。据NTB报道，按目前的运作方式，TikTok、Snapchat和Roblox被列为典型会受影响的平台；由于法律以“伤害风险”为标准，一些游戏和聊天服务也可能被包括在内。",
+  "年龄怎么核实？据NTB报道，政府的说法是由平台公司自己找办法确认用户年龄，并且必须符合隐私保护规定。法案是否规定了具体的验证方式（例如是否使用BankID）、由哪个机构监管、违规如何处罚，我们目前没有查到确切说明，以议会审议和正式法律文本为准。",
+  "儿童与家庭大臣Lene Vågslid表示，这部法律是为了让孩子的数字生活更安全。据家长组织网站Barnevakten援引她的公开说法，如果议会通过，法律计划在2027年7月1日生效。",
+  "对家长来说，目前一切照旧；法律还需议会表决。可以趁假期和孩子聊聊常用的App和使用时间，等正式规则出台后再相应调整。"
+ ],
+ "sources": [
+  [
+   "Prop. 40 L (2026–2027) Lov om aldersgrense for bruk av sosiale medier (regjeringen.no)",
+   "https://www.regjeringen.no/no/dokumenter/prop.-40-l-20262027/id3197528/"
+  ],
+  [
+   "Fredag kommer lovforslaget om 16-årsgrense for sosiale medier (Utdanningsnytt/NTB)",
+   "https://www.utdanningsnytt.no/ntb-sosiale-medier/fredag-kommer-lovforslaget-om-16-arsgrense-for-sosiale-medier/513162"
+  ],
+  [
+   "Glad for at det endelig kommer en lov om sosiale medier (Barnevakten)",
+   "https://www.barnevakten.no/lov-om-aldersgrenser-18-desember/"
+  ]
+ ]
+},
+{
+ "slug": "mineral-act-national-security-regulation-sydvaranger-december-18-2026",
+ "cat": "jingji",
+ "date": "2026-12-18",
+ "title": "矿产资源也要查“国家安全”：政府提出新规可要求企业交资料、附加条件甚至吊销许可；同时研究补贴重启Kirkenes的Sydvaranger铁矿",
+ "lead": "贸工部今天连发两条矿业消息：一是矿产法（minerallova）国家安全新规开始公开征求意见；二是政府希望帮助Kirkenes附近的Sydvaranger矿重新开工，正在研究国家投资补贴。",
+ "points": [
+  "新规草案：当局可要求矿企提供信息、限制进入某些区域、给许可附加条件、暂停作业，必要时拒批申请或撤销许可",
+  "评估风险时会看企业位置、基础设施、矿产对供应安全的重要性，以及谁控制或影响这家企业",
+  "Sydvaranger：政府研究给业主公司Grangex投资补贴，前提是项目资金全部到位；国家不会成为股东",
+  "如采用补贴方案，可能在2027年修订预算时提交议会；具体金额尚未公布"
+ ],
+ "body": [
+  "贸工部（Nærings- og fiskeridepartementet）12月18日宣布，把一项矿产法下关于国家安全的新规草案（forskrift）送出公开征求意见。目的是确保采矿活动不与国家安全利益冲突。",
+  "按草案，如有需要，当局可以要求企业提供信息、限制进入特定区域、给许可加上条件，或临时叫停作业；更严重时可以拒绝申请，或撤销相关许可和经营许可（driftskonsesjon）。在判断风险时，会综合考虑企业所在位置、相关基础设施、该矿产对供应安全有多重要，以及哪些方面控制或影响这家公司。",
+  "贸易大臣Cecilie Myrseth说，挪威既需要更多矿产开采，也需要对战略资源有良好控制。这条新规与本周二（12月16日）送出征求意见的外国投资审查新法相互配套，后者也把战略性矿产列入审查范围。新规何时生效，目前没有公布，以政府最终决定为准。",
+  "同一天，政府还表示希望帮助Finnmark地区Kirkenes附近的Sydvaranger铁矿恢复生产，正在研究向矿主公司Grangex提供国家投资补贴（investeringstilskudd）。条件是整个项目的资金必须全部落实并真正建成。",
+  "贸工部将直接与公司对话，并就国家援助规则征询欧洲自由贸易联盟监督局（ESA）的意见。如果最终采用补贴方案，可能随2027年修订国家预算提交议会。政府强调国家不会入股，私人所有仍是挪威企业的主要原则。补贴金额目前没有公布。",
+  "以上为政策动态介绍，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Vil styrke kontrollen med norske mineralressursar (NFD via NTB Kommunikasjon)",
+   "https://kommunikasjon.ntb.no/pressemelding/19182175/vil-styrke-kontrollen-med-norske-mineralressursar?lang=no"
+  ],
+  [
+   "Regjeringen ønsker aktivitet i Sydvaranger gruve (regjeringen.no)",
+   "https://www.regjeringen.no/no/aktuelt/regjeringen-onsker-aktivitet-i-sydvaranger-gruve/id3197945/"
+  ]
+ ]
+},
+{
+ "slug": "china-visa-free-norway-extended-2028-ud-travel-info",
+ "cat": "zhongbei",
+ "date": "2026-12-18",
+ "title": "挪威护照去中国免签延长到2028年底：外交部旅行信息已更新，最多停留30天，工作和留学仍要签证",
+ "lead": "中国对挪威等北欧国家普通护照的30天免签政策原定今年12月31日到期。挪威外交部（UD）在12月2日更新的旅行信息中写明，免签规定延续到2028年12月31日。",
+ "points": [
+  "适用：挪威公民赴华经商、旅游、探亲访友和过境，停留不超过30天，出发前无需办签证",
+  "有效期：至2028年12月31日（据UD旅行信息，12月2日更新）",
+  "工作、留学、记者采访或停留超过30天，仍需提前办理签证",
+  "中国9月15日起施行的出入境新规：入境时可能被要求出示与来访目的相符的材料"
+ ],
+ "body": [
+  "圣诞和春节假期临近，不少有挪威护照的华人家庭会带孩子回国探亲。好消息是，原本在2026年12月31日到期的临时免签政策已经延长。",
+  "挪威外交部的中国旅行信息页面（最后更新日期为2026年12月2日）写明：挪威公民前往中国经商、旅游、探亲访友和过境，停留不超过30天的，出发前不需要申请签证，相关规定一直有效到2028年12月31日。旅游媒体flysmart24在12月3日也报道了这一消息，并援引UD说法称，延期涉及50个国家，北欧五国都在其中。",
+  "需要注意的是，免签不包括工作、学习、新闻采访，也不包括停留超过30天的情况，这些仍需按规定办理相应签证。持中国护照或其他国家护照的家庭成员，按各自护照的规定办理。UD页面还提醒，入境后需按规定在24小时内到当地派出所办理住宿登记（住酒店一般由酒店代办）。",
+  "另外，据Travel News Norge此前报道，中国新的出入境管理规定已于2026年9月15日起施行，边检可以要求旅客提供与申报来访目的相符的证明材料。提供虚假信息或材料的，可能被禁止入境1到5年。",
+  "UD表示，免签信息会在中国驻挪威大使馆网站上更新。出行前请再核对一次最新规定，以中国使馆和挪威外交部公布为准。"
+ ],
+ "sources": [
+  [
+   "Kina – reiseinformasjon (regjeringen.no / Utenriksdepartementet)",
+   "https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_kina/id2414833/"
+  ],
+  [
+   "Utvidet visumfrihet for nordmenn (flysmart24, 03.12.2026)",
+   "https://flysmart24.no/2026/12/03/utvidet-visumfrihet-for-nordmenn/"
+  ],
+  [
+   "Nye Kina-regler: Visumfriheten består, men kontrollen skjerpes (Travel News Norge)",
+   "https://travelnews.no/nyheter/nye-kina-regler-visumfriheten-bestar-men-kontrollen-skjerpes/"
+  ]
+ ]
+},
+{
  "slug": "waterworks-access-requests-municipalities-wait-december-18-2026",
  "cat": "yaowen",
  "date": "2026-12-18",
