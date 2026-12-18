@@ -2,6 +2,98 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "christmas-driving-survey-vegvesen-slippery-roads-december-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-18",
+ "title": "周末开车回家过节注意：约130万人要离家过圣诞，道路局调查显示近三成司机担心路滑；南部降雪预警持续到周六13:00",
+ "lead": "圣诞出行高峰进入第一个周末。国家道路局（Statens vegvesen）本周公布的调查显示，约130万人计划在别处过圣诞，其中一半开车；道路局和交通大臣提醒，冬季路面要主动降速。",
+ "points": [
+  "调查：约十分之三的人圣诞要出行，其中一半开车；约130万人打算在外地过节",
+  "开车出行的人里29%担心路滑，12%担心道路封闭",
+  "Agder、Telemark、Vestfold和Buskerud部分地区的黄色降雪预警有效到周六（12月19日）13:00，局部15到25厘米",
+  "出发前查看天气和Vegvesen trafikk应用里的实时路况，多留时间，以官方信息为准"
+ ],
+ "body": [
+  "国家道路局在12月16日发布了一份圣诞出行调查。按调查结果，大约每10个人里有3个会在圣诞期间出行，其中一半选择开车；全国约有130万人计划在自己住的地方以外过节。",
+  "开车的人最担心的是路滑：29%的受访司机表示比较担心或非常担心路面湿滑，12%担心道路被封。调查还显示，女性比男性更担心路滑（约40%对20%）。三分之二的司机说遇到冬季路况时总是或通常会降速，最主要的原因是路面滑、抓地力差，其次是视线不好。",
+  "道路局局长（vegdirektør）Ingrid Dahl Hovland提醒，许多人同时上路时，提前规划格外重要。交通大臣Kamzy Gunaratnam则强调，限速只是允许的最高速度，并不代表路滑时那个速度是安全的。",
+  "这个周末天气也不省心。气象局（Meteorologisk institutt）对Agder、Telemark、Vestfold和Buskerud部分地区发布的黄色降雪预警，从周五13:00持续到周六13:00，局部可能有15到25厘米新雪，雪线大多在海拔200到500米。气象局说这可能导致开车困难。",
+  "给读者的实用建议：出发前在yr.no看预警、在Vegvesen trafikk应用或vegvesen.no查看路况和山口封闭情况；冬胎和雪刷、玻璃水要准备好；山区路段可能临时实行车队通行（kolonnekjøring）或封路，具体以道路局实时信息为准。",
+  "坐飞机或火车的读者也要预留时间：节前机场和车站人多，东部火车本身已经减班，出行前请查看Avinor、Vy等官方渠道的最新信息。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen: Full fart mot jul – men ikke på veien",
+   "https://www.vegvesen.no/om-oss/presse/aktuelt/2026/12/full-fart-mot-jul--men-ikke-pa-veien"
+  ],
+  [
+   "NTB/Adresseavisen: Gult farevarsel om snø i deler av Sør-Norge",
+   "https://www.adressa.no/nyheter/innenriks/i/3B6qGA/gult-farevarsel-om-snoe-i-deler-av-soer-norge"
+  ]
+ ]
+},
+{
+ "slug": "forest-protection-41-areas-190-km2-december-18-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-18",
+ "title": "政府新保护41片森林、共190平方公里：涉及10个郡，全国受保护森林比例接近5.7%",
+ "lead": "政府今天（12月18日）决定再保护41片森林，总面积约190平方公里，分布在10个郡。议会定下的目标是保护全国10%的森林，目前接近5.7%。",
+ "points": [
+  "新保护区分布在Agder、Buskerud、Innlandet、Møre og Romsdal、Rogaland、Telemark、Trøndelag、Vestfold、Vestland和Østfold",
+  "面积约190平方公里，据NTB说大致相当于Bærum市的面积",
+  "气候与环境部说，2021年以来共保护了442片森林，其中110片是今年",
+  "保护区一般限制砍伐和建设，徒步、摘浆果等日常户外活动通常不受影响，具体以各保护区规定为准"
+ ],
+ "body": [
+  "据NTB报道，政府周五宣布对41片森林实行保护，面积合计约190平方公里，覆盖10个郡。今天内阁会议（statsråd）的官方记录也显示，气候与环境部为35片森林新设保护规定，并修改了另外6个保护区的规定。",
+  "气候与环境大臣Sigrun Aasland（工党）说，森林保护是“我们手里最有效的措施”。NTB的报道提到，挪威受威胁的物种中接近一半生活在森林里。",
+  "这次的保护区中，Innlandet郡跨Engerdal和Trysil的Engerlia自然保护区登记了约6,800条红色名录物种记录。Trøndelag有两处是扩大已有保护区：Orkland的Resdalen和Trondheim的Leira。",
+  "从数字看，议会的目标是保护全国10%的森林，目前达到接近5.7%。按气候与环境部的说法，2021年以来已经保护了442片森林，今年就有110片。",
+  "对普通居民来说，自然保护区（naturreservat）主要限制砍伐、修路和建房等活动。挪威的“自由通行权”（allemannsretten）下，徒步、滑雪、摘蘑菇浆果一般仍然可以，但个别保护区可能有特别规定（例如某些季节限制进入或不准生火），去之前可以查看当地标识或Naturbase等官方信息。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen: Over 40 nye skogområder vernes",
+   "https://www.adressa.no/nyheter/innenriks/i/xJ45bl/over-40-nye-skogomraader-vernes"
+  ],
+  [
+   "Regjeringen: Offisielt fra statsråd 18. desember 2026",
+   "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-18.-desember-2026/id3197912/"
+  ]
+ ]
+},
+{
+ "slug": "statsrad-december-18-2026-new-laws-january-1-2027",
+ "cat": "yaowen",
+ "date": "2026-12-18",
+ "title": "今天内阁会议还批了哪些事：一批新法律获国王签署，多数1月1日生效；Longyearbyen游客费规定也已定下",
+ "lead": "除了社交媒体年龄门槛和乌克兰难民保护期等已报道的法案，12月18日的内阁会议还签署了一批议会已通过的法律，并通过了几项规定和任命。多数法律从2027年1月1日起生效，以官方公布为准。",
+ "points": [
+  "会计法（regnskapsloven）简化修改、替代燃料基础设施法等获得签署，官方记录显示多数1月1日生效",
+  "移民拘留中心（utlendingsinternat）将从警方转交给监狱管理系统负责",
+  "政府向议会提议批准世贸组织（WTO）电子商务协定",
+  "Svalbard的Longyearbyen游客费（besøksbidrag）规定已由贸易与渔业部定下，具体金额和开始日期以官方公布为准"
+ ],
+ "body": [
+  "每周五的内阁会议（statsråd）由国王主持，会上正式签署议会通过的法律、提交新法案和通过规定。今天会议最受关注的两项——社交媒体16岁门槛法案和乌克兰难民集体保护最长延到7年——本站已另有报道。下面整理其他与生活和工作有关的事项。",
+  "一批法律获得签署（sanksjon）。按政府官网的会议记录，其中包括简化会计法的修改、关于替代燃料基础设施（如充电和加氢设施）的新法律，以及把移民拘留中心从警方移交给监狱管理系统（kriminalomsorgen）的修改。官方记录显示这些法律中多数从2027年1月1日起生效；已报道过的家庭团聚新规则则从2月1日起生效。",
+  "新提交给议会的法案还有：调整驻外使领馆本地雇员的社保（folketrygd）规定、证券法修改，以及请议会同意批准WTO电子商务协定。这些还需要议会审议。",
+  "Svalbard方面，贸易与渔业部通过了Longyearbyen游客费的规定。政府今年3月发出征求意见稿时提出的方案是：住宿每晚收60 kr（或按房价的3%），邮轮乘客每人收180 kr，收入归Longyearbyen地方政府。最终定下的金额和开始收取的日期，官方记录里没有写明，请以政府和Longyearbyen lokalstyre的正式公布为准。",
+  "此外，会议还任命了新的驻Canberra大使，并决定把按Nairobi公约清除沉船的职责从气候与环境部转到贸易与渔业部。",
+  "提醒：以上是根据政府官网会议记录整理的概要，法律的具体条文和生效时间请以Lovdata和各部委公告为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen: Offisielt fra statsråd 18. desember 2026",
+   "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsrad-18.-desember-2026/id3197912/"
+  ],
+  [
+   "Regjeringen: Besøkende skal bidra – Innfører besøksbidrag i Longyearbyen（2026年3月3日）",
+   "https://www.regjeringen.no/no/aktuelt/besokende-skal-bidra-innforer-besoksbidrag-i-longyearbyen/id3150743/"
+  ]
+ ]
+},
+{
  "slug": "ukraine-collective-protection-extended-7-years-prop-42-l-december-18-2026",
  "cat": "yimin",
  "date": "2026-12-18",
