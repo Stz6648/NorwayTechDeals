@@ -2,6 +2,252 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "refugee-secondary-moving-restriction-hearing-march-2027",
+ "cat": "yimin",
+ "date": "2026-12-19",
+ "title": "难民搬家可能受限最长十年：政府把两种方案送去征求意见，收入未达2.8G（382,338 kr）不能随意搬到别的市",
+ "lead": "劳动和融入部12月14日公布，想限制有难民背景的人从安置市搬走，一种方案甚至禁止搬进部分“福利压力大”的地区。征求意见截止到2027年3月15日，目前还只是提案。",
+ "points": [
+  "方案一：没能自立的难民最长十年内不能搬离安置市，入籍或自立后解除",
+  "方案二：五年内不能搬离安置市，另外最长十年不能搬进部分地区；据NRK报道，可能涉及34个市",
+  "“自立”的标准：本人收入至少2.8G（382,338 kr），有配偶、同居伴侣或孩子的至少3.2G（436,957 kr）",
+  "征求意见截止2027年3月15日，最终是否实行、何时实行以政府和议会决定为准"
+ ],
+ "body": [
+  "挪威劳动和融入部（Arbeids- og inkluderingsdepartementet）12月14日把一项修改《融入法》（integreringsloven）的提案送出征求意见，目的是限制所谓“二次迁移”（sekundærflytting）——也就是难民在被安置到某个市之后，又自行搬到别的地方。",
+  "政府提出了两个备选方案。第一种是“迁出限制”：没能经济自立的人，在最长十年内不能搬离最初的安置市，拿到挪威国籍或实现自立后限制取消。第二种是组合方案：五年内不能搬离安置市，同时在最长十年内不能搬进某些特定地区。",
+  "按政府新闻稿，第二种方案针对的是二次迁入居民比例至少50%、而且难民领取的社会救济占该市救济总支出一半以上的地区，与至少两个这类市相邻的市也算在内。据NRK报道（经iNyheter转述），这一方案可能涉及34个市，但政府新闻稿没有公布名单。在这一方案下，只有工作收入能算作自立，读书不算。",
+  "两种方案的自立标准相同：本人收入至少2.8倍国民保险基数（2.8G，约382,338 kr）；有配偶、同居伴侣或孩子的，至少3.2G（约436,957 kr）。据iNyheter援引NRK的报道，遇到暴力、威胁、严重健康问题或涉及孩子最大利益等情况，可能有例外，具体以最终规定为准。",
+  "政府的理由是：安置八年后，大约五分之二的难民已经搬离第一个安置市，很多人搬到Østlandet的中心城市。劳动和融入大臣Kjersti Stenseng（工党）说，目的是让更多难民就业，避免生活困难问题在少数地区集中。",
+  "各方意见不一。据报道，进步党（Frp）的Erlend Wiborg认为提案力度不够；难民组织Noas则认为两种方案都可能与挪威的国际义务相冲突。",
+  "对读者来说：这项提案针对的是有难民背景、通过政府安置的人，不涉及工作、留学或家庭团聚居留。现在还在征求意见阶段（截止2027年3月15日），之后要经过议会，最终内容和生效时间以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no: Foreslår å begrense sekundærflytting",
+   "https://www.regjeringen.no/no/aktuelt/regjeringen-sender-na-pa-horing-forslag-om-a-begrense-sekundarflytting-for-personer-med-flyktningbakgrunn-i-inntil-ti-ar/id3197167/"
+  ],
+  [
+   "iNyheter: Regjeringen vil begrense flyktningers flytting",
+   "https://inyheter.no/14/12/2026/regjeringen-vil-begrense-flyktningers-flytting-34-kommuner-kan-fa-tilflyttingsstopp/"
+  ]
+ ]
+},
+{
+ "slug": "food-margins-konkurransetilsynet-report-december-18-2026",
+ "cat": "jingji",
+ "date": "2026-12-19",
+ "title": "超市到底赚多少？竞争管理局调查2020–2025年食品利润：毛利超过50%的商品占营业额12%，自有品牌肉类和海鲜常常亏本卖",
+ "lead": "受贸工部委托，竞争管理局（Konkurransetilsynet）把供应商和连锁超市在每种商品上的利润率摸了一遍。贸工大臣Cecilie Myrseth 12月18日公布结果，说长远看有助于降低食品价格。",
+ "points": [
+  "毛利率超过50%的商品，占2020–2025年食品营业额的12%",
+  "糖果、巧克力和零食利润率高；连锁店自有品牌的肉、鸡肉和海鲜有相当一部分是亏本卖",
+  "品牌商品的利润率在下降，自有品牌的利润率在上升，但仍低于品牌商品",
+  "报告是现状调查，没有直接改变价格；后续措施以政府公布为准"
+ ],
+ "body": [
+  "挪威人常抱怨食品贵，但钱到底被谁赚走了？贸工部（Nærings- og fiskeridepartementet）12月18日公布了竞争管理局完成的一份调查，第一次按具体商品比较了供应商和连锁超市在2020年到2025年间的利润率。",
+  "主要发现：毛利率超过50%的商品，占这期间营业额的12%；同时也有一些商品是赔钱卖的。连锁店自己的品牌（如各超市的“自有品牌”）里，肉类、鸡肉和海鲜有很大一部分售价低于成本。",
+  "利润高的集中在糖制品、巧克力和零食。也就是说，超市在一部分基本食品上用低价吸引顾客，在另一些商品上赚得更多。",
+  "趋势方面，品牌商品的利润率在这几年有所下降，连锁店自有品牌的利润率则在上升，不过仍然低于品牌商品。",
+  "贸工大臣Cecilie Myrseth（工党）表示，高物价大家在钱包上感受很明显，更透明的信息长远可能有助于降低食品价格、增加选择。报告本身不改变任何价格，政府是否会据此出台新的规定，目前尚未确认。",
+  "对普通家庭来说，这份调查印证了一个常见的省钱思路：零食和甜食往往是超市利润最高的部分，而自有品牌的基本食品通常更便宜。报告全文可在政府网站下载。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no: Ny kartlegging viser store forskjeller i marginer på matvarer",
+   "https://www.regjeringen.no/no/aktuelt/ny-kartlegging-viser-store-forskjeller-i-marginer-pa-matvarer/id3198052/"
+  ]
+ ]
+},
+{
+ "slug": "e134-haukelifjell-convoy-driving-christmas-december-18-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-19",
+ "title": "E134 Haukelifjell周五下午实行车队通行：恶劣天气下翻山要排队，道路局提醒加满油、带上保暖衣物和食物",
+ "lead": "圣诞出行高峰的第一个周末，连接Haugaland和Østlandet的E134在Haukelifjell山段因天气恶劣实行车队通行（kolonnekjøring）。周末开车东西往返的读者出发前务必查看实时路况。",
+ "points": [
+  "12月18日（周五）15:24起，E134在Haukelitunnelen到Liamyrane bom之间实行车队通行",
+  "预报Haukeliseter以东一天内有15到25厘米新雪",
+  "这段山路长33.3公里，最高海拔1,111米，平均每年封闭约16天",
+  "装备不足的车辆可能被劝返；车队和封路随时变化，以道路局实时信息为准"
+ ],
+ "body": [
+  "据Radio Haugaland援引Haugesunds Avis的报道，西部道路交通中心（Vegtrafikksentralen Vest）12月18日（周五）15:24通报，E134在Haukelitunnelen和Liamyrane bom之间实行车队通行，原因是山区天气恶劣。当天早些时候气象部门预报，Haukeliseter以东一天之内有15到25厘米的新雪。",
+  "车队通行的意思是：车辆在山口两端集中，由扫雪车或引导车带队一起翻山。车多的时候可能要排很久的队。",
+  "国家道路局（Statens vegvesen）提醒，繁忙日子里可能要长时间等待，出发前要加满油或充满电，带上保暖衣物、吃的和喝的；装备不足（比如没有合适冬胎）的车辆可能被拒绝放行。",
+  "Haukelifjell山段（Liamyrane到Tyrveli）全长33.3公里，最高点海拔1,111米。按道路局的数据，这里平均每年封闭约16天，冬季天气一变就可能临时封路或改为车队通行。",
+  "如果天气不好，也可以考虑其他东西向路线。道路局此前公布，圣诞期间rv. 52 Hemsedalsfjellet和E16 Lærdalstunnelen全天开放，但山区路段同样可能因天气实行车队通行。",
+  "建议：出发前在vegvesen.no的交通信息页面或Vegvesen trafikk应用查看实时路况和摄像头画面，也可拨打175询问。本文信息为周五下午的情况，之后的变化以道路局实时信息为准。"
+ ],
+ "sources": [
+  [
+   "Radio Haugaland: Uvær førte til kolonnekjøring over Haukelifjell",
+   "https://radioh.no/uvaer-forte-til-kolonnekjoring-over-haukelifjell/"
+  ],
+  [
+   "Statens vegvesen: Enklere å kjøre øst–vest i julen",
+   "https://www.vegvesen.no/nn/vegprosjekt/riksveg/rv52hemsedal/nyhetsarkiv/hjem-til-jul-enklere-a-kjore-ostvest-i-julen"
+  ]
+ ]
+},
+{
+ "slug": "child-care-police-certificate-expanded-hearing-march-2027",
+ "cat": "shenghuo",
+ "date": "2026-12-19",
+ "title": "和孩子打交道的工作，无犯罪证明要查更多罪名：司法部提议加入强迫婚姻、有组织犯罪等，征求意见到3月20日",
+ "lead": "在幼儿园、学校、体育俱乐部等地方和孩子打交道，通常要交“儿童照护无犯罪证明”（barneomsorgsattest）。司法和应急部12月16日提议扩大证明上显示的罪名范围。",
+ "points": [
+  "拟新增罪名包括：有组织犯罪相关罪行、强迫婚姻、奴役、女性割礼、与16岁以下者结婚、针对未成年人的“扭转治疗”、拉皮条等",
+  "部分严重暴力、威胁、非法拘禁和利用儿童犯罪等也拟列入",
+  "专科医疗和牙科服务中照护智力障碍者的人员，也拟要求提交这种证明",
+  "征求意见截止2027年3月20日，目前只是提案"
+ ],
+ "body": [
+  "司法和应急部（Justis- og beredskapsdepartementet）12月16日发布征求意见稿，提议扩大barneomsorgsattest上会显示的罪名。这种证明由警察签发，从事与未成年人相关的工作或志愿活动时经常需要提交，例如幼儿园、学校、课后托管、儿童福利和体育俱乐部等。",
+  "目前这种证明主要显示性犯罪、最严重的暴力犯罪、毒品犯罪、人口贩卖、家庭暴力和抢劫等。新提案拟增加：强迫婚姻、奴役、女性割礼、与16岁以下的人结婚、针对未成年人的“扭转治疗”（konverteringsterapi）、拉皮条和介绍卖淫，以及参与被禁止的犯罪组织、密谋严重有组织犯罪、让儿童参与犯罪等。严重人身伤害、强迫、非法拘禁和威胁等罪名也在拟增加之列。",
+  "司法部还就是否加入恐怖主义犯罪、种族灭绝等罪名、严重跟踪骚扰、向未成年人提供色情内容等征求意见。",
+  "另外，提案要求专科医疗和牙科服务中为智力障碍者提供服务的人员也要提交这种证明；地方医疗和护理服务人员的无犯罪证明范围也拟相应扩大。",
+  "据NTB报道，司法大臣Astri Aas-Hansen（工党）表示，参与有组织犯罪的人绝不应负责照顾儿童和青少年，孩子的最大利益要放在第一位。按征求意见稿，2025年警方一共签发了约47.75万份无犯罪证明。",
+  "对读者的意义：如果你或家人打算在幼儿园、学校或俱乐部工作或做志愿者，将来证明上可能显示更多类别的记录。提案征求意见截止2027年3月20日，之后还要修法，何时生效以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no: Høring – utvidelse av innholdet i barneomsorgsattesten",
+   "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/"
+  ],
+  [
+   "Framtida (NPK-NTB): Vil utvida krava til attest for arbeid med barn og unge",
+   "https://framtida.no/2026/12/17/vil-utvida-krava-til-attest-for-arbeid-med-barn-og-unge"
+  ]
+ ]
+},
+{
+ "slug": "bankid-sto-30000-suspicious-logins-parking-sms-scam-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-19",
+ "title": "诈骗提醒：BankID今年已发现3万多次可疑登录，假冒停车公司的短信最近特别多；“越催越急，越可能是骗局”",
+ "lead": "BankID背后的公司Stø提醒，圣诞前诈骗分子常冒充停车、快递和支付公司发短信，制造紧迫感骗人点链接、登录BankID。",
+ "points": [
+  "Stø说今年到12月中旬已发现超过3万次可疑的BankID登录，大多数被拦下，但不是全部",
+  "假冒Easypark、Onepark、Apcoa等停车公司的“补缴停车费”短信很常见",
+  "Klarna、Tise、Posten、Vipps和BankID本身也常被冒充",
+  "正规公司不会用短信或邮件发付款链接；收到催促信息先等几个小时，去官方应用或网站核实"
+ ],
+ "body": [
+  "BankID和BankAxept的运营公司Stø在12月14日发布提醒：今年以来已经发现超过3万次可疑的BankID登录。大部分被BankID和银行的反诈系统拦截，但仍有一些得逞。",
+  "最近流行的手法是假冒停车公司，例如Easypark、Onepark和Apcoa，发短信说你有一笔停车费未付、马上要加收罚款，附上一个付款链接。点进去后，假网站会让你输入银行卡信息或登录BankID。",
+  "被冒充的还有Klarna、二手平台Tise、邮政Posten、Vipps，甚至BankID本身。圣诞前大家网购、寄包裹多，这类短信更容易让人上当。",
+  "Stø总经理Øyvind Westby Brekke的建议很简单：诈骗分子最爱制造“马上就要处理”的紧迫感。如果有人说付款或包裹很急，通常就是诈骗。正规公司不会用短信或邮件发付款链接。",
+  "实用做法：收到可疑信息不要点链接，等几个小时冷静一下，再自己打开该公司的官方应用或网站查看有没有欠费；永远不要应别人的要求登录BankID或念出验证码。如果已经输入了信息，马上联系自己的银行冻结卡片，并向警方报案。",
+  "按Stø的数据，挪威有约470万人使用BankID，一年使用近10亿次，因此也是诈骗分子的主要目标。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon (Stø): – Når noe haster må du stoppe opp",
+   "https://kommunikasjon.ntb.no/pressemelding/19168145/nar-noe-haster-ma-du-stoppe-opp?publisherId=15683096"
+  ]
+ ]
+},
+{
+ "slug": "eu-pet-rules-kittens-puppies-online-mattilsynet-2028",
+ "cat": "shenghuo",
+ "date": "2026-12-19",
+ "title": "网上免费送一只小猫也要报备？欧盟猫狗新规预计2028年8月31日起在挪威适用，2030年起出售的猫狗要打芯片登记",
+ "lead": "欧盟今年6月通过了关于猫狗福利和可追溯性的新法规。据NTB今天报道，食品安全局（Mattilsynet）计划让挪威和欧盟同步实施，届时哪怕只在网上发广告送一只小猫或小狗，也可能要向Mattilsynet报备。",
+ "points": [
+  "Mattilsynet计划从2028年8月31日起和欧盟同时实施新规",
+  "偶尔把猫狗送给家人、邻居等、没在网上打广告的私人可以豁免",
+  "2030年起，要出售或推销的猫狗必须有身份芯片并登记；2036年扩大到所有狗主人，2041年扩大到所有猫主人",
+  "违规怎么罚还没定，由各国自己规定"
+ ],
+ "body": [
+  "欧盟在今年6月通过了一项关于猫狗动物福利和可追溯性的新法规。据NTB 12月19日的报道，挪威食品安全局Mattilsynet计划让这些规定在挪威与欧盟同时生效，日期是2028年8月31日。",
+  "新规影响最大的是在网上发布广告的人：按报道，到时候即使只是在网上送出一只小猫或小狗，也很可能需要向Mattilsynet报备。被借调到欧盟委员会的挪威动物福利专家Ann Therese Kommedal对Nationen证实，规定确实就是这么严格。",
+  "Mattilsynet说，偶尔把动物送给家人或邻居、没有在网上打广告的私人，不在报备范围内。",
+  "芯片登记要分阶段推行：从2030年起，要出售或推销的猫狗必须有身份标记并登记；到2036年，这一要求扩大到所有狗主人；到2041年扩大到所有猫主人。",
+  "违反规定会有什么后果目前还不清楚。Kommedal表示，罚则由各国自己决定，不由欧盟委员会定。",
+  "养宠物的读者不用马上做什么，但如果以后打算在Finn等网站上送养或出售猫狗，可以留意Mattilsynet后续公布的具体办法。实施日期和细则以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen (NTB): Nye EU-regler gir meldeplikt for dem som gir bort kattunger på nett",
+   "https://adressa.no/nyheter/innenriks/i/0v4g4J/nye-eu-regler-gir-meldeplikt-for-dem-som-gir-bort-kattunger-paa-nett"
+  ]
+ ]
+},
+{
+ "slug": "mozambique-travel-advice-tightened-december-18-2026",
+ "cat": "yaowen",
+ "date": "2026-12-19",
+ "title": "外交部收紧莫桑比克旅行警告：北部Cabo Delgado省和Nampula、Niassa省多个区“非绝对必要不要去”，新增两个区",
+ "lead": "挪威外交部12月18日宣布，因莫桑比克北部暴力和袭击事件扩散到更多地区，旅行警告即日起升级并扩大范围。",
+ "points": [
+  "警告级别从“不建议前往”升级为“非绝对必要的旅行不建议前往”",
+  "范围：整个Cabo Delgado省；Nampula省的Erati、Memba和Lalaua区；Niassa省的Mecula、Marrupa和Nipepe区",
+  "Lalaua和Nipepe两个区是新加入的",
+  "外交部建议出行者在Reiseklar应用或reiseregistrering.no登记行程"
+ ],
+ "body": [
+  "挪威外交部（Utenriksdepartementet）12月18日发布新闻稿，收紧对莫桑比克北部的旅行警告，当天生效。",
+  "此前，外交部对Cabo Delgado省、Nampula省的Erati和Memba区，以及Niassa省的Mecula和Marrupa区发布的是“不建议前往”。现在改为更严格的“非绝对必要的旅行不建议前往”。",
+  "同时警告范围扩大：Nampula省新增Lalaua区，Niassa省新增Nipepe区。外交部说，原因是暴力和袭击事件已经扩散到比原警告更多的地区。",
+  "莫桑比克其他地区不在这次警告范围内，但外交部一般建议出国前查看regjeringen.no上的最新旅行信息，并在Reiseklar应用或reiseregistrering.no登记行程，以便紧急情况下联系。",
+  "对持挪威居留、计划去非洲南部旅行或探亲的读者：旅行警告可能影响部分旅行保险的赔付，出发前可以向保险公司确认。具体以外交部最新公布为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no: Utenriksdepartementet skjerper reiseadvarselen for Mosambik",
+   "https://www.regjeringen.no/no/aktuelt/utenriksdepartementet-skjerper-reiseadvarselen-for-mosambik/id3198160/"
+  ]
+ ]
+},
+{
+ "slug": "guxue-mengzi",
+ "book": "孟子",
+ "fanti": {
+  "name": "孟子",
+  "hook": "兩千多年前，他敢說百姓比君王更重要",
+  "quotes": [
+   "民為貴，社稷次之，君為輕。",
+   "得道者多助，失道者寡助。",
+   "富貴不能淫，貧賤不能移，威武不能屈。",
+   "老吾老，以及人之老；幼吾幼，以及人之幼。",
+   "生於憂患，而死於安樂也。"
+  ]
+ },
+ "cat": "guxue",
+ "date": "2026-12-19",
+ "title": "古书一页｜《孟子》：两千多年前，他敢说百姓比君王更重要",
+ "lead": "《孟子》记录了战国时期思想家孟子的言行，他周游各国，当面和国君辩论怎样治国。一句话概括：人天生有善心，国君要把百姓放在第一位、行“仁政”，个人要有骨气、经得起磨难。",
+ "points": [
+  "作者：一般认为是孟子（名轲，战国中期人）和弟子万章、公孙丑等一起编写；也有人认为主要由弟子在他身后整理",
+  "篇幅：共七篇（梁惠王、公孙丑、滕文公、离娄、万章、告子、尽心），东汉赵岐把每篇分上下，共十四卷，约三万五千字（各家统计略有出入）",
+  "地位：南宋朱熹把它和《论语》《大学》《中庸》合为“四书”，作《孟子集注》，后来是科举必读书",
+  "最有名的一句：民为贵，社稷次之，君为轻"
+ ],
+ "body": [
+  "【浓缩成五句话】一、人性本善：每个人天生都有同情心、羞耻心、谦让心和是非心，这是仁义礼智的“种子”，需要自己去培养。二、仁政：国君要让百姓有田种、有饭吃、有书读，用德行而不是武力让天下归心。三、民本：百姓最重要，国家其次，国君最轻；残暴的君主失去民心，就不再配当君主。四、做人要有骨气：面对富贵、贫穷和威胁都不改变原则，在“鱼和熊掌”之间，必要时舍生取义。五、苦难能成就人：上天要把重任交给一个人，会先让他吃苦受累，人在忧患中才能成长。",
+  "【名句】民为贵，社稷次之，君为轻。——百姓最重要，国家政权其次，君主最轻。在君主专制的年代说这句话，非常大胆。",
+  "【名句】得道者多助，失道者寡助。——走正道、得人心的人，帮他的人就多；失去道义的人，支持他的人就少。",
+  "【名句】富贵不能淫，贫贱不能移，威武不能屈。——富贵不能让他迷乱，贫穷不能让他改变志向，强权不能让他屈服，这才叫“大丈夫”。",
+  "【名句】老吾老，以及人之老；幼吾幼，以及人之幼。——孝敬自己的老人，也推广到孝敬别人的老人；爱护自己的孩子，也推广到爱护别人的孩子。",
+  "【名句】生于忧患，而死于安乐也。——忧虑和困难让人奋发、得以生存，安逸享乐反而让人走向衰亡。这句出自“天将降大任于是人也”那一章。",
+  "【书里的小故事】揠苗助长：宋国有个人嫌禾苗长得慢，就一棵棵往上拔，回家还说自己累坏了，儿子跑去一看，苗全枯了——孟子用它说明修养不能急于求成。五十步笑百步：打仗时有人逃了五十步，却笑话逃了一百步的人——孟子用它提醒梁惠王，自己只是比别人稍好一点，不代表做得对。",
+  "【适合谁读、怎么读】适合喜欢讲道理、爱辩论的读者，也适合父母和孩子一起读小故事。孟子说话很有气势，比喻生动，可以先从《梁惠王上》和《告子》里的名篇读起，再看朱熹《孟子集注》或现代注本对照理解。"
+ ],
+ "sources": [
+  [
+   "维基百科：孟子 (书)",
+   "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%AD%90_(%E4%B9%A6)"
+  ],
+  [
+   "中国哲学书电子化计划：《孟子·告子上》原文",
+   "https://ctext.org/mengzi/gaozi-i/zhs"
+  ]
+ ]
+},
+{
  "slug": "christmas-driving-survey-vegvesen-slippery-roads-december-2026",
  "cat": "jiaotong",
  "date": "2026-12-18",
