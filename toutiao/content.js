@@ -2,6 +2,94 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "christmas-weather-wet-green-mountain-snow-met-december-19-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-19",
+ "title": "圣诞天气早知道：气象局预计多数地区“湿漉漉的绿色圣诞”，Oslo也可能下雨；要翻山回家最好赶在12月23日前出发",
+ "lead": "气象局值班气象员周六下午说，一个低压大约在12月23日（lille julaften）前后从西南方向过来，人口最多的低地地区圣诞大多偏暖、多雨，山区则可能大雪加大风。",
+ "points": [
+  "据NTB报道，低压预计12月23日前后从西南方向来到挪威，气象员也提醒预报“还不一定定死”",
+  "Vestlandet、南部和东部部分地区（包括Oslo）可能下雨；从Østfold到北部的沿海一带预计是没有积雪的“绿色圣诞”",
+  "Innlandet里Mjøsa以北和以东的地区以及山区比较可能有雪；Bodø和Tromsø目前积雪很少，圣诞前也不太会再下",
+  "要开车翻山的人：气象员建议把行程安排在12月23日之前，山区在那之前可能大雪加大风"
+ ],
+ "body": [
+  "据NTB周六（12月19日）下午的报道，挪威气象局（Meteorologisk institutt）值班气象员Sigrid Marie Vildskog Auganæs介绍了今年圣诞的天气趋势：一个低压系统预计在12月23日、也就是挪威人说的lille julaften前后，从西南方向来到挪威。她同时提醒，这个预报“还不一定定死”，后面几天可能还有调整。",
+  "总的来说，今年圣诞对大多数人来说可能是温和又潮湿的。低地和人口最集中的地区受影响最大：Vestlandet、南部Sørlandet以及东部部分地区，包括Oslo，都可能下雨。沿着海岸线从Østfold一直到北部，预计是地上没有积雪的“绿色圣诞”。北部有人把它叫作“黑色圣诞”，原因是那里本来就处在极夜，没有雪更显得黑。",
+  "想要“白色圣诞”的话，机会主要在内陆和山上。报道说，Innlandet郡里Mjøsa以北和以东的地区以及山区比较可能下雪。北部的Bodø和Tromsø目前积雪很少，圣诞前也不太会再有新的降雪。",
+  "对出行影响最大的是山区。气象员的建议是：要翻山回家或去山里小木屋过节的，最好在lille julaften之前就出发，因为在那之前山区可能迎来大雪和大风，路况可能变差，甚至需要车队通行或临时封路。",
+  "给读者的提醒：开车走山路前，先查看道路局Statens vegvesen的路况信息（vegvesen.no/trafikk 或“Vegvesen trafikk”应用），并在yr.no或varsom.no上看最新的天气预警；冬季轮胎、防冻玻璃水、满油箱和保暖衣物都要准备好。城市里则要注意雨水落在冰面上造成的路滑。具体天气和预警以气象局最新发布为准。"
+ ],
+ "sources": [
+  [
+   "Slik blir været: Våt og svart jul（NTB/Dagsavisen）",
+   "https://www.dagsavisen.no/nyheter/slik-blir-vaeret-vat-og-svart-jul/10693640"
+  ]
+ ]
+},
+{
+ "slug": "vedum-steps-down-sp-leader-pollestad-open-december-19-2026",
+ "cat": "yaowen",
+ "date": "2026-12-19",
+ "title": "中间党Sp党魁Vedum宣布明年4月卸任，带领该党13年；前农业大臣Pollestad表示愿意参加党魁竞争",
+ "lead": "中间党（Senterpartiet，Sp）党魁Trygve Slagsvold Vedum周五晚证实，将在明年4月初的全国党代会上卸任党魁。周六下午，前农业大臣Geir Pollestad表示对接任持积极态度。",
+ "points": [
+  "Vedum自2014年起担任Sp党魁，共13年；他还打算在党代会后辞去议会党团领袖职务",
+  "他说卸任的决定今年夏天就已做出，之所以现在才公布，是因为预算谈判期间需要完整的领导层",
+  "第一副党魁Bjørn Arild Gram此前表示愿意接任；Pollestad周六对Nationen说他“对此持积极态度”",
+  "新领导层先由党内选举委员会提名，最终在明年4月党代会上产生，目前尚未确定人选"
+ ],
+ "body": [
+  "据NTB报道，中间党（Senterpartiet，简称Sp）党魁Trygve Slagsvold Vedum周五（12月18日）晚间在NRK证实，他将在明年4月初召开的全国党代会（landsmøte）上卸任党魁。他还计划在党代会之后辞去议会党团领袖一职。Vedum说，这个决定今年夏天就已经做出，之所以等到现在，是因为国家预算谈判期间党需要完整的领导层。",
+  "Vedum从2014年起领导中间党，至今13年。报道回顾说，在他任内，Sp在2017年大选中支持率上升到10.3%，2021年继续增长，并帮助左翼阵营取得多数。不过2025年冬季，Sp因与工党（Ap）在欧盟能源指令问题上的分歧退出政府；在2025年大选中，Sp得票降到5.6%，议席从28席减少到9席。",
+  "被问到下一届是否还会竞选议员时，Vedum称这是一个“完全假设性”的问题。他也没有点名支持任何接班人。Sp党内选举委员会负责人Siv Sætran表示，委员会已经接到他的决定，但没有就后续人选发表评论。",
+  "接班人方面，第一副党魁Bjørn Arild Gram此前已表示对这个职位持开放态度。周六（12月19日）下午，前农业大臣Geir Pollestad通过短信对Nationen报表示，他对参加党魁竞争“持积极态度”。Pollestad同时强调，新领导层要先由选举委员会提名，再由党代会选出。",
+  "另据NTB报道，前司法大臣Emilie Enger Mehl周六在Instagram上发文向Vedum致敬，称他是一个“格局少见”的人，并感谢同样即将卸任副党魁的Kjersti Toppe。",
+  "中间党在挪威政坛长期代表农村地区和地方利益，在农业补贴、地方服务、欧盟关系等议题上影响较大。谁来接任、党的路线会不会调整，要等明年4月党代会才会有结果，以党内正式公布为准。"
+ ],
+ "sources": [
+  [
+   "Trygve Slagsvold Vedum gir seg som Sp-leder（NTB/Dagsavisen）",
+   "https://www.dagsavisen.no/nyheter/trygve-slagsvold-vedum-gir-seg-som-sp-leder/10693175"
+  ],
+  [
+   "Pollestad er positiv til å delta i lederkampen i Sp（NTB/Dagsavisen）",
+   "https://www.dagsavisen.no/nyheter/pollestad-er-positiv-til-a-delta-i-lederkampen-i-sp/10693711"
+  ],
+  [
+   "Mehl om Vedum: En mann av sjeldent format（NTB/Adresseavisen）",
+   "https://www.adressa.no/nyheter/innenriks/i/z0rVzK/mehl-om-vedum-en-mann-av-sjeldent-format"
+  ]
+ ]
+},
+{
+ "slug": "ntnu-bans-smartglasses-campus-december-19-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-19",
+ "title": "NTNU全面禁止智能眼镜进校园：就算关掉录像也不行，戴着会被请离；视力极差或有阅读障碍的学生可申请例外",
+ "lead": "挪威科技大学NTNU宣布，在Trondheim、Ålesund和Gjøvik的校区禁止佩戴所谓的“Meta眼镜”或AI眼镜，理由是保护隐私和言论自由。在NTNU读书或工作的华人要特别留意。",
+ "points": [
+  "禁令适用于NTNU在Trondheim的主校区以及Ålesund、Gjøvik校区，眼镜即使关闭录音录像也不能戴",
+  "据报道，戴智能眼镜的人会被要求离开校园；此前NTNU已有规定，禁止偷偷录音、拍照或录像，违者可能被开除",
+  "负责组织和基础设施的Bjørn Haugstad说，视力非常差或有阅读障碍的学生可以申请批准使用",
+  "禁令由学生组织推动，Trondheim的Studentersamfundet此前已自行禁止这类眼镜"
+ ],
+ "body": [
+  "据英文新闻网站newsinenglish.no周六（12月19日）报道，挪威科技大学NTNU决定在校园里全面禁止佩戴智能眼镜，也就是常说的“Meta眼镜”或AI眼镜（KI-briller）。禁令不只针对正在录像的情况：即使眼镜的录音录像功能关闭，也不允许戴进校园，戴着的人会被要求离开。",
+  "禁令覆盖NTNU在Trondheim的主校区，以及Ålesund和Gjøvik的校区。报道说，这一决定是在学生组织推动下做出的：Trondheim著名的学生会所Studentersamfundet此前已经自行禁止这类眼镜；学校在做决定前还举行了公开征求意见，员工和教师也提交了意见。",
+  "在此之前，NTNU已有“指导规则”，禁止在校园里偷偷录音、拍照或录像，学校方面曾表示，违反规定可能导致被开除。NTNU这次的说法是：隐私权和言论自由是学校希望保护的基本权利。负责组织和基础设施的Bjørn Haugstad表示，这种眼镜无论开着还是关着都是侵入性的。",
+  "NTNU的人工智能专家、副教授Inga Strümke对禁令表示欢迎。她提醒，这类眼镜可以在别人不知情的情况下录音录像，而且使用者也可能失去对录下内容去向的控制。报道还提到，政府已提出要禁止Meta眼镜，具体内容和时间以官方公布为准。",
+  "例外情况：Haugstad说，视力非常差或有阅读障碍（dysleksi）的学生，可以申请批准使用这类眼镜。",
+  "给读者的提醒：在NTNU读书、工作或参加活动的华人，如果有带拍摄功能的智能眼镜，进校园前请不要佩戴；确有视力或阅读障碍需要的，应先向学校申请。其他大学是否会跟进，目前尚未确认，以各校公布的规定为准。"
+ ],
+ "sources": [
+  [
+   "NTNU bans use of ‘smartglasses’（newsinenglish.no）",
+   "https://www.newsinenglish.no/2026/12/19/ntnu-bans-use-of-smartglasses/"
+  ]
+ ]
+},
+{
  "slug": "tromso-sherpatrappa-icy-helicopter-rescue-december-19-2026",
  "cat": "shenghuo",
  "date": "2026-12-19",
