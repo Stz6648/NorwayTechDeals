@@ -2,6 +2,141 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "tromso-sherpatrappa-icy-helicopter-rescue-december-19-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-19",
+ "title": "Tromsø的Sherpatrappa结冰太滑：周六多人受伤，一名女子伤势严重被直升机吊运送医，警方劝大家暂时别走这条台阶",
+ "lead": "周六上午起，警方陆续接到Tromsø登山台阶Sherpatrappa上有人受伤的报警。救援直升机吊运走一名重伤女子，另有多人需要帮助才能下山。",
+ "points": [
+  "地点：Tromsdalen的Sherpatrappa，共1203级台阶，通往缆车Fjellheisen山顶站Fjellstua，目前整条台阶严重结冰",
+  "据警方说，救援直升机约12:45到达，把一名重伤女子吊运出来送往Universitetssykehuset Nord-Norge，伤情当时尚未公布",
+  "另有至少两人受伤需要帮助下山，红十字会Røde Kors和Norsk folkehjelp的志愿者带着冰爪上山协助",
+  "警方建议：这种路况下不要走Sherpatrappa；周六Fjellheisen排队最长约两小时，不少人因此改走台阶"
+ ],
+ "body": [
+  "据NTB报道，Troms警方从周六（12月19日）上午开始陆续接到报警：在Tromsø的热门登山路线Sherpatrappa上，有好几个人摔伤或被困，需要帮助才能下来。警方、救护车、志愿救援人员先后赶到，最后还出动了救援直升机。",
+  "据警方值班指挥人员向NTB介绍，救援协调中心派出的直升机约在12:45到达现场，把一名伤势严重的女子吊运出来，送往Tromsø的大学医院Universitetssykehuset Nord-Norge。她的具体伤情在报道发出时尚未确认。",
+  "此外还有至少两人受伤：一名男子丢了冰爪，由救援人员陪同步行下山；另一人由志愿者送下山。警方说现场还有好几组人需要帮助下山，但不认为是“混乱”局面，并特别感谢带着冰爪赶来的红十字会Røde Kors和Norsk folkehjelp志愿者。警方的无人机画面显示，仍有人在下山途中很吃力。",
+  "Sherpatrappa共有1203级石阶，从山脚爬升约420米，到缆车Fjellheisen的山顶站Fjellstua。报道说，这几天经历了融雪、霜冻和降水，台阶和周边地形都盖上了一层冰。当天Troms并没有发布天气预警，但台阶本身已经非常危险。",
+  "周六去坐Fjellheisen的人很多，山脚排队最长约两个小时，报道认为这可能让一些人改为徒步走台阶上山。Tromsø市的公园部门已带着隔离设备前往现场，Fjellheisen也会提醒游客：现在走下来非常困难。",
+  "给读者的提醒：圣诞假期带亲友去Tromsø看风景的话，这几天不要走Sherpatrappa，坐缆车上下山更稳妥；冬季上山必须穿防滑鞋或带冰爪。遇到有人受伤，请拨打急救电话113，警方电话112。台阶何时恢复安全，以警方和Tromsø市的最新通知为准。"
+ ],
+ "sources": [
+  [
+   "Kvinne alvorlig skadet – heist ut med helikopter fra Sherpatrappa i Tromsø（NTB/Adresseavisen）",
+   "https://www.adressa.no/nyheter/innenriks/i/KLpa2y/flere-personer-skadet-i-sherpatrappa-i-tromsoe"
+  ]
+ ]
+},
+{
+ "slug": "naeringsminister-myrseth-digital-security-check-before-christmas-december-19-2026",
+ "cat": "yaowen",
+ "date": "2026-12-19",
+ "title": "贸工大臣Myrseth呼吁企业圣诞前做一次“数字安全大扫除”：先做NSM的cybersjekk，全员开多重验证，定好遭攻击时谁做什么",
+ "lead": "政府周六发文说，网络攻击对挪威企业的威胁在上升，中小企业资源少、更容易中招，建议所有企业在圣诞假期前检查一遍自己的数字安全。",
+ "points": [
+  "发布方：贸工和渔业部，12月19日；贸工大臣Cecilie Myrseth（工党）说人工智能让攻击更容易，威胁在增加",
+  "五条建议：做NSM的网络安全自查cybersjekk.no、做好基本安全习惯、严格控制访问权限、制定应急预案、接入所属行业的应急响应组织",
+  "具体包括：系统随时更新、所有人用多重验证和强密码、重要数据要备份，居家办公也要遵守安全规定",
+  "政府正在设立专门的网络“产业应急委员会”，民防长期计划预计明年初公布"
+ ],
+ "body": [
+  "据政府网站12月19日发布的消息，贸工大臣Cecilie Myrseth（工党）呼吁挪威企业，特别是中小企业，在圣诞节前给自己的数字安全做一次全面检查。她说网络攻击不论大公司小公司都可能遇到，可能造成严重的经济损失，而人工智能让攻击变得更容易，威胁正在增大。",
+  "政府指出，中小企业往往人手和资源有限，所以更容易成为目标。一次成功的攻击可能导致重要数据丢失、业务停摆和很高的成本。",
+  "部里给企业列出了五条建议。第一，先做国家安全局（NSM）的网络安全自查工具cybersjekk.no，找出最需要加强的地方。第二，养成良好的安全习惯：按照NSM的IKT安全基本原则做，系统要持续更新，所有员工都要用多重验证和强密码，重要的数据和系统要备份。",
+  "第三，严格控制信息访问：只给真正需要的人开权限，对公共网络和共用设备定好规矩，居家办公同样要遵守安全规定。第四，做好应急预案：培训所有员工识别诈骗，事先讲清楚遭到网络攻击时谁负责做什么。第五，接入企业所属行业的应急响应组织，对很多企业来说就是Næringslivets sikkerhetsråd。",
+  "政府还说，正在设立一个专门针对网络安全的产业应急委员会，并指定Næringslivets sikkerhetsråd作为很多行业的全国应急响应组织；关于民防的长期计划预计在新年初公布，具体时间以政府公布为准。",
+  "对在挪威开餐馆、商店、旅行社等小生意的华人老板来说，这几条都很实用：收银、订位、会计系统记得更新并开启双重验证，重要资料定期备份，员工遇到自称银行、供应商或老板的急催转账消息要先核实。此前数据保护局Datatilsynet也提醒过，节前是网络攻击的高发期。"
+ ],
+ "sources": [
+  [
+   "Næringsministeren ber bedriftene ta en digital sikkerhetsvask før jul（regjeringen.no）",
+   "https://www.regjeringen.no/no/aktuelt/naringsministeren-ber-bedriftene-ta-en-digital-sikkerhetsvask-for-jul/id3198210/"
+  ]
+ ]
+},
+{
+ "slug": "housing-january-price-history-proaktiv-bergen-december-19-2026",
+ "cat": "jingji",
+ "date": "2026-12-19",
+ "title": "房价走势｜过去23年每个1月房价都涨？中介Proaktiv统计：Bergen 1月平均涨3.52%居首，Oslo 2.79%；12月成交价平均只比要价高1.57%",
+ "lead": "房产中介Proaktiv周六发布对Eiendomsverdi价格指数的分析：2004年以来，所统计的八个城市地区每年1月房价都上涨，而12月多数地区小幅下跌。",
+ "points": [
+  "数据：Proaktiv分析Eiendomsverdi 23年的价格指数（2004–2026年），未做季节调整",
+  "1月平均涨幅：Bergen 3.52%，Ålesund周边3.43%，Kristiansand周边3.30%，Stavanger周边3.19%，Oslo 2.79%，全国3.13%",
+  "12月平均变化：全国-0.37%，Bergen -0.03%，Oslo +0.42%；过去六个年底，12月成交价平均比要价高1.57%，1月高4.02%",
+  "Proaktiv自己也说明：历史规律不保证2027年1月一定上涨"
+ ],
+ "body": [
+  "房产中介公司Proaktiv Eiendomsmegling在12月19日发布新闻稿，介绍他们对价格统计公司Eiendomsverdi过去23年房价指数的分析。结论是：从2004年到2026年，他们统计的八个城市地区每年1月房价都是上涨的，其中Bergen的1月平均涨幅最高。",
+  "按这份分析，1月平均涨幅分别是：Bergen 3.52%、Ålesund周边3.43%、Kristiansand周边3.30%、Stavanger周边3.19%、Drammen周边3.14%、Tromsø 2.98%、Trondheim 2.90%、Oslo 2.79%，全国平均3.13%。只看最近五年的1月，全国平均是3.76%，Stavanger周边达到4.86%，Bergen为4.56%。",
+  "相比之下，12月通常是淡月：全国12月平均变化为-0.37%，Bergen为-0.03%，Ålesund周边-1.05%，只有Oslo平均小涨0.42%。成交价和要价的差距也有明显季节差别：过去六个年底，12月的成交价平均比要价高1.57%，1月则高出4.02%。",
+  "销售速度方面，新闻稿说11月Bergen的房子平均20天卖出，Oslo 44天，Trondheim 59天，全国平均55天。",
+  "Proaktiv首席执行官Vibeke Stavenes的说法是，卖家往往提早“放圣诞假”，买家却没有；她建议已经办好贷款的买家留意那些挂牌一段时间的房子，并核对类似房子的实际成交价。需要注意，这是中介公司自己的分析，数据没有做季节调整，公司也明确说历史不能保证明年1月一定会涨。",
+  "背景：Eiendomsverdi和Eiendom Norge的全国年度房价预测计划在12月22日公布，届时本站会再做解读。本文只是数据介绍，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Bergen topper januarveksten: – Ikke ta juleferie helt ennå（Proaktiv Eiendomsmegling, NTB Kommunikasjon）",
+   "https://kommunikasjon.ntb.no/pressemelding/19182935/bergen-topper-januarveksten-ikke-ta-juleferie-helt-enna?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "christmas-fat-down-sink-tryg-survey-december-19-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-19",
+ "title": "圣诞大餐的油别倒进水槽：调查显示五人中有一人这么做，保险公司提醒堵管漏水可能引来老鼠和水灾",
+ "lead": "保险公司Tryg周六公布的调查说，19%的人会把ribbe、pinnekjøtt等圣诞菜剩下的油脂直接倒进水槽，30岁以下比例更高。",
+ "points": [
+  "YouGov为Tryg在12月3日至8日访问了1,009名成年人：19%把圣诞油脂倒进水槽，30岁以下为23%",
+  "60岁以上的人里74%会把油扔进垃圾；6%的人不刮油就把碗盘锅直接放进洗碗机",
+  "据Finans Norge数字，保险业去年登记了近73,000宗水损理赔",
+  "正确做法：让油冷却凝固后刮出来扔进垃圾，用厨房纸擦掉残油再洗；热水冲不走油"
+ ],
+ "body": [
+  "圣诞节前后，挪威家家户户都在做ribbe（烤猪五花）和pinnekjøtt（蒸羊排），这两道菜出油都很多。保险公司Tryg在12月19日发布的调查显示，五个人里大约就有一个会把这些油直接倒进厨房水槽。",
+  "这项调查由YouGov替Tryg在12月3日至8日进行，网上访问了1,009名18岁以上的人。结果是：19%的人说会把圣诞菜的油脂倒进水槽，30岁以下的人中比例是23%；60岁以上的人中有74%说会把油扔进垃圾桶。另有6%的人说会把沾满油的碗盘和锅直接放进洗碗机，不先把油刮掉。",
+  "Tryg高级传播顾问Torbjørn Brandeggen说，往水槽倒油就是自找麻烦。油在管道里会凝固，时间长了把下水管堵住；油脂和食物残渣还会招来老鼠，下水道堵塞也可能导致漏水和水损。按新闻稿引用的Finans Norge数字，保险业去年一共登记了近73,000宗水损理赔。",
+  "很多人以为用热水冲或者放进洗碗机就没事了，但Tryg指出，这些油最终还是会流进下水管，冷下来照样凝固。",
+  "Tryg给出的做法很简单：不管冷油热油，都不要倒进水槽；让油在锅里冷却凝固后刮出来，扔进普通垃圾；洗碗或放洗碗机前先用厨房纸把锅、烤盘和盘子上的残油擦掉；油多的话，倒进合适的容器里，按所在市的垃圾分类规定处理。",
+  "中餐炒菜油多，这条提醒平时也适用。住公寓的朋友尤其要注意，楼里共用下水管，一家堵住可能影响整栋楼；如果发现下水变慢，及早处理比等到漏水再修便宜得多。"
+ ],
+ "sources": [
+  [
+   "Én av fem skyller julefettet ned i vasken（Tryg Forsikring, NTB Kommunikasjon）",
+   "https://kommunikasjon.ntb.no/pressemelding/19183326/en-av-fem-skyller-julefettet-ned-i-vasken?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "china-built-cars-norway-share-37-7-percent-2026",
+ "cat": "zhongbei",
+ "date": "2026-12-19",
+ "title": "挪威今年新车里近四成是中国造：统计称占37.7%，最多的是上海工厂生产的Tesla Model Y；中国品牌份额超过20%",
+ "lead": "据电动车网站Elbil RADAR12月14日引用Bilbransje24.no的统计，今年到目前为止挪威售出的新车中，37.7%是在中国生产的，中国品牌本身的市场份额也超过了20%。",
+ "points": [
+  "“中国制造”和“中国品牌”不是一回事：在中国生产的车今年已接近58,000辆，占新车销量37.7%",
+  "中国造车型销量前几名：Tesla（Model Y）22,054辆、小鹏XPeng 6,914辆、比亚迪BYD 6,476辆、Volvo 4,139辆",
+  "Volvo为中国资本所有，在挪威卖出的Volvo约40%来自中国工厂，包括EX30和ES90",
+  "欧盟对中国产电动车征收惩罚性关税，挪威没有"
+ ],
+ "body": [
+  "电动车网站Elbil RADAR在12月14日发文，引用汽车行业媒体Bilbransje24.no的统计：今年到目前为止，挪威售出的新车里有37.7%是在中国生产的。同时，中国品牌自身的市场份额已经超过20%，差不多是去年的两倍。原文发布日期为12月14日，本站今天补充介绍。",
+  "文章特别区分了“品牌来自哪里”和“车在哪里造”。按TV2/Broom转引的Bilbransje24数据，今年在中国生产、在挪威售出的汽车已接近58,000辆。",
+  "其中最多的是Tesla：在挪威交付的许多Model Y来自Tesla的上海工厂，今年共22,054辆，但Tesla并不是中国品牌。其后是小鹏XPeng 6,914辆、比亚迪BYD 6,476辆和Volvo 4,139辆。Volvo由中国资本拥有，有相当部分车型在中国生产，在挪威卖出的Volvo约40%来自中国，包括EX30和ES90。",
+  "文章说，Tesla给挪威市场供车时优先用中国工厂的车，而不是德国工厂的，原因是中国产电动车进入欧盟要交惩罚性关税，而挪威不在欧盟，没有这项关税。",
+  "报道还提到，几乎所有汽车都含有一些中国零部件，欧盟的惩罚性关税并不是因为单个零部件而触发的；另一方面，一些中国车企正在欧洲建厂，理由包括物流、可能的税收优惠、便宜的土地和电力以及避开关税。",
+  "背景：本站12月18日报道过，国防大臣决定不禁止中国品牌汽车进入军事区，而是制定统一的车辆进出规则。以上销量为年内截至文章发布时的数据，全年最终数字以官方和行业统计公布为准。"
+ ],
+ "sources": [
+  [
+   "Nesten fire av ti nye biler er produsert i Kina（Elbil RADAR）",
+   "https://elbilradar.com/nyheter/nesten-fire-av-ti-nye-biler-er-produsert-i-kina"
+  ]
+ ]
+},
+{
  "slug": "refugee-secondary-moving-restriction-hearing-march-2027",
  "cat": "yimin",
  "date": "2026-12-19",
