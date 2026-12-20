@@ -2,6 +2,121 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "okrim-information-sharing-regulation-national-centre-january-2027",
+ "cat": "yaowen",
+ "date": "2026-12-20",
+ "title": "打击经济犯罪新规：警察、税务局、NAV等可更多共享保密信息，1月1日起在Økokrim设全国中心试点三年",
+ "lead": "司法部上周五公布一项新条例，放宽公共机构之间共享保密信息和个人信息的限制，目的是更有效地打击经济犯罪；配套的全国性中心将于2027年1月1日起在Oslo的Økokrim办公处运作。",
+ "points": [
+  "新条例（Ø-kriminformasjonsforskriften）让警察和其他公共机构可以更多地共享保密信息和个人信息，也允许机构之间以数字化、自动化方式交换信息",
+  "2027年1月1日起，Oslo的Økokrim办公处设立全国打击经济犯罪中心，先试点三年",
+  "参加方包括Økokrim、Skatteetaten、NAV、Finanstilsynet、Brønnøysundregistrene，以及金融和电信行业代表",
+  "银行等金融企业向警方分享信息的空间也已扩大；具体规则以政府正式公布为准"
+ ],
+ "body": [
+  "据iNyheter周日报道，司法和应急部（Justis- og beredskapsdepartementet）在上周五发布新闻稿，宣布一项新的条例，扩大警察和其他公共机构共享受保密义务约束的信息和个人信息的权限。政府说，目的是让打击经济犯罪的工作更有效。",
+  "司法和应急大臣Astri Aas-Hansen（工党）表示，过去的信息共享规定没有很好地支持跨部门的信息流动。新条例还为公共机构之间的数字化、自动化信息交换提供了依据。",
+  "与之配套的是一个新的全国打击经济犯罪中心，2027年1月1日起设在Oslo的Økokrim办公处，作为为期三年的试点。参加的除了Økokrim，还有税务局（Skatteetaten）、NAV、金融监管局（Finanstilsynet）和Brønnøysund登记中心，以及金融和电信行业的代表。",
+  "报道还提到，政府此前已修改相关规定，让银行和其他金融企业可以更多地向警方分享信息。背景是Økokrim今年10月曾警告，有组织犯罪网络正在渗透挪威企业；政府本月还提出禁止10,000 kr及以上的现金支付。",
+  "对普通居民来说，这意味着税务、福利和银行等方面的信息在打击经济犯罪时会被更紧密地比对。在挪威经营公司或个体户的读者，更应确保账目、员工登记和报税资料真实完整。",
+  "条例的具体内容和适用范围，请以政府官网公布的正式文本为准。"
+ ],
+ "sources": [
+  [
+   "iNyheter：Regjeringen åpner for økt deling av taushetsbelagte opplysninger",
+   "https://inyheter.no/20/12/2026/regjeringen-apner-for-okt-deling-av-taushetsbelagte-opplysninger/"
+  ],
+  [
+   "Regjeringen：Utvider adgangen til å dele informasjon for å stanse økonomisk kriminalitet",
+   "https://www.regjeringen.no/no/aktuelt/utvider-adgangen-til-a-dele-informasjon-for-a-stanse-okonomisk-kriminalitet/id3198022/"
+  ]
+ ]
+},
+{
+ "slug": "canary-islands-storm-diane-wave-warning-december-20-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-20",
+ "title": "圣诞去加那利群岛度假注意：风暴Diane带来大浪，Lanzarote和Fuerteventura浪高可达6米，周一仍有橙色预警",
+ "lead": "不少挪威人圣诞假期飞往加那利群岛。当地政府周日把海浪预警升级，Lanzarote、Fuerteventura和La Graciosa浪高可达6米，部分地区还有洪水预警。",
+ "points": [
+  "Lanzarote、Fuerteventura和La Graciosa浪高可达6米；Tenerife、Gran Canaria、La Palma、El Hierro和La Gomera可达5米",
+  "西班牙气象局Aemet：周日Lanzarote和Fuerteventura沿岸橙色预警，周一Lanzarote仍为橙色，其他岛黄色",
+  "当地已启动应急预案，呼吁大家远离码头和防波堤",
+  "最受影响的地区还有洪水预警；出行前请查看当地官方最新预警"
+ ],
+ "body": [
+  "据挪威语媒体Canariajournalen周日报道，已经影响西班牙北部的风暴Diane正在波及加那利群岛，当地安全和应急部门把海浪预警升级。",
+  "预计Lanzarote、Fuerteventura和La Graciosa的浪高可达6米，Tenerife、Gran Canaria、La Palma、El Hierro和La Gomera可达5米。浪从北或西北方向涌来，周期很长，冲上岸时力量较大。最受影响的地区同时发布了洪水预警。",
+  "西班牙气象局Aemet的预警显示，周日Lanzarote和Fuerteventura沿岸为橙色，其他岛屿除Tenerife南岸外为黄色；周一Lanzarote仍为橙色，其余岛屿为黄色。",
+  "加那利群岛已启动相关应急预案。当局提醒民众尊重预警，不要去码头、防波堤等靠近海浪的地方。",
+  "圣诞和新年期间去加那利群岛的读者，在海边散步、拍照或游泳前，请先看当地官方和Aemet的最新预警，并听从救生员和现场工作人员的指示。预警可能随时调整，以官方发布为准。"
+ ],
+ "sources": [
+  [
+   "Canariajournalen：Utvidet farevarsel for bølger på Kanariøyene",
+   "https://canariajournalen.no/nyheter/2026/12/utvidet-farevarsel-bolger-pa-kanarioyene"
+  ]
+ ]
+},
+{
+ "slug": "skatteetaten-christmas-party-restaurant-checks-77-of-116-december-17-2026",
+ "cat": "qian",
+ "date": "2026-12-20",
+ "title": "开餐馆的注意：税务局圣诞聚餐季抽查116家餐厅，77家有问题；Bergen和Askøy追缴约3.5 mill. kr",
+ "lead": "税务局（Skatteetaten）12月17日公布圣诞聚餐季的检查结果：全国116家餐饮场所中77家被发现问题，大多出在员工名单和收银系统上，预计罚款合计近1.3 mill. kr。",
+ "points": [
+  "全国检查116家餐饮场所，77家有问题，预计罚款近1.3 mill. kr，追缴未付税费6.6 mill. kr",
+  "Bergen和Askøy：13家中8家有问题，追缴约3.5 mill. kr，预计罚款近140,000 kr",
+  "Tromsø和Hammerfest：检查的9家全部员工名单有问题，预计罚款近150,000 kr",
+  "税务犯罪主管Erik Nilsen：规定“不是可选项”"
+ ],
+ "body": [
+  "税务局的检查队（Skattepatruljen）在11月圣诞聚餐（julebord）旺季走访了全国各地的餐厅和酒吧，重点查员工名单（personalliste）和收银系统。税务局12月17日通过新闻稿公布了结果。",
+  "全国共检查116家餐饮场所，其中77家被发现问题。税务局预计罚款合计近1.3 mill. kr，并已追缴未付税费6.6 mill. kr。",
+  "在Bergen和Askøy，13家中有8家员工名单或收银系统有错，追缴的税费约3.5 mill. kr，预计罚款近140,000 kr。其中两起涉及涉嫌未申报工资或工作条件问题，税务局没有公布具体商家。在Tromsø和Hammerfest，被检查的9家员工名单全部有问题，预计罚款近150,000 kr。",
+  "税务犯罪主管Erik Nilsen在新闻稿中强调，相关规定不是可以自己选择遵守与否的。",
+  "按规定，餐饮业须每天如实记录在岗员工的员工名单，收银系统也必须符合要求。不少华人在挪威经营或在餐馆工作，建议经营者检查员工名单是否每天及时填写、收银系统是否合规；员工也可以留意自己是否被正确登记。",
+  "具体规定请以税务局官网为准。"
+ ],
+ "sources": [
+  [
+   "Skatteetaten（NTB Kommunikasjon）：Julebordkontroller i Bergen og på Askøy: Fant feil hos 8 av 13 serveringssteder",
+   "https://kommunikasjon.ntb.no/pressemelding/19180090/julebordkontroller-i-bergen-og-pa-askoy-fant-feil-hos-8-av-13-serveringssteder?publisherId=1726411&lang=no"
+  ],
+  [
+   "Skatteetaten（NTB Kommunikasjon）：Julebordkontroller i Troms og Finnmark",
+   "https://kommunikasjon.ntb.no/pressemelding/19180324/julebordkontroller-i-troms-og-finnmark-fant-feil-hos-alle-de-kontrollerte-serveringsstedene?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "akt-agder-christmas-new-year-bus-timetable-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-20",
+ "title": "Agder公交圣诞新年怎么开：平安夜和除夕按周六时刻表，圣诞节和元旦按周日时刻表，Kristiansand部分线路romjul停开",
+ "lead": "Agder kollektivtrafikk（AKT）公布了2026年圣诞和新年的公交安排，12月24日到1月1日实行节日时刻表，住在Kristiansand、Arendal一带的读者出门前请先查好班次。",
+ "points": [
+  "12月24日平安夜：周六时刻表（没有夜班车），M1线去Sørlandsparken 16点后班次减少",
+  "12月25日、26日和1月1日：周日时刻表；12月31日除夕：周六时刻表（有夜班车）",
+  "12月27日至30日：基本照常，但Kristiansand的A2、A26、34、57和42E工作日停开，40E不去UiA",
+  "Kristiansand客服和177线路查询在节日当天关闭；Arendal客服12月22日至1月4日关闭"
+ ],
+ "body": [
+  "Agder kollektivtrafikk（AKT）在官网公布了今年的圣诞和新年公交安排，节日时刻表从12月24日实行到1月1日。",
+  "12月24日平安夜按周六时刻表运行，不开夜班车，M1线往Sørlandsparken方向16点以后班次减少。12月25日和26日两天圣诞节按周日时刻表。",
+  "12月27日到30日之间的romjul期间基本按平常时刻表，但校车和Kristiansand地区部分线路例外：A2、A26、34、57和42E线工作日停开，好几条线高峰时段班次减少，40E线这段时间不开往UiA。",
+  "12月31日除夕按周六时刻表，这次有夜班车，M1线往Sørlandsparken方向同样16点后减班。1月1日元旦按周日时刻表。",
+  "预约式小巴AKT Svipp在平安夜和除夕按周六时刻表，其他节日按周日时刻表；Åmli、Iveland、Lillesand和Homborsund四个区域在平安夜和除夕不运行，电话预约当天关闭，但可以在网上预约。",
+  "Kristiansand的客服和177线路查询电话在平安夜、圣诞节两天、除夕和元旦关闭，Arendal客服12月22日至1月4日关闭。具体班次请在AKT官网的行程规划或AKT Reise应用中查询，一切以官方为准。"
+ ],
+ "sources": [
+  [
+   "AKT：Jule- og nyttårsruter 2026",
+   "https://www.akt.no/aktuelt/jule-og-nyttarsruter-2026.10308.aspx"
+  ]
+ ]
+},
+{
  "slug": "new-year-2027-justice-changes-passport-fees-visa-police-arms",
  "cat": "yimin",
  "date": "2026-12-20",
