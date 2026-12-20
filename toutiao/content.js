@@ -2,6 +2,86 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "new-year-2027-justice-changes-passport-fees-visa-police-arms",
+ "cat": "yimin",
+ "date": "2026-12-20",
+ "title": "新年新规｜明年护照和身份证都要涨价：成人护照980 kr，成人身份证930 kr；入境签证有效期2月1日起可长达一年",
+ "lead": "司法和应急部汇总了新年前后在其主管领域生效的变化：护照、身份证收费上调，警察日常配枪写进法律，Trandum移民拘留中心改由监狱系统运营，入境签证规则也有调整。",
+ "points": [
+  "2027年护照和身份证收费：成人护照980 kr（涨140 kr），儿童护照590 kr（涨80 kr）；成人身份证930 kr（涨90 kr），儿童身份证560 kr（涨50 kr）；同时申请护照和身份证仍打八折",
+  "从2月1日起，入境签证（innreisevisum）的有效期上限从“最长90天”改为“最长一年”，并可以签发多次入境",
+  "1月1日起，警察日常配枪的做法写入警察法，但警察仍须能在不带枪的情况下执行任务；Trandum移民拘留中心改由监狱系统（kriminalomsorgen）运营",
+  "法院收费基数（rettsgebyr）从1,345 kr涨到1,380 kr，具体生效日和收费以官方公布为准"
+ ],
+ "body": [
+  "司法和应急部（Justis- og beredskapsdepartementet）12月18日在政府官网发布“新年新变化”汇总，并在12月20日更新。里面列出了不少和在挪威生活的外国人直接相关的内容，本文挑出几条整理。",
+  "护照和身份证涨价。按页面公布的2027年收费：成人护照980 kr，比今年贵140 kr；儿童护照590 kr，贵80 kr；成人国民身份证930 kr，贵90 kr；儿童身份证560 kr，贵50 kr；紧急护照1,400 kr，贵80 kr。同时申请护照和身份证继续享受八折，成人合计1,528 kr，儿童920 kr。页面只写了“明年”的收费，没有写具体从哪一天开始，以警察局（politiet.no）届时公布为准。已经入籍、打算给孩子或自己办挪威护照的读者，可以留意这一点。",
+  "入境签证调整。页面说，从2027年2月1日起，入境签证（innreisevisum）的有效期上限从“最长90天”延长到“最长一年”，而且可以签发多次入境。政府说明，这是根据欧盟委员会对挪威执行申根签证规则情况的评估所做的后续调整，目的是更好地掌握在挪威和申根区停留的外国人。页面没有说可停留的天数也随之改变，邀请国内亲友来探亲的家庭，具体办理要求请以UDI网站为准。",
+  "警察配枪写入法律。挪威警察现在已经普遍日常配枪。按页面说法，从1月1日起，修改后的警察法（politiloven）把这一做法正式写进法律，同时规定警察仍要能够在不带枪的情况下执行任务。政府给出的理由是，这样遇到严重和突发事件时警察可以更快反应。",
+  "移民拘留中心换管理方。1月1日起，位于Trandum的移民拘留中心（utlendingsinternat）由监狱管理系统接手运营；身份核查、遣返和驱逐出境等工作仍由警察负责。",
+  "其他收费变化：法院收费基数（rettsgebyr）从1,345 kr涨到1,380 kr；申请强制出售（tvangssalg）的收费从1.25个基数降到1.04个，2027年为1,435 kr（今年是1,681 kr）。监护人（verge）报酬和律师公费标准（salærsats，从1,375 kr涨到1,432 kr）也同步上调。",
+  "另外提醒：页面同时提到，2月1日起关于家庭团聚的移民法修改生效，本站此前已有专门文章介绍。以上各项的最终执行细节，以政府、警察局和UDI的官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Nytt fra nyttår på Justis- og beredskapsdepartementets område",
+   "https://www.regjeringen.no/no/aktuelt/nytt-fra-nyttar-pa-justis-og-beredskapsdepartementets-omrade/id3197321/"
+  ]
+ ]
+},
+{
+ "slug": "forskningsradet-156-mill-loneliness-research-december-20-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-20",
+ "title": "研究理事会拨款约156 mill. kr研究孤独：10个项目关注为什么有人越来越孤单、社会健康差距和更好的治疗",
+ "lead": "挪威研究理事会Forskningsrådet今天宣布，向10个研究项目拨款，共约156 mill. kr，研究孤独、社会群体之间的健康差距，以及医疗服务能做些什么。",
+ "points": [
+  "10个项目：8个各获15.9 mill. kr，NTNU一个项目获14.7 mill. kr，UiT一个项目获13.6 mill. kr",
+  "参与机构包括NTNU、OsloMet、Helse Sør-Øst、USN、NORCE、FHI、UiO和VID等",
+  "研究理事会负责人Mari Sundli Tveit说，需要更多了解为什么有些人会变得孤单，以及卫生服务能做什么"
+ ],
+ "body": [
+  "据NTB周日（12月20日）报道（Adresseavisen转载），挪威研究理事会（Forskningsrådet）决定资助10个研究项目，主题是孤独、社会健康不平等和改进治疗，总额约156 mill. kr。",
+  "按报道列出的金额，其中8个项目各获15.9 mill. kr，NTNU的一个项目（B HOME ID）获14.7 mill. kr，UiT的一个项目获13.6 mill. kr。参与的机构除了NTNU和UiT，还有OsloMet、东南部地区卫生局Helse Sør-Øst、东南挪威大学USN、研究机构NORCE、公共卫生研究院FHI、Oslo大学UiO和VID专科大学等。",
+  "研究理事会总干事Mari Sundli Tveit在报道中表示，需要更多知识来弄清楚为什么有些人最后会一个人，以及卫生服务在这方面可以做什么。",
+  "研究理事会是教育和研究部下属的国家机构，负责分配大量公共科研经费。各项目的具体研究内容和时间安排，可以在研究理事会网站上查看。",
+  "对读者来说：圣诞和新年是很多人团聚的时候，但也有人特别容易感到孤单，包括刚来挪威、身边没有亲友的新移民和留学生。如果你或身边的人感到孤独、情绪低落，可以联系家庭医生，或拨打心理援助热线Mental Helse的116 123（全天24小时）。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Forskningsrådet gir 156 millioner kroner til forskning på ensomhet",
+   "https://www.adressa.no/nyheter/innenriks/i/8PB7mW/forskningsraadet-gir-156-millioner-kroner-til-forskning-paa-ensomhet"
+  ]
+ ]
+},
+{
+ "slug": "telia-buys-obos-nett-382-mill-december-18-2026",
+ "cat": "jingji",
+ "date": "2026-12-20",
+ "title": "Telia买下OBOS Nett：作价382 mill. kr，约5万个光纤用户、近九成在Oslo地区，还需竞争管理局批准",
+ "lead": "电信公司Telia Norge 12月18日宣布，与住房合作社巨头OBOS达成协议，收购其光纤宽带公司OBOS Nett。很多Oslo地区住房合作社的住户家里用的就是OBOS Nett的网络。",
+ "points": [
+  "收购价382 mill. kr，OBOS Nett约有5万个活跃光纤用户，约87%在Oslo地区",
+  "OBOS Nett与住房合作社（borettslag）和共有公寓（sameie）签有580多份集体协议，2026年预计营收约100 mill. kr",
+  "交易还需要竞争管理局（Konkurransetilsynet）批准",
+  "用户合同和价格是否会变，目前双方没有公布，以公司后续通知为准"
+ ],
+ "body": [
+  "据Telia Norge 12月18日上午通过NTB发布的新闻稿，Telia已同意以382 mill. kr从OBOS手中收购光纤运营商OBOS Nett。",
+  "OBOS Nett目前约有5万个活跃光纤用户，其中约87%在Oslo地区。公司与住房合作社和共有公寓签订了580多份集体宽带协议，2026年预计营收约100 mill. kr。",
+  "Telia Norge首席执行官Bjørn Ivar Moen在新闻稿中表示，两家公司合在一起，可以在市场上发起更有力的竞争。OBOS集团总监、OBOS Nett董事长Øistein Gamst Sandlie则说，OBOS希望把精力放在核心业务上，Telia是合适的产业所有者。",
+  "新闻稿写明，这笔交易需要得到竞争管理局（Konkurransetilsynet）的批准，批准前交易不会完成。",
+  "对住户的影响：很多住房合作社是通过集体协议统一给全楼接入宽带和电视的，费用常常包含在每月的共同费用（felleskostnader）里。新闻稿没有提到现有协议、价格或服务会不会改变。住在OBOS Nett覆盖的合作社里的读者，如有疑问可以关注合作社董事会（styret）和OBOS Nett的通知。",
+  "本文只介绍公司公布的交易信息，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Telia Norge（NTB Kommunikasjon）：Telia kjøper OBOS Nett",
+   "https://kommunikasjon.ntb.no/pressemelding/19181693/telia-kjoper-obos-nett?lang=no"
+  ]
+ ]
+},
+{
  "slug": "toppe-leaves-sp-leadership-gram-open-mehl-returns-december-20-2026",
  "cat": "yaowen",
  "date": "2026-12-20",
