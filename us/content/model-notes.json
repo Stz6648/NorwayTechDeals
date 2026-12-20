@@ -1,0 +1,245 @@
+{
+  "_note": "Hand-written, model-specific notes for us/build.js model pages. Keys are model slugs from models.json. specs = [label, value] pairs; about = paragraphs (HTML allowed: plain text and <a> links to other price pages only); alternatives = slugs of related model pages.",
+  "rtx-5090": {
+    "specs": [
+      [
+        "Memory",
+        "32 GB GDDR7"
+      ],
+      [
+        "Launched",
+        "January 2025"
+      ],
+      [
+        "US launch price",
+        "$1,999"
+      ],
+      [
+        "Board power",
+        "575 W"
+      ],
+      [
+        "Power connector",
+        "12V-2x6 (16-pin)"
+      ]
+    ],
+    "about": [
+      "The RTX 5090 is NVIDIA's flagship of the RTX 50 generation. Its 32 GB of memory is the main reason many buyers want it: it fits large local AI models and heavy 3D scenes that do not fit in the 24 GB of an RTX 4090.",
+      "That also shapes the used market. A lot of RTX 5090 cards are bought for AI work rather than gaming, so used listings can come from machines that ran at full load for long periods. Ask how the card was used, and expect sellers to price it close to new while supply stays tight.",
+      "At 575 W it needs a strong power supply, usually 1000 W or more, and a case with room for a very long, thick cooler. Budget for that before you compare prices."
+    ],
+    "alternatives": [
+      "rtx-4090",
+      "rtx-5080",
+      "rtx-3090"
+    ]
+  },
+  "rtx-3090": {
+    "specs": [
+      [
+        "Memory",
+        "24 GB GDDR6X"
+      ],
+      [
+        "Launched",
+        "September 2020"
+      ],
+      [
+        "US launch price",
+        "$1,499"
+      ],
+      [
+        "Board power",
+        "350 W"
+      ],
+      [
+        "Power connectors",
+        "2 or 3 × 8-pin, by model"
+      ]
+    ],
+    "about": [
+      "The RTX 3090 is now mostly bought used, and mostly for one reason: 24 GB of memory at a fraction of the price of newer cards with the same capacity. That makes it a popular budget choice for running local AI models, where memory size matters more than raw speed.",
+      "For pure gaming it is less of a bargain. Newer mid-range cards such as the <a href=\"/price-rtx-4070-super\">RTX 4070 Super</a> are similar in speed, use far less power and support DLSS 3 frame generation, which the RTX 3090 does not.",
+      "Most RTX 3090 cards on eBay are four to six years old, and many ran through the 2021 mining boom. The memory chips on the back of the board run hot on this model, so ask about temperatures, fan noise and whether the thermal pads have been replaced."
+    ],
+    "alternatives": [
+      "rtx-4090",
+      "rtx-3080",
+      "rtx-4070-super"
+    ]
+  },
+  "rtx-4080-super": {
+    "specs": [
+      [
+        "Memory",
+        "16 GB GDDR6X"
+      ],
+      [
+        "Launched",
+        "January 2024"
+      ],
+      [
+        "US launch price",
+        "$999"
+      ],
+      [
+        "Board power",
+        "320 W"
+      ],
+      [
+        "Power connector",
+        "16-pin (12VHPWR)"
+      ]
+    ],
+    "about": [
+      "The RTX 4080 Super replaced the original RTX 4080 at a lower launch price, with slightly more cores. In games the two are close, so a used non-Super RTX 4080 at a lower price can be just as good a buy. Check the exact model name in each listing, because sellers mix them up.",
+      "It is a strong 4K card with 16 GB of memory and DLSS 3 frame generation. Its main rival on the used market is the <a href=\"/price-rtx-5080\">RTX 5080</a>, which is a little faster and adds DLSS 4 multi-frame generation, so compare the two price gaps before you decide.",
+      "The card uses the 16-pin 12VHPWR power connector. On a used card, look closely at photos of the plug for melting or discoloration."
+    ],
+    "alternatives": [
+      "rtx-5080",
+      "rtx-4070-ti-super",
+      "rtx-4090"
+    ]
+  },
+  "rtx-4070-ti-super": {
+    "specs": [
+      [
+        "Memory",
+        "16 GB GDDR6X"
+      ],
+      [
+        "Launched",
+        "January 2024"
+      ],
+      [
+        "US launch price",
+        "$799"
+      ],
+      [
+        "Board power",
+        "285 W"
+      ],
+      [
+        "Power connector",
+        "16-pin (12VHPWR) on most models"
+      ]
+    ],
+    "about": [
+      "The RTX 4070 Ti Super is the cheapest card of the RTX 40 generation with 16 GB of memory on a 256-bit bus. That extra memory over the 12 GB RTX 4070 Ti is what makes it age better at 1440p and 4K with high texture settings.",
+      "Be careful with listing titles: the RTX 4070 Ti (12 GB) and the RTX 4070 Ti Super (16 GB) are different cards, and some sellers drop the word Super. Check the memory size in the listing before you trust the price.",
+      "On the used market it competes with the newer <a href=\"/price-rtx-5070-ti\">RTX 5070 Ti</a>, which also has 16 GB and adds DLSS 4 multi-frame generation. If the two sell for similar money, the newer card is usually the better buy."
+    ],
+    "alternatives": [
+      "rtx-5070-ti",
+      "rtx-4080-super",
+      "rtx-4070-super"
+    ]
+  },
+  "rtx-5070-ti": {
+    "specs": [
+      [
+        "Memory",
+        "16 GB GDDR7"
+      ],
+      [
+        "Launched",
+        "February 2025"
+      ],
+      [
+        "US launch price",
+        "$749"
+      ],
+      [
+        "Board power",
+        "300 W"
+      ],
+      [
+        "Power connector",
+        "12V-2x6 (16-pin)"
+      ]
+    ],
+    "about": [
+      "The RTX 5070 Ti is the RTX 50 card many buyers settle on: 16 GB of fast GDDR7 memory and speed close to the <a href=\"/price-rtx-4080-super\">RTX 4080 Super</a>, at a lower launch price. It supports DLSS 4 with multi-frame generation.",
+      "Because it is a recent card, many used listings are still under the original manufacturer warranty. Ask for the purchase date and receipt, since some brands only honor warranty for the first owner or with proof of purchase.",
+      "Store prices for this card have often sat above its $749 launch price, so the gap between new and used can be smaller than you expect. Use the table at the top of this page to check the current gap."
+    ],
+    "alternatives": [
+      "rtx-4070-ti-super",
+      "rtx-5080",
+      "rtx-5070"
+    ]
+  },
+  "rtx-5060-ti": {
+    "specs": [
+      [
+        "Memory",
+        "8 GB or 16 GB GDDR7"
+      ],
+      [
+        "Launched",
+        "April 2025"
+      ],
+      [
+        "US launch price",
+        "$379 (8 GB), $429 (16 GB)"
+      ],
+      [
+        "Board power",
+        "180 W"
+      ],
+      [
+        "Power connector",
+        "8-pin on most models"
+      ]
+    ],
+    "about": [
+      "The RTX 5060 Ti comes in two versions with the same name: 8 GB and 16 GB. They look identical in most listing photos, so the memory size is the single most important thing to check. The 16 GB version holds up much better in newer games and is the one most reviewers recommend.",
+      "It is a 1080p and entry-level 1440p card that uses little power, so most existing power supplies can run it. It supports DLSS 4 multi-frame generation.",
+      "Used prices for a card this new are often close to the price of a new one. If the saving is small, a new card with full warranty and an easy return is usually the safer choice."
+    ],
+    "alternatives": [
+      "rtx-4060-ti",
+      "rtx-5070",
+      "rtx-3060-ti"
+    ]
+  },
+  "ryzen-7-5700x": {
+    "specs": [
+      [
+        "Cores / threads",
+        "8 / 16"
+      ],
+      [
+        "Socket",
+        "AM4"
+      ],
+      [
+        "Launched",
+        "April 2022"
+      ],
+      [
+        "US launch price",
+        "$299"
+      ],
+      [
+        "TDP",
+        "65 W"
+      ],
+      [
+        "Cooler in the box",
+        "No"
+      ]
+    ],
+    "about": [
+      "The Ryzen 7 5700X is one of the cheapest ways to get eight cores into an existing AM4 motherboard. It works in many B450, X470, B550 and X570 boards after a BIOS update, which makes it a popular drop-in upgrade for older Ryzen builds.",
+      "It does not include a cooler. If you are upgrading an existing AM4 build, your current cooler will usually fit; if not, add a cooler to your budget.",
+      "For gaming, the <a href=\"/price-ryzen-7-5800x3d\">Ryzen 7 5800X3D</a> is clearly faster on the same socket thanks to its extra cache, but it usually costs much more used. Check your motherboard's CPU support list before you buy either chip, and read our <a href=\"/am4-cpu-upgrade-used-ebay\">AM4 upgrade guide</a>."
+    ],
+    "alternatives": [
+      "ryzen-7-5800x3d",
+      "ryzen-7-7700x",
+      "ryzen-5-7600x"
+    ]
+  }
+}
