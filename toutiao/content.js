@@ -2,6 +2,223 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "toppe-leaves-sp-leadership-gram-open-mehl-returns-december-20-2026",
+ "cat": "yaowen",
+ "date": "2026-12-20",
+ "title": "最新进展：中间党副党魁Kjersti Toppe也不再连任，第一副党魁Gram表示愿意接班；前司法大臣Mehl宣布回国",
+ "lead": "中间党（Sp）党魁Vedum宣布明年春天卸任后，副党魁Kjersti Toppe也确认不在4月党代会上寻求连任，并退出中央委员会。党魁人选的竞争开始浮出水面。",
+ "points": [
+  "Toppe（59岁）不再竞选副党魁，也退出党中央委员会；据NTB报道，她上周已告知选举委员会",
+  "她将专心担任议会卫生和护理委员会主席，目标是推动卫生改革、取消现行的地区医院企业（helseforetak）体制",
+  "第一副党魁Bjørn Arild Gram表示愿意出任党魁；此前前农业大臣Pollestad也表示有意参选",
+  "前司法大臣Emilie Enger Mehl在Instagram宣布结束一年海外生活回到挪威，并表示愿意重新为政治出力"
+ ],
+ "body": [
+  "这是本站12月19日报道“Vedum宣布明年4月卸任”的后续。据NTB 12月19日凌晨的报道，中间党副党魁（nestleder）Kjersti Toppe不会在明年4月的全国党代会（landsmøte）上竞选连任，同时也退出党的中央委员会（sentralstyre）。",
+  "报道说，Toppe在媒体开始猜测之前，已于上周把决定告诉了党的选举委员会。她对Klassekampen表示，这一决定和近期党内的其他变动没有关系。",
+  "Toppe自2009年起代表Hordaland选区担任议员，2021年至2025年在工党—中间党联合政府中任儿童与家庭大臣。她说今后会把精力集中在议会卫生和护理委员会，推动一项卫生改革，并主张取消现在由地区医院企业（helseforetak）管理医院的模式。",
+  "党魁接班方面，Vedum本人周五晚间确认，他将在春天卸任党魁，党代会后也不再担任议会党团领袖，但不会指定接班人。第一副党魁Bjørn Arild Gram表示，他愿意出任党魁。本站此前报道，前农业大臣Geir Pollestad也表示对参加党魁竞争持积极态度。",
+  "另据NTB报道，前司法大臣Emilie Enger Mehl在Instagram上宣布，她在国外生活一年后将回到挪威，并表示准备好重新在政治上出力。她是否会参加党内领导职位的竞争，目前尚未确认。",
+  "按照中间党的程序，新领导层先由选举委员会提出提名，再由明年4月的党代会选出。最终人选以党内正式公布为准。"
+ ],
+ "sources": [
+  [
+   "Også Kjersti Toppe gir seg i Sp-ledelsen（NTB/Adresseavisen）",
+   "https://www.adressa.no/nyheter/innenriks/i/Qrx8nV/ogsaa-kjersti-toppe-gir-seg-i-sp-ledelsen"
+  ],
+  [
+   "Toppe gir seg i Sp-toppen（Klassekampen）",
+   "https://klassekampen.no/artikkel/2026-12-19/toppe-gir-seg-i-sp-toppen"
+  ]
+ ]
+},
+{
+ "slug": "guide-skilled-worker-change-job-lose-job-udi",
+ "cat": "yimin",
+ "date": "2026-12-20",
+ "title": "移民规则｜技术工人居留想换工作或丢了工作怎么办：同类工作换老板不用重新申请，7天内通知警察；失业可留最多6个月找工作",
+ "lead": "拿技术工人（faglært）居留的人，换雇主、换岗位、被裁员时各有不同规定。根据UDI官网当前页面，关键是看新工作和原来获批的是不是“同一类工作”。",
+ "points": [
+  "换雇主但做同一类工作：不需要新居留，但要在开始新工作后7天内通知住地警察",
+  "换成另一类工作（哪怕在同一家公司）：必须重新申请，拿到新许可前不能开始新岗位",
+  "失去工作：7天内通知警察，可以留在挪威最多6个月找新工作，前提是居留在这段时间内一直有效",
+  "不能兼职开公司、做自由职业或接其他客户的活；临时停薪（permittert）期间居留有效，不必另行通知"
+ ],
+ "body": [
+  "技术工人居留是很多在挪威工作的华人持有的居留类型。UDI官网的说明是：这种许可针对的是一种“工作类型”，决定书上可能写明雇主。因此换工作时，第一步要判断新工作和原来获批的是不是同一类工作。",
+  "【同一类工作，换雇主】不需要申请新的居留许可，但新工作仍然要符合技术工人居留的条件，工资和工作条件不能低于挪威该行业的正常水平。开始新工作后，要在7天内通知你住地的警察。",
+  "【换成另一类工作】只要岗位类型变了，不论是在同一个雇主还是新雇主那里，都必须重新申请居留许可，而且在拿到新许可之前不能开始做新岗位的工作。申请要交费，具体金额请看UDI的收费页面。",
+  "【失去工作】如果被解雇或合同结束，要在7天内通知住地警察。之后可以在挪威留最长6个月找新工作，但居留许可必须在这整段时间内有效。找到同类新工作的，不用申请新许可，同样在开工后7天内通知警察；找到不同类工作的，要先申请、获批后才能上班。如果只是被临时停薪（permittert，全部或部分），居留在有效期内仍然有效，不需要通知UDI或警察。",
+  "【工作时间和兼职】申请时，岗位一般要求是全职，UDI说岗位至少80%时会批准。UDI还提醒，实际工作比合同多或少、拿不到约定工资、一年内在国外住超过6个月，都可能导致居留被撤销。拿技术工人居留、受雇于挪威雇主的人，不能同时自己开公司、做自由职业或给其他客户接活；给国外雇主远程工作也不行，除非这本身就是获批工作的一部分。",
+  "【许可期限】需要职业高中（fagutdanning）资格的岗位，一次最多批1年；需要大学或学院学历的岗位，一次最多批3年。持技术工人居留满3年后可以考虑申请永居（本站12月8日有永居条件专文）。",
+  "UDI说，处理时间估计每月更新，打电话也问不出比官网更多的信息。以上内容根据UDI官网2026年12月20日的页面整理，个人情况不同，具体以UDI官网为准。"
+ ],
+ "sources": [
+  [
+   "UDI：Vanlige spørsmål om oppholdstillatelse for faglærte",
+   "https://www.udi.no/svarsider/svarside-faglaert/"
+  ],
+  [
+   "UDI：Skal søke – Faglært",
+   "https://www.udi.no/skal-soke/arbeidsinnvandring/faglart/"
+  ]
+ ]
+},
+{
+ "slug": "rent-index-q3-2026-husleie-bergen-oslo-tromso",
+ "cat": "jingji",
+ "date": "2026-12-20",
+ "title": "租金解读｜第三季度租金同比涨6.46%：Bergen涨14.93%最多，Oslo平均月租17,381 kr全国最高，Tromsø只涨1.73%",
+ "lead": "租房平台Husleie.no的第三季度租金指数显示，全国平均月租13,239 kr，比去年同期涨6.46%。不同机构的统计差别不小，Bergen的涨幅尤其如此。",
+ "points": [
+  "全国平均月租13,239 kr，同比涨6.46%；Oslo平均17,381 kr，涨5.44%",
+  "Bergen涨14.93%到14,609 kr，Stavanger/Sandnes涨8.49%，Trondheim涨4.66%，Tromsø涨1.73%",
+  "调查中49.4%的租客说过去一年动用存款付房租，31.6%把税后收入一半以上花在房租上",
+  "各机构方法不同：Utleiemegleren统计9月Bergen同比涨7.8%，Eiendom Norge统计Bergen第二季度环比还跌了1.1%"
+ ],
+ "body": [
+  "本站12月14日报道过Utleiemegleren的11月租金数据。这里再看另一份数据：租房平台Husleie.no在2026年10月2日（10月5日更新）发布的第三季度租金指数。它比较的是2026年第三季度和2025年第三季度的平均租金，数据来自平台上约11万名房东和16万名租客，每月新增约3,000份合同。",
+  "按这份指数，全国平均月租为13,239 kr，同比上涨6.46%。几个大城市：Oslo平均17,381 kr，涨5.44%；Bergen 14,609 kr，涨14.93%；Trondheim 13,286 kr，涨4.66%；Stavanger/Sandnes 14,259 kr，涨8.49%；Tromsø 14,531 kr，只涨1.73%。",
+  "中等城市里，Drammen平均15,071 kr，涨9.76%；Ålesund 12,709 kr，涨12.57%；Porsgrunn/Skien 12,861 kr，涨9.50%；Kristiansand 11,674 kr，涨5.90%。Husleie.no市场主管Andreas Sæle表示，全国范围的租金上涨在加快。",
+  "平台同时公布了对近期租客的调查（未注明样本量）：49.4%的人说过去一年动用了存款来交房租，40.4%放弃了度假或休闲活动，34.6%减少了食品开支，31.6%把税后收入一半以上用于房租；41.7%的人想买房，但预计五年内买不起。",
+  "要注意的是，不同机构的租金统计方法和时间段不同，结果差别不小。Utleiemegleren根据自己管理的房源，统计2026年9月同比全国涨5.4%、Oslo涨5.7%、Bergen涨7.8%、Trondheim涨3.1%。Eiendom Norge（数据由Eiendomsverdi整理）则显示，第二季度Oslo环比涨3.6%，Bergen反而跌了1.1%；过去四个季度Oslo涨4.7%，Stavanger/Sandnes涨6.5%。",
+  "对租客来说，可以把这些数字当作和房东谈租金、评估搬家时的参考。挪威法律对已签合同的租金上调有限制，一般按消费物价指数（KPI）调整，具体以合同和Husleieloven规定为准。以上内容只是数据解读，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Husleieindeksen for tredje kvartal 2026（Husleie.no）",
+   "https://www.husleie.no/ressurser/husleiebloggen/husleieindeksen-for-tredje-kvartal-2026/"
+  ],
+  [
+   "Leieprisene spriker: Bergen øker mer enn dobbelt så mye som Trondheim（Utleiemegleren/NTB）",
+   "https://kommunikasjon.ntb.no/pressemelding/19091780/leieprisene-spriker-bergen-oker-mer-enn-dobbelt-sa-mye-som-trondheim?lang=no"
+  ],
+  [
+   "Fortsatt oppgang i leieprisene（Eiendom Norge）",
+   "https://eiendomnorge.no/nyheter/fortsatt-oppgang-i-leieprisene-article3082-919.html"
+  ]
+ ]
+},
+{
+ "slug": "christmas-mountain-roads-haukelifjell-hardangervidda-forecast-december-20-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-20",
+ "title": "圣诞翻山开车看天气：E134 Haukelifjell和rv. 7 Hardangervidda周一、周二最平稳，平安夜可能有强风和降雪",
+ "lead": "雪、风加上接近零度的气温，可能让圣诞期间翻越Haukelifjell和Hardangervidda的交通变得困难。两条路近几天都有车队通行的记录，周一、周二预计是最适合出行的日子。",
+ "points": [
+  "E134 Haukelifjell和rv. 7 Hardangervidda近日都实行过车队通行，周六Hardangervidda还因拖车临时封闭",
+  "预报显示周一（21日）、周二（22日）相对平稳，Haugastøl周一低至零下8度左右",
+  "12月23日起风雪加大，平安夜西风可能达到强风级别，Haukeliseter 0到2度并下雪",
+  "道路局提醒带好保暖衣物、食物和饮料，加满油或充满电；出发前查看最新路况"
+ ],
+ "body": [
+  "地方电台Radio Haugaland 12月19日报道，圣诞假期翻越Haukelifjell（E134）和Hardangervidda（rv. 7）两条山路的交通可能比较困难。原因是降雪、风力加大，气温又在零度上下徘徊。报道说两条路最近都实行过车队通行（kolonnekjøring），周六Hardangervidda还因为拖救车辆临时封闭过一段时间。本站12月19日曾报道E134周五下午的车队通行。",
+  "根据报道引用的山地天气预报（12月19日获取）：周日（20日）Haukelifjell有阵雪，约零下2度；Hardangervidda的Haugastøl有小雪，零下7到零下4度。周一（21日）Haukelifjell天气干燥，Haugastøl低至零下8度左右；周二（22日）多云，降水不多。",
+  "从12月23日（lille julaften）起天气转差：Haukelifjell有雪，风力逐渐加大，气温在零下2度到零上2度之间。平安夜（24日）Haukeliseter一带预计有雪，西风可能达到强风级别，气温0到2度。25日、26日Haukelifjell的预报还不明朗，Hardangervidda可能有降水和降雪。",
+  "报道认为，周一和周二是这段时间最平稳的出行日。计划在圣诞前开车往返东西部的人，可以考虑提前出发。天气预报会变化，请以气象局（MET/yr.no）和道路局的最新信息为准。",
+  "道路局（Statens vegvesen）提醒，冬季翻山要带上保暖衣物、食物和饮料，油箱加满或电池充足，以防遇到车队通行或临时封路时长时间等待。出发前可在道路局网站或拨打175查询实时路况。"
+ ],
+ "sources": [
+  [
+   "Kan bli krevende juletrafikk over fjellet（Radio Haugaland）",
+   "https://radioh.no/kan-bli-krevende-juletrafikk-over-fjellet/"
+  ]
+ ]
+},
+{
+ "slug": "kindergarten-strike-escalates-january-4-216-more-44-kindergartens",
+ "cat": "shenghuo",
+ "date": "2026-12-20",
+ "title": "最新进展：私立幼儿园罢工1月4日再扩大，新增216人、44家幼儿园，Arendal、Asker、Moss、Halden和Ringsaker的家长注意",
+ "lead": "Fagforbundet、Utdanningsforbundet和Delta三家工会宣布罢工第三步：明年1月4日（周一）起，再有216名员工在44家私立幼儿园罢工，参加罢工的总人数将达到864人。",
+ "points": [
+  "1月4日起新增216人、44家幼儿园，涉及Arendal、Asker、Moss、Halden和Ringsaker五个新的市",
+  "罢工总人数将升到864人；争议主要是养老金：FUS员工想保留现有混合型养老金",
+  "罢工12月8日开始，首批311人、26家幼儿园；12月14日起扩大",
+  "受影响家长请留意自己幼儿园的通知，以工会和幼儿园公布的名单为准"
+ ],
+ "body": [
+  "本站12月17日报道过私立幼儿园罢工扩大。Fagforbundet在12月17日下午发布的新闻稿中宣布了罢工的第三步：从2027年1月4日（周一）起，再有216名员工在44家幼儿园加入罢工。新闻稿发布于圣诞前，许多家长可能还没注意到，因此这里再提醒一次。",
+  "这次新增的五个市是Arendal、Asker、Moss、Halden和Ringsaker。加上已在罢工的人，参加罢工的总人数将达到864人。",
+  "这场劳资纠纷的双方是三家工会（Fagforbundet、Utdanningsforbundet、Delta）和雇主组织NHO Geneo以及幼儿园连锁FUS。争议主要在养老金：FUS的员工希望保留现有的混合型养老金（hybridpensjon），其他NHO旗下幼儿园的员工希望得到类似的安排。工会方面说，雇主不愿保障员工的养老金。",
+  "罢工在调解失败后于12月8日开始，首批311名员工、26家幼儿园。12月14日起又有337人加入。按新闻稿的说法，12月14日以来有来自52家幼儿园的648名员工在罢工（本站此前根据其他报道写过56家，各方统计口径可能不同）。",
+  "Fagforbundet谈判负责人Line Tollefsen、Utdanningsforbundet谈判负责人Ann Mari Milo Lorentzen和Delta联合会负责人Trond Ellefsen都在新闻稿中对罢工升级发表了看法。雇主方的回应可查看NHO Geneo的公开信息。",
+  "如果孩子在罢工涉及的幼儿园，幼儿园通常会提前通知开放情况。具体名单、是否能提供部分照护，请以工会公布的名单和自己幼儿园的通知为准。双方是否会在1月4日前恢复谈判，目前尚未确认。"
+ ],
+ "sources": [
+  [
+   "Barnehagestreiken trappes opp: 216 nye ansatte ut i streik på nyåret（Fagforbundet/NTB）",
+   "https://kommunikasjon.ntb.no/pressemelding/19181178/barnehagestreiken-trappes-opp-216-nye-ansatte-ut-i-streik-pa-nyaret?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "faerder-taxi-boat-aground-nine-rescued-december-19-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-20",
+ "title": "Færder一艘出租船周六深夜搁浅：船上9人全部被救上岸，警方说无人受伤，原因是航行判断失误",
+ "lead": "周六（12月19日）午夜前，Vestfold的Færder市海域一艘出租船（taxibåt）冲上沙洲，警方随即展开救援，约一小时后9人全部安全上岸。",
+ "points": [
+  "事发在Færder市Borgheim外的Tjeldeskjær附近，周六午夜前不久",
+  "约一小时后船上9人全部被送上岸，据警方说没有人身体受伤",
+  "Sørøst警区行动负责人说，搁浅原因是航行判断错误",
+  "冬季夜间海上出行要穿救生衣，遇险可拨打救援电话"
+ ],
+ "body": [
+  "据NTB报道，周六（12月19日）午夜前不久，Sørøst警区在Færder市展开一次救援行动。一艘出租船在Borgheim外Tjeldeskjær附近冲上了一处沙洲。",
+  "大约一小时后，船上9人全部被送上岸。Sørøst警区行动负责人Marius Daffinrud Fosvold表示，没有人身体受伤。",
+  "据警方说，搁浅的原因是航行判断出错。警方没有公布更多细节，是否会进一步调查，目前尚未确认。",
+  "圣诞前后，沿海地区不少人会坐船参加聚会或回家。冬季夜间海上天黑、气温低，一旦落水非常危险。出行时应穿好救生衣，选择正规运营的船只；遇到海上险情可拨打海上救援电话120（Hovedredningssentralen），其他紧急情况拨打112。"
+ ],
+ "sources": [
+  [
+   "Nattens viktigste nyheter（NTB/Radio Haugaland）",
+   "https://radioh.no/ogsa-kjersti-toppe-gir-seg-i-sp-ledelsen/"
+  ]
+ ]
+},
+{
+ "slug": "guxue-daxue",
+ "cat": "guxue",
+ "date": "2026-12-20",
+ "book": "大学",
+ "fanti": {
+  "name": "大學",
+  "hook": "修身齊家治國平天下，原來出自這本小書",
+  "quotes": [
+   "大學之道，在明明德，在親民，在止於至善。",
+   "物有本末，事有終始，知所先後，則近道矣。",
+   "自天子以至於庶人，壹是皆以修身為本。",
+   "苟日新，日日新，又日新。",
+   "所謂誠其意者，毋自欺也。"
+  ]
+ },
+ "title": "古书一页｜《大学》：修身齐家治国平天下，原来出自这本小书",
+ "lead": "《大学》本来只是《礼记》里的一篇，不到两千字，却被宋代的朱熹排在“四书”第一位，成为古人读书入门的第一本。一句话概括：做大事要从管好自己开始，一步步由内到外，从修身到齐家，再到治国、平天下。",
+ "points": [
+  "作者：作者不详，一般认为是战国末到西汉初的儒家学者所作；朱熹认为“经”是孔子的话、由曾子记述，“传”是曾子的意思、由门人记录，但这一说法后人多有怀疑",
+  "篇幅：原为《礼记》第四十二篇，全文一千七百多字（各家统计略有出入）；朱熹把它分为“经一章、传十章”",
+  "地位：宋代二程整理过篇章次序，朱熹作《大学章句》，把它和《论语》《孟子》《中庸》合为“四书”，并列在首位",
+  "最有名的一句：大学之道，在明明德，在亲民，在止于至善"
+ ],
+ "body": [
+  "【浓缩成五句话】一、学问的目标有三个，叫“三纲领”：发扬自己本有的好品德（明明德），让百姓也能不断更新向善（亲民，朱熹读作“新民”），最后达到最好的境界并坚持下去（止于至善）。二、实现目标有八个步骤，叫“八条目”：格物、致知、诚意、正心、修身、齐家、治国、平天下。三、这八步有先后，前面做好才能做后面，根本在“修身”。四、修身先要诚意，诚意就是不自欺，一个人独处时也要谨慎（慎独）。五、治国要以德为本，财富是末，统治者聚敛财富，民心就会散。",
+  "【名句】大学之道，在明明德，在亲民，在止于至善。——“大人之学”的道理，在于发扬光明的德行，在于使百姓革新向善，在于达到并保持最完善的境界。这就是全书的总纲。",
+  "【名句】物有本末，事有终始，知所先后，则近道矣。——东西有根本和枝节，事情有开头和结尾，知道什么该先、什么该后，就接近正道了。今天说做事要分清轻重缓急，也是这个意思。",
+  "【名句】自天子以至于庶人，壹是皆以修身为本。——从天子到普通百姓，一律都要把修养自身当作根本。在等级森严的古代，这句话强调人人在修身面前平等。",
+  "【名句】苟日新，日日新，又日新。——如果能有一天革新自己，就要天天革新，不断革新。《大学》说这是商汤刻在洗浴用的盘上的铭文。",
+  "【名句】所谓诚其意者，毋自欺也。——所谓让心意真诚，就是不要欺骗自己。书里接着说，要像讨厌难闻的气味、喜欢美丽的颜色那样自然真实，所以君子独处时一定要谨慎。",
+  "【书里的小故事】商汤的“洗澡盆格言”：传说商朝开国君主汤，在每天洗澡用的盘子上刻了“苟日新，日日新，又日新”九个字，洗去身上污垢的时候，也提醒自己每天洗去心里的旧习气。《大学》引用这个故事，说明修身是天天要做的事，不是一次就完成。",
+  "【适合谁读、怎么读】《大学》篇幅很短，一两个小时就能读完原文，适合想了解儒家思想框架的入门读者，也适合给自己定目标、讲究“先做好自己”的上班族。建议先读第一章，把“三纲领、八条目”弄清楚，再对照朱熹《大学章句》或现代注本读后面的解释部分；读完再读《中庸》，两篇常被放在一起。"
+ ],
+ "sources": [
+  [
+   "维基百科：礼记·大学",
+   "https://zh.wikipedia.org/wiki/%E7%A6%AE%E8%A8%98%C2%B7%E5%A4%A7%E5%AD%B8"
+  ]
+ ]
+},
+{
  "slug": "christmas-weather-wet-green-mountain-snow-met-december-19-2026",
  "cat": "shenghuo",
  "date": "2026-12-19",
