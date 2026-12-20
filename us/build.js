@@ -145,6 +145,47 @@ const TIPS = {
   "Refurbished": "Look at who refurbished it: manufacturer or eBay-certified programs carry a warranty, seller-refurbished items often do not."
 };
 const modelPages = [];
+// Hand-written, model-specific notes (specs, who it suits, model-specific risks) so each price page has its own text.
+const notesPath = path.join(here, "content", "model-notes.json");
+const modelNotes = fs.existsSync(notesPath) ? JSON.parse(fs.readFileSync(notesPath, "utf8")) : {};
+// Price history (one row per eBay listing per day) for a per-model weekly trend.
+const historyPath = path.join(root, "price-history.json");
+const priceHistory = fs.existsSync(historyPath) ? JSON.parse(fs.readFileSync(historyPath, "utf8")) : [];
+const ALLOWED_TAGS = /<(?!\/?(a)(\s|>))[^>]*>/gi; // notes may only contain <a> links
+const safeNote = s => String(s).replace(ALLOWED_TAGS, "");
+function modelNotesHtml(m) {
+  const n = modelNotes[m.slug];
+  if (!n) return "";
+  const specs = (n.specs || []).length ? `<div class="tw"><table><tbody>${n.specs.map(([k, v]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table></div>` : "";
+  const about = (n.about || []).map(p => `<p>${safeNote(p)}</p>`).join("");
+  const alts = (n.alternatives || []).map(s => modelCfg.models.find(x => x.slug === s)).filter(Boolean);
+  const altHtml = alts.length ? `<p>Compare with: ${alts.map(x => `<a href="/price-${x.slug}">${esc(x.name)}</a>`).join(", ")}.</p>` : "";
+  return `<h2>About the ${esc(m.name)}</h2>${specs}${about}${altHtml}`;
+}
+// Weekly median used and new price for one model, from price-history.json, using the same rules as the page.
+function modelTrendHtml(m) {
+  if (!priceHistory.length) return "";
+  const re = new RegExp(m.match, "i"), ex = m.exclude ? new RegExp(m.exclude, "i") : null;
+  const byWeek = {};
+  for (const r of priceHistory) {
+    if (r.currency !== "USD" || r.category !== m.category) continue;
+    const name = r.productName || "", price = Number(r.price);
+    if (!(price > 0) || !re.test(name) || (ex && ex.test(name)) || BAD.test(name)) continue;
+    if (m.minPrice && price < m.minPrice) continue;
+    const g = groupOf(r.condition);
+    if (g !== "New" && g !== "Used") continue;
+    if (g === "New" && /\b(used|pre-?owned)\b/i.test(name)) continue;
+    if (g === "Used" && /\b(brand new|new sealed|sealed|new in box)\b/i.test(name)) continue;
+    const d = new Date(r.date + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); // Monday of that week
+    const wk = d.toISOString().slice(0, 10);
+    ((byWeek[wk] ||= { New: [], Used: [] })[g]).push(price);
+  }
+  const weeks = Object.keys(byWeek).sort().slice(-6).filter(w => byWeek[w].Used.length >= 3 || byWeek[w].New.length >= 3);
+  if (weeks.length < 2) return "";
+  const cell = a => a.length >= 3 ? usd(Math.round(median(a))) : "–";
+  const wkName = w => new Date(w + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  return `<h2>${esc(m.name)} price trend by week</h2><p>Median eBay asking price per week from our daily snapshots. A dash means too few listings that week to give a fair number.</p><div class="tw"><table><thead><tr><th>Week of</th><th>Used median</th><th>New median</th></tr></thead><tbody>${weeks.reverse().map(w => `<tr><td>${esc(wkName(w))}</td><td>${cell(byWeek[w].Used)}</td><td>${cell(byWeek[w].New)}</td></tr>`).join("")}</tbody></table></div>`;
+}
 // Display-only cleanup of seller listing titles: emoji, check marks, stale shipping dates and shouting.
 const cleanTitle = s => String(s || "")
   .replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, "")
@@ -241,7 +282,7 @@ function buildModel(m) {
   const cheapestAll = hits.reduce((a, b) => Number(b.o.price) < Number(a.o.price) ? b : a);
   const lead = `On ${esc(dateEn)} we found ${hits.length} qualifying eBay listings for the ${esc(m.name)}. ` + (newLow != null ? `The cheapest new one costs ${usd(newLow)}. ` : "") + `The lowest price in any condition is ${usd(cheapestAll.o.price)} (${esc(cheapestAll.g.toLowerCase())}).`;
   const slug = "price-" + m.slug;
-  const body = `<h1>${esc(m.name)} price on eBay: used vs new, open box and refurbished</h1><p class="muted">Last updated: ${esc(dateEn)} · catalogue snapshot</p><p>${lead}</p>${PRICE_NOTICE}<h2>Price by condition</h2><div class="tw"><table><thead><tr><th>Condition</th><th>Listings</th><th>Lowest</th><th>Median</th><th>Lowest vs cheapest new</th></tr></thead><tbody>${rows}</tbody></table></div><p class="muted">Median and lowest are calculated from the listings in our catalogue snapshot, not from every eBay listing.</p>${lists}${modelExtras(m, by, newLow)}<h2>Before you buy</h2><p>Always compare the exact variant, check the seller's feedback and return policy, and read the full listing. A low price is only a good deal if the item is what it says it is.</p>${DISCLOSURE}`;
+  const body = `<h1>${esc(m.name)} price on eBay: used vs new, open box and refurbished</h1><p class="muted">Last updated: ${esc(dateEn)} · catalogue snapshot</p><p>${lead}</p>${PRICE_NOTICE}<h2>Price by condition</h2><div class="tw"><table><thead><tr><th>Condition</th><th>Listings</th><th>Lowest</th><th>Median</th><th>Lowest vs cheapest new</th></tr></thead><tbody>${rows}</tbody></table></div><p class="muted">Median and lowest are calculated from the listings in our catalogue snapshot, not from every eBay listing.</p>${modelNotesHtml(m)}${modelTrendHtml(m)}${lists}${modelExtras(m, by, newLow)}<h2>Before you buy</h2><p>Always compare the exact variant, check the seller's feedback and return policy, and read the full listing. A low price is only a good deal if the item is what it says it is.</p>${DISCLOSURE}`;
   const html = page({ slug, title: `Used ${m.name} Price on eBay vs New & Refurbished`, desc: descFor(m, by, newLow), body, type: "article" });
   if (/\bNOK\b|\bkr\b/.test(html)) errors.push(`${slug}: contains NOK/kr`);
   if (!html.includes("eBay Partner Network")) errors.push(`${slug}: missing disclosure`);
