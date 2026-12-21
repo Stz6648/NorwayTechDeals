@@ -2,6 +2,312 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "christmas-opening-hours-kiwi-vinmonopolet-beer-sales-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-21",
+ "title": "圣诞新年买东西看这里：Kiwi平安夜多数15点关门，Vinmonopolet周三是节前最后一天，27日周日也不开",
+ "lead": "离平安夜只剩三天。超市、酒类专卖店Vinmonopolet和店里卖啤酒的时间都不一样，这里按日期整理好；JYSK今天也宣布平安夜全国门店不营业。",
+ "points": [
+  "Kiwi：12月22日、23日7点到23点；平安夜多数门店7点到15点，个别13点或16点关门；25日、26日不营业",
+  "Vinmonopolet：23日是圣诞前最后一天，多数10点到18点，少数17点关；24日到27日都不开；除夕多数10点到15点",
+  "啤酒：25日、26日、27日和元旦不卖；平安夜和除夕的截止时间各市不同",
+  "JYSK全国110家门店平安夜关门，网店照常"
+ ],
+ "body": [
+  "先更正一点：本站12月8日的生活提醒里，根据当时的资料写Kiwi平安夜16点关门。按Kiwi官网12月7日更新的页面，多数门店平安夜是7点到15点，个别门店13点或16点关门，请以您家附近门店的公告为准。",
+  "超市：Kiwi在12月22日和23日（lille julaften）7点到23点营业，25日和26日关门，28日到30日恢复7点到23点。除夕（31日）多数门店7点到18点。27日周日和元旦标的是关门，不过Kiwi说明，多数平时周日营业的门店元旦会开。1月2日起全部恢复正常。其他连锁超市时间不同，不少会更早关门。",
+  "Vinmonopolet：今天和明天一般10点到18点，周三（23日）多数门店也是10点到18点，少数17点关门，这是圣诞前最后一次机会。24日、25日、26日和27日都不营业，28日到30日恢复平日时间。除夕多数10点到15点，Hammerfest、Åfjord和Vestnes三家14点关门，元旦不营业。",
+  "超市卖啤酒的时间由各市决定。按Kiwi列出的时间，平安夜Oslo到16点，Bergen和Stavanger到18点，Trondheim和Tromsø到15点；除夕Oslo、Bergen、Trondheim和Stavanger到18点，Tromsø到15点。如果门店自己关得更早，就以关门时间为准。节前的平日，这几个城市都是卖到20点。",
+  "家居店：JYSK今天发布新闻稿，说全国110家门店平安夜全部关门，原本当天排班的员工带薪放假，这是连续第三年这样做。门店23日照常营业，圣诞节后重新开门，网店一直开着。",
+  "建议把主要采购放在周三之前完成，也为25日到27日留够食物和常用药。各店时间可能调整，以商家和各市官方公布为准。"
+ ],
+ "sources": [
+  [
+   "KIWI：åpningstider jul og nyttår 2026",
+   "https://kiwi.no/jul/apningstider-jul-nyttar"
+  ],
+  [
+   "Godt.no：Vinmonopolets åpningstider jul og ølsalg",
+   "https://www.godt.no/aktuelt/i/9z314W/vinmonopolets-aapningstider-jul-og-oelsalg"
+  ],
+  [
+   "ABC Nyheter：Åpningstider julen 2026",
+   "https://www.abcnyheter.no/smarte-valg/apningstider-julen-2026-nar-stenger-vinmonopolet-og-olsalget/1760708"
+  ],
+  [
+   "JYSK：stenger alle butikker på julaften（12月21日）",
+   "https://www.mynewsdesk.com/no/jysk/pressreleases/jysk-stenger-alle-butikker-paa-julaften-gir-ansatte-fri-med-loenn-3474182"
+  ]
+ ]
+},
+{
+ "slug": "e134-haukelivegen-closed-austmannalia-ullensvang-truck-december-21-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-21",
+ "title": "E134 Haukelivegen今天凌晨封路：货车在Ullensvang的Austmannalia滑出路面，道路局计划上午10点恢复通车",
+ "lead": "连接东西部的主要通道E134昨夜到今晨在Ullensvang封闭，一辆载货挂车部分冲出路面，无人受伤。今天要翻山的人，出发前先查路况。",
+ "points": [
+  "地点：Ullensvang市Austmannalia，E134 Haukelivegen",
+  "警方凌晨3点左右说，清理难度大，道路会封闭较长时间；没有人受伤",
+  "约4:45重型拖车到场并开始清理",
+  "据NRK消息，道路局计划周一上午10点恢复通车，但本文发稿时尚未确认"
+ ],
+ "body": [
+  "据NTB报道，E134 Haukelivegen在周日到周一的夜里封闭。一辆载着轻质混凝土砌块的载货挂车在Ullensvang市的Austmannalia部分冲出路面，挡住了通行。",
+  "西部警区（Vest politidistrikt）说，司机没有受伤，是他自己报的警，并说现场路面很滑。警方凌晨3点左右表示，因为清理困难，道路会封闭较长时间。约4:45，重型拖车已经到场，清理工作开始。",
+  "据转载的NRK报道，道路局（Statens vegvesen）计划周一上午10点恢复通车。这只是凌晨时的计划，本文发稿时还没有看到重新开放的确认，时间可能提前或推迟。",
+  "本站昨天提到，天气预报显示周一、周二是圣诞前翻越Haukelifjell比较平稳的两天，平安夜可能有强风。这次事故说明，风雪不大的时候，路面结冰同样危险。",
+  "出发前请查Statens vegvesen的路况（vegvesen.no/trafikk或“Vegvesen trafikk”应用）。西部交警近日也提醒节日出行的人：把重物放低并靠紧座椅，冬季轮胎花纹至少3毫米，换上冬季玻璃水，带好保暖衣物、食物和铲子。",
+  "封路和开放时间以道路局官方信息为准。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：E134 stengt i Ullensvang",
+   "https://www.adressa.no/nyheter/innenriks/i/kM3y2v/e134-stengt-i-ullensvang-etter-lastebilulykke"
+  ],
+  [
+   "NewsAgent（转载NRK）：E134 stengt etter lastebilvelt i Ullensvang",
+   "https://newsagentdata.com/news/a/1448094525-e134-stengt-etter-lastebilvelt-i-ullensvang"
+  ],
+  [
+   "Porten.no：politiet sine råd til juletrafikantane",
+   "https://www.porten.no/nyheiter/n/53nWA6/her-er-politiet-sine-raad-til-juletrafikantane"
+  ]
+ ]
+},
+{
+ "slug": "tax-2027-brackets-trinnskatt-trygdeavgift-wealth-tax-finansdepartementet",
+ "cat": "qian",
+ "date": "2026-12-21",
+ "title": "明年工资怎么扣税？财政部公布1月1日起的变化：阶梯税五档门槛全部上调，社保费降到7.5%",
+ "lead": "财政部12月18日发布2027年税收变化清单。大部分人关心的阶梯税门槛、社保费和财产税免征额都有新数字，这里列出今年和明年的对比。",
+ "points": [
+  "阶梯税（trinnskatt）第一档起点从226,100 kr升到235,150 kr，前三档税率不变，第四、五档各加0.1个百分点",
+  "工资的社保费（trygdeavgift）从7.6%降到7.5%",
+  "财产税免征额从1.9 mill. kr升到1.99 mill. kr，夫妻合计3.98 mill. kr",
+  "个人免税额（personfradrag）从114,540 kr升到121,155 kr"
+ ],
+ "body": [
+  "本站12月8日介绍过预算协议里的个人免税额和电动车增值税。财政部12月18日公布了1月1日起生效的变化清单，政府官网也有详细税率表。下面补充当时没写的具体门槛。",
+  "阶梯税是在22%的普通所得税之外，按收入分档多收的税。2027年各档起点和税率是：第一档235,150 kr起，1.7%；第二档331,050 kr起，4.0%；第三档754,050 kr起，13.7%；第四档1,019,300 kr起，16.9%；第五档1,525,900 kr起，17.9%。每档税率只对超过起点的那部分收入计算。",
+  "和今年比：2026年五档的起点分别是226,100 kr、318,300 kr、725,050 kr、980,100 kr和1,467,200 kr。前三档税率没有变，第四档原来是16.8%，第五档原来是17.8%。",
+  "社保费：工资收入从7.6%降到7.5%，多数个体经营收入从10.8%降到10.7%，养老金收入维持5.1%。年收入不超过99,650 kr的人仍然不用交社保费。",
+  "财产税（formuesskatt）：个人免征额从1,900,000 kr提高到1,990,000 kr，夫妻合计从3,800,000 kr提高到3,980,000 kr。年轻人工作收入减免的试点继续，2027年最高可扣130,000 kr，收入超过358,800 kr后逐步减少；这是一项试点，只有符合条件的人才能享受。",
+  "新税卡已经在12月中旬发出。明年收入、房贷利息或家庭情况有变化的，可以登录Skatteetaten核对和修改。本文只整理公开信息，不构成税务或理财建议，具体以财政部和Skatteetaten公布为准。"
+ ],
+ "sources": [
+  [
+   "Finansdepartementet：Endringer i lover og regler fra 1. januar 2027（12月18日）",
+   "https://www.regjeringen.no/no/aktuelt/endringer-i-lover-og-regler-fra-1.-januar-2027-fra-finansdepartementet/id3197601/"
+  ],
+  [
+   "Regjeringen：Skattesatser 2027",
+   "https://www.regjeringen.no/no/tema/okonomi-og-budsjett/skatter-og-avgifter/skatte-og-avgiftssatser/skattesatser-2027/id3173438/"
+  ]
+ ]
+},
+{
+ "slug": "eiendom-norge-2027-forecast-tomorrow-2026-forecast-vs-actual",
+ "cat": "jingji",
+ "date": "2026-12-21",
+ "title": "房价走势｜明天11点公布2027年房价预测：去年预测今年涨6%，实际全年可能只有约2%",
+ "lead": "Eiendom Norge周二上午公布明年全国和六个城市的房价预测。公布之前，先看看它去年的预测和今年的实际情况差了多少。",
+ "points": [
+  "时间：12月22日（周二）11点，eiendomnorge.no有直播",
+  "全国：去年预测2026年涨6%，今年前11个月实际涨2.4%，机构估计全年约2%",
+  "Oslo：预测涨5%，前11个月实际跌1.6%；Tromsø：预测涨9%，实际涨10.6%",
+  "去年的预测假设2026年降息两次，实际上央行今年加息了两次"
+ ],
+ "body": [
+  "房地产中介行业组织Eiendom Norge在12月18日的通知里说，周二11点将公布2027年房价预测，范围包括全国以及Oslo、Bergen、Stavanger、Kristiansand、Trondheim和Tromsø。",
+  "通知还说，今年到11月底全国房价上涨2.4%，考虑到12月通常会下跌，全年涨幅大概在2%左右。而它在2025年12月19日公布的预测是，2026年全国上涨6%。",
+  "各城市差别更大。去年的预测是Oslo涨5%，Bergen涨8.5%，Stavanger涨10%，Trondheim涨4.5%，Tromsø涨9%，Kristiansand涨5%。今年前11个月的实际情况是：Oslo跌1.6%，Bergen涨7.7%，Tromsø涨10.6%，Stavanger、Trondheim和Kristiansand各涨2%到3%。也就是说，Tromsø已经超过预测，Bergen比较接近，Stavanger和Oslo差得最多。预测算的是全年，这里只有11个月的数据，最终结果要等1月初公布。",
+  "利率是一个重要的不同点。去年的预测以央行在2026年降息两次为前提，实际上央行5月和9月各加息一次，政策利率现在是4.50%，12月17日央行还表示可能要再加息。",
+  "其他机构对明年的看法：住房合作社联合会NBBL预计2027年全国上涨3.0%，SSB预计未来几年每年上涨3%到4%。NBBL 12月的调查里，57%的人认为未来一年房价会涨，10%认为会跌。",
+  "从去年的例子可以看出，预测会随利率和经济变化而落空，城市之间也不能一概而论。以上是已公布数据的整理，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Eiendom Norge/NTB：Pressekonferanse for prognose for 2027（12月18日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19181348/presseinvitasjon-pressekonferanse-for-eiendom-norges-prognose-for-2027?lang=no"
+  ],
+  [
+   "Eiendom Norge：Prognose for boligmarkedet 2026（2025年12月19日）",
+   "https://eiendomnorge.no/nyheter/prognose-for-boligmarkedet-2026-article2991-919.html"
+  ],
+  [
+   "NBBL/NTB：Venter høyere renter og høyere boligpriser i 2027（12月15日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19175737/venter-hoyere-renter-og-hoyere-boligpriser-i-2027?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "guide-appeal-udi-rejection-klage-three-weeks",
+ "cat": "yimin",
+ "date": "2026-12-21",
+ "title": "移民规则｜申请被UDI拒了怎么申诉？收到决定后三周内提出，不收费，要写明理由并亲笔签名",
+ "lead": "收到拒绝信不等于没有机会，但时间很紧。这里根据UDI官网，说清楚申诉的期限、信里要写什么、寄到哪里，以及之后由谁决定。",
+ "points": [
+  "期限：从本人、代理人或律师收到决定书那天起三周内",
+  "不收申诉费；用挪威语或英语书面提出，写上12位DUF号码和案件编号",
+  "缺材料也要先按时申诉，可以再争取最多两周补交",
+  "UDI不改决定的，会转给移民上诉委员会UNE，UNE的决定是最终决定"
+ ],
+ "body": [
+  "谁可以申诉：决定针对的本人可以自己申诉，也可以书面授权（skriftlig fullmakt）家人、朋友，或者请律师代办。UDI和挪威驻外使领馆作出的决定都可以申诉，申诉不收费。",
+  "期限是三周，从本人、代理人或律师收到决定书（vedtaksbrev）那天算起。如果到期时材料还不齐，不要等，先按时提交申诉，并说明为什么缺材料，这样最多可以再得到两周时间补交。",
+  "申诉信要写什么：写明针对哪一个决定、希望怎么改，以及为什么认为原来的决定不对。要用挪威语或英语写，写上12位的DUF号码和3位的案件编号（saksnummer），并由本人或代理人亲笔签名。UDI说，最好附上新的信息或文件，如果没有新内容，申诉很可能会被驳回。",
+  "怎么交：签名后扫描，通过UDI官网的补交文件表格（udi.no/dokument）上传，会收到邮件或短信确认；也可以邮寄到Utlendingsdirektoratet, Postboks 2098 Vika, 0125 Oslo。律师可以通过eDialog提交。",
+  "之后谁来决定：UDI先重新审查。如果不改决定，案件转给移民上诉委员会（Utlendingsnemnda，UNE），UNE的决定是最终决定。签证被使领馆拒绝的流程不同：使领馆先重新考虑，不改的话转给UDI；UDI也维持的，就不能再申诉，但可以随时重新申请签证。",
+  "申诉期间能不能留在挪威：没有统一答案，要看自己决定书里的说明，务必仔细读这一段。UDI改为对您有利的决定后，可以写信附上收据，要求UDI承担必要的费用，例如律师费。如果现在已经满足条件，也可以考虑重新提交申请。",
+  "以上按UDI官网当前页面整理，个案情况不同，不构成法律意见；拿不准时可以咨询律师。具体以UDI官网为准。"
+ ],
+ "sources": [
+  [
+   "UDI：Klage på et vedtak",
+   "https://www.udi.no/ord-og-begreper/klage-pa-et-vedtak/"
+  ]
+ ]
+},
+{
+ "slug": "fire-compensation-homes-up-82-percent-finans-norge-december-21-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-21",
+ "title": "住宅火灾赔偿三年涨82%：今年前三季度已达4.5 mrd. kr，保险业提醒圣诞和新年先检查烟雾报警器",
+ "lead": "据NTB今天报道，保险行业组织Finans Norge的数字显示，火灾赔偿大幅增加。12月和1月又是火灾最多的季节，点蜡烛、烧壁炉和做饭都要多留心。",
+ "points": [
+  "私人住宅的火灾赔偿三年里增加82%",
+  "今年前三季度火灾赔偿4.5 mrd. kr，比去年同期多近1.2 mrd. kr",
+  "其中Krokstadelva大火估计赔偿约900 mill. kr",
+  "12月住宅火灾：2022年267起，2023年225起，2024年168起"
+ ],
+ "body": [
+  "据NTB报道，保险行业组织Finans Norge公布，私人住宅的火灾赔偿在过去三年里增加了82%。今年前三季度，火灾赔偿达到4.5 mrd. kr，比去年同期多出近1.2 mrd. kr。",
+  "增加的一个重要原因是Krokstadelva的大火，仅这一场的赔偿估计就有约900 mill. kr。",
+  "12月和1月是火灾高发期。主要风险来自明火，包括蜡烛、壁炉和厨房，再加上容易烧着的天然装饰。Finans Norge的专业负责人Line Hansen提醒大家格外小心，并检查烟雾报警器是否正常。",
+  "应急管理局（DSB）的统计显示，12月的住宅火灾其实在减少：2022年267起，2023年225起，2024年168起。2025年的起数还没有，但那年12月有三人在火灾中死亡。圣诞到新年之间火灾也不少，1月1日是全年住宅火灾最多的一天。",
+  "今天就能做的几件事：按一下烟雾报警器的测试键；离开房间前吹灭蜡烛；炉子上有油锅时不要走开；出门过节前关掉不用的电器。租房的人可以问清楚房东灭火器放在哪里。",
+  "也可以顺便看看自己的家庭财产保险（innboforsikring）是否有效、保额够不够，赔偿条件以各保险公司的合同为准。发生火灾请打110。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：Kraftig økning i brannerstatninger（12月21日）",
+   "https://www.adressa.no/nyheter/innenriks/i/1v7dBq/kraftig-oekning-i-brannerstatninger"
+  ]
+ ]
+},
+{
+ "slug": "norway-record-civil-aid-ukraine-15-billion-2026",
+ "cat": "yaowen",
+ "date": "2026-12-21",
+ "title": "挪威今年给乌克兰的民事援助达15 mrd. kr，创下对单个国家的援助纪录；近三分之一用于能源",
+ "lead": "外交部公布，2026年向乌克兰支付的民事援助为15 mrd. kr，是挪威一年内给单个国家最多的一次。钱主要花在能源、学校医院运转和人道救援上。",
+ "points": [
+  "能源安全约4.8 mrd. kr，维持幼儿园、学校和医院运转4.6 mrd. kr，人道援助3.5 mrd. kr",
+  "人权和配合加入欧盟的改革932 mill. kr，支持乌克兰私营企业712 mill. kr",
+  "援助属于Nansen计划，主要由Norad管理",
+  "2022年2月24日以来，累计民事援助52 mrd. kr，军事支持70 mrd. kr"
+ ],
+ "body": [
+  "据NTB今天早上报道，外交部在新闻稿中公布，挪威2026年向乌克兰支付了15 mrd. kr的民事援助，这是挪威对单个国家的援助纪录。这个数字不包括军事支持。",
+  "最大的一项是能源安全，约4.8 mrd. kr，接近总额的三分之一。另有4.6 mrd. kr用来帮助乌克兰维持幼儿园、学校和医院的运转，3.5 mrd. kr用于人道援助。",
+  "其余部分包括：932 mill. kr用于人权和配合加入欧盟的改革，712 mill. kr支持乌克兰私营企业，重点是可再生能源和食品生产。",
+  "外交大臣Espen Barth Eide（工党）说，这些援助是乌克兰承受战争压力的重要支撑。负责管理大部分资金的Norad，其负责人Gunn Jorid Roset则表示，腐败风险确实存在，滥用资金会有后果。",
+  "从2022年2月24日战争全面爆发算起，挪威累计提供民事援助52 mrd. kr、军事支持70 mrd. kr。",
+  "各项数字以外交部和Norad公布为准。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：Norsk bistandsrekord til Ukraina i 2026（12月21日）",
+   "https://www.adressa.no/nyheter/utenriks/i/Oy3qnw/norsk-bistandsrekord-til-ukraina-i-2026"
+  ]
+ ]
+},
+{
+ "slug": "norway-salmon-exports-china-november-2026-up-46-percent",
+ "cat": "zhongbei",
+ "date": "2026-12-21",
+ "title": "中国人吃掉更多挪威三文鱼：11月对华出口9,694吨、同比增46%，前11个月已超过11.6万吨",
+ "lead": "挪威海产局12月3日公布的数据显示，11月三文鱼对华出口继续大涨，冷水虾和冻鳕鱼也在增加；帝王蟹的全球出口额则在下降。",
+ "points": [
+  "11月对华三文鱼9,694吨，价值792 mill. kr，数量增46%，价值增39%",
+  "前11个月对华三文鱼116,336吨，约10 mrd. kr，数量增40%",
+  "11月中国是挪威海产第二大市场，总额1.1 mrd. kr，增12%",
+  "11月挪威海产出口总额16.7 mrd. kr，增2%；挪威货币走强压低了以kr计算的增幅"
+ ],
+ "body": [
+  "这是对已公布数据的整理。挪威海产局（Norges sjømatråd）12月3日发布11月出口统计，本站此前报道过前9个月的对华总额，这里补上最新的分品种数字。",
+  "三文鱼是主力。11月挪威向中国出口9,694吨，价值792 mill. kr，比去年同月数量增加46%，价值增加39%。今年前11个月累计116,336吨，约10 mrd. kr，数量增40%，价值增36%。数量涨得比金额快，说明平均每公斤的价格比去年低。",
+  "其他品种：11月对华冷水虾492吨，价值33.7 mill. kr，数量增77%；整条冷冻鳕鱼765吨，增44%。按金额算，中国是11月挪威海产的第二大市场，总额1.1 mrd. kr，比去年同月增加12%。",
+  "从全部市场看，11月挪威海产出口16.7 mrd. kr，同比只增2%，但按欧元计算增长13%。海产局解释，原因是挪威货币比去年同期强。三文鱼对全球出口140,813吨，价值11.8 mrd. kr，数量增13%。",
+  "不是每个品种都在涨。11月帝王蟹对全球只出口79吨，价值51 mill. kr，数量下降4%，金额减少22 mill. kr。鲭鱼出口额下降50%，为551 mill. kr。",
+  "本站上周报道过，中国已首次用电子卫生证书核查放行挪威海产。做进出口、餐饮和物流的读者可以继续关注，具体要求以两国主管部门公布为准。"
+ ],
+ "sources": [
+  [
+   "Norges sjømatråd：Salmon and herring lifted Norwegian seafood exports in November（12月3日）",
+   "https://www.mynewsdesk.com/seafood/pressreleases/salmon-and-herring-lifted-norwegian-seafood-exports-in-november-3485617"
+  ],
+  [
+   "ScandAsia：Norwegian salmon exports to China rise 46 percent in November（12月4日）",
+   "https://scandasia.com/norwegian-salmon-exports-to-china-rise-46-percent-in-november/"
+  ]
+ ]
+},
+{
+ "slug": "guxue-zhongyong",
+ "cat": "guxue",
+ "date": "2026-12-21",
+ "book": "中庸",
+ "fanti": {
+  "name": "中庸",
+  "hook": "中庸不是和稀泥，那它到底在說什麼？",
+  "quotes": [
+   "天命之謂性，率性之謂道，脩道之謂教。",
+   "喜怒哀樂之未發，謂之中；發而皆中節，謂之和。",
+   "凡事豫則立，不豫則廢。",
+   "博學之，審問之，慎思之，明辨之，篤行之。",
+   "人一能之，己百之；人十能之，己千之。"
+  ]
+ },
+ "title": "古书一页｜《中庸》：中庸不是和稀泥，那它到底在说什么？",
+ "lead": "今天说一个人“中庸”，常常是说他没主见。可是古书《中庸》讲的恰恰是一件很难做到的事。一句话概括：无论情绪还是做事，都要恰到好处，并且靠真诚和长期努力坚持下去。",
+ "points": [
+  "作者：传统说法是孔子的孙子子思，《史记》和东汉郑玄都这样说；宋代欧阳修等人提出怀疑，也有学者认为书中有秦汉时期加入的内容，至今有争议",
+  "篇幅：原是《礼记》第三十一篇，篇幅很短；朱熹《中庸章句》分为三十三章",
+  "地位：宋代以后和《大学》《论语》《孟子》合称“四书”",
+  "最有名的一句：博学之，审问之，慎思之，明辨之，笃行之"
+ ],
+ "body": [
+  "【浓缩成五句话】一、人的本性是天给的，顺着本性去做就是“道”，把道修好、推广开就是“教”。二、情绪没有发出来时叫“中”，发出来又合乎分寸叫“和”。三、中庸不是折中讨好，而是不过头也不欠缺，每件事都找到最合适的做法。四、做到这一点靠“诚”，也就是真实不欺，对自己对别人都一样。五、天分不够没关系，别人用一分力，自己用百分力，照样能做到。",
+  "【名句】天命之谓性，率性之谓道，修道之谓教。——上天赋予人的叫作本性，顺着本性去做叫作道，修明这个道并让人学习叫作教化。这是全书的开头，三句话说清了人、道理和教育的关系。",
+  "【名句】喜怒哀乐之未发，谓之中；发而皆中节，谓之和。——喜怒哀乐还没有表现出来，叫作“中”；表现出来而且都有分寸，叫作“和”。它没有要求人不生气、不难过，只是要求合适。",
+  "【名句】凡事豫则立，不豫则废。——任何事情，事先有准备就能成功，没有准备就会失败。“豫”就是预先准备，这句话今天仍然常用。",
+  "【名句】博学之，审问之，慎思之，明辨之，笃行之。——广泛地学习，仔细地提问，谨慎地思考，清楚地分辨，踏实地去做。从学到做一共五步，很多学校把它用作校训。",
+  "【名句】人一能之，己百之；人十能之，己千之。——别人一次能做到的，我做一百次；别人十次能做到的，我做一千次。书里接着说，真能这样，愚笨的人也会变聪明，柔弱的人也会变坚强。",
+  "【书里的小故事】书里孔子讲到舜，说他的大智慧在于喜欢向人请教，连身边人说的平常话也认真琢磨。他不张扬别人说得不好的地方，只宣扬好的意见，再把两头的极端看法都掌握住，取中间合适的办法用在百姓身上。可见“中”不是谁也不得罪，而是先听完各方意见，再作出判断。",
+  "【适合谁读、怎么读】适合容易着急、容易走极端，或者正在学一样难学的东西（比如挪威语）的人。《中庸》比《大学》抽象，建议先读开头一章和“博学之”那一段，再读讲舜和颜回的几段故事，最后读关于“诚”的部分。有朱熹的《中庸章句》或现代注本对照，会容易很多。"
+ ],
+ "sources": [
+  [
+   "礼记原文：中庸第三十一（数位经典）",
+   "https://www.chineseclassic.com/content/351"
+  ],
+  [
+   "维基百科：孔伋（子思）",
+   "https://zh.wikipedia.org/wiki/%E5%AD%94%E4%BC%8B"
+  ],
+  [
+   "陈来：《中庸》的地位、影响与历史诠释（爱思想）",
+   "https://www.aisixiang.com/data/117449.html"
+  ],
+  [
+   "梁涛：郭店楚简与《中庸》（爱思想）",
+   "https://www.aisixiang.com/data/160098.html"
+  ]
+ ]
+},
+{
  "slug": "okrim-information-sharing-regulation-national-centre-january-2027",
  "cat": "yaowen",
  "date": "2026-12-20",
