@@ -2,6 +2,140 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "vestfoldbanen-sorlandsbanen-power-problems-reopened-december-21-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-21",
+ "title": "今天火车接连出问题：Vestfoldbanen的Sandefjord–Larvik段因供电故障一度停运，下午已恢复；Drammen–Sande之间又有列车堵住轨道",
+ "lead": "据NTB报道，Vestfoldbanen今天下午因供电问题在Sandefjord和Larvik之间中断，傍晚已重新通车，但Vy提醒还会有延误和个别车次取消。早上Sørlandsbanen的Hokksund–Vestfossen段也因供电故障停运过。",
+ "points": [
+  "Vestfoldbanen：Sandefjord–Larvik之间供电故障，NTB下午15:47报道已恢复通车",
+  "Vy说火车虽然在开，但要一段时间才能回到正点，部分车次可能取消",
+  "17点过后Vy又发布消息：一列火车堵在Drammen和Sande之间，这一段运力有限",
+  "周日晚到周一早上，Sørlandsbanen的Hokksund–Vestfossen段也因供电问题停运，Vy安排了替代巴士"
+ ],
+ "body": [
+  "今天是圣诞前出行高峰的开始，东部铁路却接连出状况。据NTB下午发布、经Adresseavisen转载的消息，Vestfoldbanen在Sandefjord和Larvik之间因为供电问题中断，下午已经重新开放。",
+  "Vy在自己的交通状态页面上说，火车已经在开，但要过一段时间才能回到时刻表，乘客要预计会有延误，个别班次可能被取消。",
+  "麻烦还没完。NTB报道，17点过后Vy又发了一条新消息：一列火车堵在Drammen和Sande之间的轨道上，这一段的通行能力受限，同样要预计延误。截至本文发稿时，我们没有查到这一故障何时排除，请以Vy公布为准。",
+  "更早一些，地方媒体DRM24报道，周日晚上Sørlandsbanen就出现供电故障，到周一早上6:30，铁路局Bane NOR说Hokksund和Vestfossen之间（Øvre Eiker）仍然不能通车。受影响的有Kongsberg–Eidsvoll的区域列车，以及Sørlandsbanen和Bergensbanen的长途车。Vy当时已安排巴士替代。这段线路目前是否已完全恢复，我们没有查到最新官方说明。",
+  "实用建议：明天（周二）和周三是圣诞前最忙的出行日，坐火车出发前请在Vy的App或vy.no/trafikk上查最新交通状态，给换乘多留时间。如果车次取消，可以在Vy网站查看替代交通和延误补偿的规定。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：Vestfoldbanen åpen for trafikk igjen",
+   "https://www.adressa.no/nyheter/innenriks/i/4Ezv2G/vestfoldbanen-stengt-mellom-sandefjord-og-larvik"
+  ],
+  [
+   "DRM24：Fortsatt togstans etter strømproblemer",
+   "https://www.drm24.no/trafikk/fortsatt-togstans-etter-stromproblemer/383655"
+  ]
+ ]
+},
+{
+ "slug": "vy-christmas-timetable-december-24-january-2-roads-peak-23-24",
+ "cat": "jiaotong",
+ "date": "2026-12-21",
+ "title": "圣诞到新年坐火车注意：Vy从12月24日到1月2日按“圣诞时刻表”开，班次减少；道路局说23、24日路上最堵",
+ "lead": "平安夜起到1月2日，Vy的火车按节日时刻表运行，平时的很多班次不开。开车回家的人则要避开12月23日和24日这两个最堵的日子。",
+ "points": [
+  "Vy：12月24日至1月2日按圣诞时刻表（juleruter）运行，班次比平时少",
+  "平安夜、圣诞节、节礼日、两节之间的工作日、除夕和元旦都是减班运行",
+  "Vy Express大巴多数站点要提前订座；雪橇要作为特殊行李预订",
+  "道路局：约130万人在国内出行，最堵的可能是12月23日和24日，南部最严重"
+ ],
+ "body": [
+  "英文媒体The Local今天汇总了圣诞出行的注意事项。按Vy的说法，从12月24日平安夜到1月2日，火车按“圣诞时刻表”运行，发车班次比平常少。平安夜、圣诞节（25日）、节礼日（26日）、圣诞和新年之间的工作日，以及除夕和元旦，都是减班运行。",
+  "这意味着平时上班用的早晚高峰班次，节日期间很多不开。具体每一班车请在Vy的App或vy.no上按日期查询，以官方时刻表为准。",
+  "坐长途大巴Vy Express的，多数站点需要提前订座。滑雪板和单板算作一件行李，雪橇（kjelke）则要作为特殊行李预订。",
+  "开车方面，道路局（Statens vegvesen）说圣诞出行期已从12月18日开始，约130万人会在国内出行，最堵的很可能是12月23日和24日，南部地区延误最严重。翻山路线会因天气临时关闭或车队通行，出发前可以用“Vegvesen trafikk”App或vegvesen.no/trafikk查路况。",
+  "坐飞机的，Avinor预计返程高峰在1月3日（周日），当天乘客超过8.4万人。今天东部铁路刚出过供电故障，节日期间无论坐什么交通工具，都建议多留时间。"
+ ],
+ "sources": [
+  [
+   "The Local：What you should be aware of if you're travelling in Norway this Christmas",
+   "https://www.thelocal.no/20261221/what-you-should-be-aware-of-if-youre-travelling-in-norway-this-christmas-2"
+  ]
+ ]
+},
+{
+ "slug": "naf-roof-box-weight-limit-christmas-trip-december-21-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-21",
+ "title": "开车回家过节装车顶箱，先称一称行李：NAF举例，车顶限重80 kg的车，箱里可能只能放40 kg",
+ "lead": "挪威汽车协会NAF今天提醒，很多人往车顶箱里塞滑雪板和滑雪靴，却不知道车顶载重有上限，超重会让刹车距离变长。",
+ "points": [
+  "NAF举例：车顶允许载重80 kg，车顶架5 kg、车顶箱35 kg，箱里只剩40 kg可用",
+  "前提是车顶架和车顶箱本身也被核准承受这个重量",
+  "高山滑雪板和滑雪靴都很重；不少常见电动车的允许总重偏低",
+  "车辆登记证（vognkort）上写着允许总重，超载会让刹车距离变长"
+ ],
+ "body": [
+  "圣诞假期很多家庭开车回家或去山里滑雪，车顶箱几乎是标配。NAF今天发布新闻稿，标题就是提醒大家“装车顶箱之前先拿出体重秤”。",
+  "NAF给了一个算账的例子：如果一辆车车顶允许载重80 kg，车顶架重5 kg，车顶箱自重35 kg，那么箱子里的行李最多只能放40 kg。而且前提是车顶架和车顶箱本身都被核准能承受这个重量。",
+  "NAF高级传播顾问Nils Sødal提醒，高山滑雪板和滑雪靴都不轻，一家人的装备加起来很容易超标。",
+  "除了车顶，还要看整车的允许总重。NAF指出，好几款常见电动车的允许总重比较低，满车乘客加行李就可能超载。允许总重写在车辆登记证（vognkort）上。NAF说，超载会让刹车距离变长，在冬天湿滑的路面上更危险。",
+  "实用做法：出发前查一下车辆手册和vognkort上的数字，把重的东西放进后备箱、轻的放车顶箱。NAF网站上也有关于车顶箱重量的说明页面。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon / NAF：Frem med badevekta før du pakker takboksen",
+   "https://kommunikasjon.ntb.no/pressemelding/19182594/naf-frem-med-badevekta-for-du-pakker-takboksen?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "vat-compensation-voluntary-organisations-record-3-15-billion-december-21-2026",
+ "cat": "yaowen",
+ "date": "2026-12-21",
+ "title": "志愿组织今天收到创纪录的增值税补偿：2.5万多个协会和组织共分近3.15 mrd. kr，体育俱乐部拿得最多",
+ "lead": "文化和平等部今天宣布，今年的志愿组织增值税补偿（momskompensasjon）达到近3.15 mrd. kr，比上一次多出近280 mill. kr，是历来最高的一次，款项今天由彩票和基金会管理局发放。",
+ "points": [
+  "超过25,000个志愿团体和组织获得补偿，总额近3.15 mrd. kr",
+  "比上一次增加近280 mill. kr，是有史以来最多的一次",
+  "拿得最多的是挪威体育联合会下面的大众体育（breiddeidretten）",
+  "钱由Lotteri- og stiftelsestilsynet今天发放"
+ ],
+ "body": [
+  "挪威的体育俱乐部、合唱团、家长会、文化协会等志愿组织买东西、办活动时付的增值税（moms），可以每年申请返还一部分，这就是momskompensasjon制度。",
+  "据文化和平等部今天的新闻稿，今年有超过2.5万个志愿团体和组织获得补偿，总额接近3.15 mrd. kr，比上一次增加了近280 mill. kr，是这项制度有史以来金额最高的一次。",
+  "文化和平等大臣Lubna Jaffery（工党）说，工党政府每年都保证了增值税补偿全额发放，这些年来这项制度一共增加了1.5 mrd. kr。",
+  "拿到最多的是挪威体育联合会（Norges idrettsforbund）下属的大众体育，也就是各地的业余体育俱乐部。款项今天由彩票和基金会管理局（Lotteri- og stiftelsestilsynet）发出。",
+  "对华人社团的意义：在挪威正式登记、符合条件的华人协会、中文学校或文化团体，也可以通过所属的上级组织或直接向Lotteri- og stiftelsestilsynet申请增值税补偿。具体资格和申请期限以该局官网为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Rekordhøg utbetaling til frivillige organisasjonar",
+   "https://www.regjeringen.no/no/aktuelt/rekordhog-utbetaling-til-frivillige-organisasjonar/id3197899/"
+  ]
+ ]
+},
+{
+ "slug": "svalbard-business-laws-hearing-march-22-2027",
+ "cat": "jingji",
+ "date": "2026-12-21",
+ "title": "在Svalbard开公司的规则要和本土看齐：政府提议股份公司法、会计法、审计法等适用于Svalbard，征求意见到3月22日",
+ "lead": "贸工部今天把一份提案送去公开征求意见：多部管企业的法律今后也要在Svalbard适用，解决那里会计、记账和审计规则长期不清楚的问题。",
+ "points": [
+  "拟通过法规适用于Svalbard：股份公司法（aksjeloven、allmennaksjeloven）、合伙公司法、基金会法",
+  "还有企业登记相关法律，以及会计法、记账法和审计师法",
+  "合作社法和公司名称法则需要先修法，才能适用于Svalbard",
+  "12月21日起征求意见，截止日期2027年3月22日；最终规定以政府公布为准"
+ ],
+ "body": [
+  "Svalbard虽然是挪威领土，但不少本土法律在那里并不自动适用。贸易和渔业部今天的新闻稿说，目前Svalbard企业在会计、记账和审计方面适用什么规则并不清楚。",
+  "政府因此提议，通过法规（forskrift）让一批本土法律也适用于Svalbard，包括aksjeloven、allmennaksjeloven、selskapsloven和stiftelsesloven，企业登记方面的enhetsregisterloven和foretaksregisterloven，以及regnskapsloven、bokføringsloven和revisorloven。",
+  "至于合作社法（samvirkelova）和公司名称法（foretaksnavneloven），政府提议先修改法律，让它们以后也可以通过法规适用于Svalbard，并同时提出相应的法规草案。",
+  "贸工大臣Cecilie Myrseth和财政大臣Jens Stoltenberg都在新闻稿中发表了意见，政府认为规则清楚对在当地经营的企业有好处。这项工作的背景是2024年议会讨论的Svalbard白皮书（Meld. St. 26 (2023–2024)）。",
+  "提案今天起公开征求意见，截止日期是2027年3月22日。这还只是提案，何时生效、最终内容如何，以政府正式公布为准。在Svalbard有生意或打算去那里开店的读者可以留意。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Tydeligere regler for næringslivet på Svalbard",
+   "https://www.regjeringen.no/no/aktuelt/tydeligere-regler-for-naringslivet-pa-svalbard/id3198119/"
+  ]
+ ]
+},
+{
  "slug": "rune-stostad-new-agriculture-minister-december-21-2026",
  "cat": "yaowen",
  "date": "2026-12-21",
