@@ -2,6 +2,180 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "rune-stostad-new-agriculture-minister-december-21-2026",
+ "cat": "yaowen",
+ "date": "2026-12-21",
+ "title": "内阁换人：Rune Støstad今天中午出任农业和食品大臣，接替想回议会的Nils Kristen Sandtrøen",
+ "lead": "首相Støre今天宣布小幅改组：议会工商委员会主席Rune Støstad接任农业和食品大臣，12月21日中午12点生效。其他部长职位不变。",
+ "points": [
+  "新任：Rune Støstad（工党Ap），2021年起任议员，曾任Nord-Fron市长",
+  "离任：Nils Kristen Sandtrøen，2025年2月4日上任，首相说他自己希望回到议会",
+  "Fosen驯鹿冬季牧场问题仍由能源大臣Terje Aasland负责",
+  "这次只是换人，今天没有宣布新的农业或食品价格政策"
+ ],
+ "body": [
+  "今天上午11点，国王在王宫主持内阁会议，批准Nils Kristen Sandtrøen辞去农业和食品大臣职务，由Rune Støstad接任。首相办公室的公告说，变动从12月21日中午12点起生效。",
+  "为什么换人？据NTB报道，首相Støre说，Sandtrøen几周前提出希望回到议会工作。Støre对他在任期间的工作表示满意，特别提到他处理好了今年的农业补贴谈判（landbruksoppgjøret）。",
+  "新大臣是谁？Støstad今年54岁，属于工党，2021年进入议会，入阁前是议会工商委员会（næringskomiteen）主席，更早当过Nord-Fron市长。Støre形容他善于在不同意见之间搭桥。",
+  "Støre还说，这次换人和Fosen风电、驯鹿牧场问题无关。这件事的负责人本月早些时候已经改为能源大臣Terje Aasland，今天的内阁公告也写明这一分工继续有效。",
+  "和日常生活的关系：农业和食品部管农业补贴、食品安全以及农产品政策。今天的公告只涉及人事，没有宣布政策变化。财政、外交、司法、劳动等其他部长都留任，内阁连首相在内仍是20人。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Endringar i regjeringa（12月21日）",
+   "https://www.regjeringen.no/no/aktuelt/endringar-i-regjeringa/id3198280/"
+  ],
+  [
+   "regjeringen.no：Offisielt frå statsrådet 21. desember 2026",
+   "https://www.regjeringen.no/no/aktuelt/offisielt-fra-statsradet-21.-desember-2026/id3198252/"
+  ],
+  [
+   "NTB/Adresseavisen：Støre om Støstad",
+   "https://www.adressa.no/nyheter/innenriks/i/r8WXMe/stoere-om-stoestad-en-brobygger"
+  ],
+  [
+   "NTB/Dagsavisen：Rune Støstad ny landbruksminister",
+   "https://www.dagsavisen.no/nyheter/bekreftet-rune-stostad-ny-landbruksminister/10695430"
+  ]
+ ]
+},
+{
+ "slug": "ssb-rental-market-survey-2026-oslo-two-room-16190",
+ "cat": "jingji",
+ "date": "2026-12-21",
+ "title": "租金数据｜SSB今天公布2026年租房调查：Oslo一带两居室（2-roms）平均月租16,190 kr，比全国平均高31%",
+ "lead": "挪威统计局SSB今天早上公布一年一度的租房市场调查。Oslo仍然最贵，而且新签的合同明显比老合同贵。",
+ "points": [
+  "Oslo及周边2-roms（一厅一卧）平均月租16,190 kr；人口稀疏地区只要7,660 kr",
+  "Oslo最便宜的几个区，50平方米标准2-roms估算月租也要15,300 kr，相当于最贵几个区2023年的水平",
+  "2025–2026年签的合同，平均比2020–2024年签的贵约15%，比2020年以前签的贵约35%",
+  "Oslo租客中35.6%向专业房东租房，41.5%向其他私人租房"
+ ],
+ "body": [
+  "据SSB 12月21日公布的2026年租房市场调查（Leiemarkedsundersøkelsen），Oslo及周边地区2-roms住房的平均月租是16,190 kr，比全国平均水平高31%。人口稀疏的地区，同类住房平均7,660 kr。挪威说的2-roms，是指一间客厅加一间卧室。",
+  "Oslo各区差多少？SSB用统计模型估算一套50平方米标准2-roms的租金。最贵的是Sentrum、Frogner、Ullern和St. Hanshaugen，最便宜的是Søndre Nordstrand、Grorud、Stovner和Alna，后者每月约15,300 kr。最贵和最便宜的区今年相差14%，2024年是19%。",
+  "其他城市：Bergen市中心的Bergenhus比其他区贵约10%。Stavanger有54.9%的租客向其他私人租房，向专业房东租的占21.5%。",
+  "新合同更贵：2025年或2026年签的合同，平均月租比2020–2024年签的高约15%，比2020年以前签的高约35%。SSB说明，这组比较没有扣除面积、装修和地段的差别。长期租住的人往往付得更少，所以搬家前可以先算一算。",
+  "怎么看这些数字：SSB每年重新抽样，直接拿今年和去年的平均租金相比，误差会比较大。估算租金也不含电费、取暖、家具、阳台和车库，不能当作某一套房子的“标准价”。",
+  "本站昨天介绍过中介和平台统计的第三季度租金，那是另一套数据，口径不同，不能直接对比。本文只介绍统计结果，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "SSB：Klart dyrest å leie i Oslo（12月21日）",
+   "https://www.ssb.no/priser-og-prisindekser/boligpriser-og-boligprisindekser/statistikk/leiemarkedsundersokelsen/artikler/klart-dyrest-a-leie-i-oslo"
+  ],
+  [
+   "NTB/Bygg.no：Oslo og Bærum har landets høyeste leiepriser",
+   "https://www.bygg.no/bolig-oslo/ssb-klart-dyrest-a-leie-i-oslo/2984691"
+  ]
+ ]
+},
+{
+ "slug": "nav-appeal-trygderetten-direct-from-january-1-2027",
+ "cat": "qian",
+ "date": "2026-12-21",
+ "title": "新年新规｜不服NAV的复议结果怎么上诉？1月1日起的决定，上诉书直接寄Trygderetten，原则上六个月内出结果",
+ "lead": "从2027年1月1日起，社会保险和养老金案件的上诉办法改变。寄到哪里，要看您手里那份决定的日期，不是看您哪天寄。",
+ "points": [
+  "决定日期是2027年1月1日或以后：上诉书直接寄给Trygderetten（社会保险法庭）",
+  "决定日期是2026年12月31日或以前：仍寄给作出决定的机构",
+  "Trygderetten原则上要在收到上诉后六个月内作出裁决",
+  "第一步向NAV提出申诉（klage）的办法不变"
+ ],
+ "body": [
+  "劳动和社会融合部12月14日发布消息，说明2027年1月1日起上诉到Trygderetten的新办法。Trygderetten是专门处理社会保险和养老金争议的机构，病假工资、失业金、残疾补助这类案件都可能走到这一步。",
+  "先分清两步。第一步是申诉（klage）：对NAV的决定不满意，先向NAV提出，由NAV的复议部门（Nav klageinstans）重新审查。第二步是上诉（anke）：对复议结果还不满意，才上诉到Trygderetten。这次改的是第二步。",
+  "以前，上诉书要先寄给作出决定的机构，再由它转交。新办法下，决定日期在2027年1月1日或以后的，直接寄给Trygderetten，由它负责定期限、向NAV要答复，并指导当事人怎么上诉。",
+  "手里的决定如果是2026年12月31日或以前作出的，即使明年1月才上诉，也仍按老办法寄给作出决定的机构。官方说，过渡规定也考虑到有人一时寄错地方的情况；不过最好还是一开始就寄对。",
+  "处理时间：Trygderetten原则上应在收到上诉后六个月内作出裁决。这是给Trygderetten的期限，不是给您的。您自己的期限要短得多：据一家律师事务所整理的说明，申诉和上诉一般都是收到决定后六周内。具体以决定信上写的期限为准。",
+  "怎么寄：Trygderetten的邮寄地址是Postboks 4724 Nydalen, 0421 Oslo。政府页面说也可以通过trygderetten.no电子提交，而Trygderetten自己的页面说电子提交方式还在开发，提交前请先到官网确认。本文是一般信息，不是法律意见，以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Endringar i ankeordningen til Trygderetten（12月14日）",
+   "https://www.regjeringen.no/no/aktuelt/endringer-i-ankeordningen-til-trygderetten-fra-1.-januar-2027/id3197023/"
+  ],
+  [
+   "Trygderetten：Direkte anke til Trygderetten fra 2027",
+   "https://trygderetten.no/nb/article/direkte-anke-til-trygderetten-fra-2027"
+  ],
+  [
+   "Klagerett.no：Anke til Trygderetten etter vedtak fra Nav",
+   "https://www.klagerett.no/nav/anke-til-trygderetten"
+  ]
+ ]
+},
+{
+ "slug": "work-injury-definition-qualified-interpreter-january-2027",
+ "cat": "shenghuo",
+ "date": "2026-12-21",
+ "title": "新年新规｜工伤认定放宽、公共机构要用合格口译：1月1日起两项变化，上班族和挪威语不熟的人都用得上",
+ "lead": "劳动和社会融合部12月18日公布了一批1月1日生效的规定。其中两项和在挪威生活的华人关系较大：工伤的定义变宽，公共机构请口译也有了更明确的要求。",
+ "points": [
+  "工伤：重点改看工作或工作场所本身的风险，不再主要看事情是否“意外”或负荷是否“异常”",
+  "护理、医疗以及训练演习较多的职业受影响最大",
+  "口译：公共机构有义务请口译时，原则上必须用合格口译（kvalifisert tolk），今年底豁免期结束",
+  "工伤赔偿的更高标准要到2027年7月1日才生效"
+ ],
+ "body": [
+  "第一项是工伤。按现行规定，工作中受伤要算工伤，通常要证明发生了意外的事件，或者身体负荷和平时工作相比很不寻常。比如护理人员搬扶病人时拉伤，可能因为“这是日常工作”而得不到承认。",
+  "新的定义把重点放在工作或工作场所本身的风险上。劳动和社会融合部说，这对医疗护理人员，以及训练和演习较多的职业特别重要。改动写进国民保险法，也适用于雇主必须买的职业伤害保险。",
+  "生效日期：部里页面的正文有一处写成“2026年1月1日”，但页面标题和保险业协会Finans Norge的说明都是2027年1月1日。Finans Norge还说，新的职业病清单推迟，政府争取2027年夏天前生效；更高的职业伤害赔偿标准从2027年7月1日起适用。",
+  "第二项是口译。从1月1日起，公共机构在有义务使用口译时，原则上必须请合格口译。合格口译至少要通过双语测试，并完成口译课程。此前允许例外的规定只到2026年底。",
+  "什么情况下机构有义务请口译？部里说，一是法律有规定，二是为了保障当事人的合法权益或提供妥当的服务所必需。挪威语不够用的读者，和公共机构约时间时可以提前说明需要中文口译，并讲清是普通话还是粤语。",
+  "如果在工作中受伤，建议尽早告诉雇主、看医生并留下记录。个案能不能算工伤，由NAV和保险公司按规定判断。以上以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "regjeringen.no：Arbeids- og inkluderingsdepartementet，1月1日起的新规定（12月18日）",
+   "https://www.regjeringen.no/no/aktuelt/endringar-i-lover-og-reglar-som-trer-i-kraft-1.-januar-fra-arbeids-og-inkluderingsdepartementet/id3197444/"
+  ],
+  [
+   "Finans Norge：Nye endringer i reglene om yrkesskade（11月27日）",
+   "https://www.finansnorge.no/artikler/2026/11/nye-endringer-i-reglene-om-yrkesskade/"
+  ]
+ ]
+},
+{
+ "slug": "new-year-fireworks-rules-18-to-02-local-bans-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-21",
+ "title": "跨年放烟花先看规定：12月27日起才能买，除夕18点到凌晨2点才能放；Tønsberg、Tromsø、Bergen的老木屋区或市中心禁放",
+ "lead": "离除夕还有十天。Tønsberg市今天更新了烟花规定，标准化机构Standard Norge今天也提醒：站在旁边看的人，同样应该戴护目镜。",
+ "points": [
+  "购买：12月27日至31日，年满18岁，只能在有许可的商家柜台买",
+  "燃放：12月31日18:00到1月1日02:00，Tønsberg、Tromsø和Bergen都是这个时间",
+  "各市有自己的禁放区，放之前先查所在市的网站",
+  "安全距离看包装：有的8米，有的25米"
+ ],
+ "body": [
+  "本站12月14日写过圣诞防火提醒，其中提到买烟花要满18岁、棒式火箭禁止、不能从国外带烟花入境。这里补充时间、地点和安全距离。",
+  "什么时候能买、能放：按Tønsberg和Tromsø两市的说明，烟花只在12月27日到31日卖给个人，除夕18点到凌晨2点可以燃放。其他时间或在公共场所燃放，需要另外申请或通知警方等部门。小型手持烟花棒（stjerneskudd）在Tønsberg年满12岁可以买，但孩子玩时要有大人在场。",
+  "哪里不能放：Tønsberg市中心划定范围内完全禁止，只有Slottsfjellplatået一处例外；Tromsø市中心老木屋密集的区域，除夕也不能放。Bergen的多片老木屋区同样禁放，这一点来自当地一份10月更新的指南，请以Bergen市政府公布为准。",
+  "安全距离：Standard Norge说，按欧洲标准EN 15947，产品包装上会标明安全距离，有的组合烟花是8米，有的是25米。买之前先看清楚，再想想自家门口够不够远。同时确认有CE标志，并读完说明书。",
+  "看的人也要戴护目镜：Standard Norge引用应急管理局DSB的统计说，上一个新年夜有34人因烟花受伤，其中10人伤到眼睛，2人较严重。",
+  "家里的紧急信号弹只能在遇险时使用，不能拿来庆祝。没有放完的烟花，存放数量也有限制。各市规定不同，请以所在市和当地消防部门的公告为准。"
+ ],
+ "sources": [
+  [
+   "Tønsberg kommune：Regler for bruk av fyrverkeri（12月21日更新）",
+   "https://www.tonsberg.kommune.no/aktuelt/regler-for-bruk-av-fyrverkeri.33048.aspx"
+  ],
+  [
+   "Standard Norge/NTB：Skal du bare se på fyrverkeriet?（12月21日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19178459/skal-du-bare-se-pa-fyrverkeriet-da-bor-du-ogsa-ta-pa-brillene?publisherId=89994&lang=no"
+  ],
+  [
+   "Tromsø kommune：Skal du skyte opp fyrverkeri?",
+   "https://www.tromso.kommune.no/bygg-vei-og-eiendom/feiing-fyrverkeri-og-brannvern/skal-du-skyte-opp-fyrverkeri"
+  ],
+  [
+   "Bergen Aktuelt：Nyttårsaften i Bergen",
+   "https://bergenaktuelt.net/aret-i-bergen/nyttarsaften-i-bergen/"
+  ]
+ ]
+},
+{
  "slug": "christmas-opening-hours-kiwi-vinmonopolet-beer-sales-2026",
  "cat": "shenghuo",
  "date": "2026-12-21",
@@ -53,6 +227,7 @@ module.exports = [
   "据NRK消息，道路局计划周一上午10点恢复通车，但本文发稿时尚未确认"
  ],
  "body": [
+  "【下午更新】据NRK今天的后续报道标题，E134 Haukelivegen已重新开放。具体恢复时间我们没有查到，出发前请以道路局实时路况为准。以下是早上发布时的内容。",
   "据NTB报道，E134 Haukelivegen在周日到周一的夜里封闭。一辆载着轻质混凝土砌块的载货挂车在Ullensvang市的Austmannalia部分冲出路面，挡住了通行。",
   "西部警区（Vest politidistrikt）说，司机没有受伤，是他自己报的警，并说现场路面很滑。警方凌晨3点左右表示，因为清理困难，道路会封闭较长时间。约4:45，重型拖车已经到场，清理工作开始。",
   "据转载的NRK报道，道路局（Statens vegvesen）计划周一上午10点恢复通车。这只是凌晨时的计划，本文发稿时还没有看到重新开放的确认，时间可能提前或推迟。",
@@ -68,6 +243,10 @@ module.exports = [
   [
    "NewsAgent（转载NRK）：E134 stengt etter lastebilvelt i Ullensvang",
    "https://newsagentdata.com/news/a/1448094525-e134-stengt-etter-lastebilvelt-i-ullensvang"
+  ],
+  [
+   "NewsAgent（转载NRK）：E134 Haukelivegen opna for trafikk igjen",
+   "https://newsagentdata.com/news/a/1450391542-e134-haukelivegen-opna-for-trafikk-igjen-etter-trafikkulukke"
   ],
   [
    "Porten.no：politiet sine råd til juletrafikantane",
