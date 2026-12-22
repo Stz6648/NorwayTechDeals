@@ -2,6 +2,114 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "house-price-forecast-2027-eiendom-norge-2-percent-oslo-flat",
+ "cat": "jingji",
+ "date": "2026-12-22",
+ "title": "房价走势｜最新进展：Eiendom Norge预测2027年全国房价涨2%，Oslo持平，Tromsø涨6.5%领先",
+ "lead": "房地产中介协会Eiendom Norge今天11点公布2027年房价预测：全国名义房价预计上涨2%，比早上报道的DNB Eiendom（2.5%）和NBBL（3%）更保守；Oslo预计全年零增长。",
+ "points": [
+  "全国：2027年房价预计涨2%（按12月对12月计算）",
+  "各城市：Oslo 0%，Bergen +4.5%，Stavanger +3.5%，Kristiansand +3%，Trondheim +1%，Tromsø +6.5%",
+  "Oslo今年预计以接近 -2% 收尾；预测假设央行2027年加息一次",
+  "这是早上那篇预测汇总的后续：新在Eiendom Norge自己的全国和分城市数字"
+ ],
+ "body": [
+  "本站今天早上报道了DNB Eiendom和NBBL对明年房价的预测，并提到Eiendom Norge将在上午公布年度预测。Eiendom Norge已于12月22日11点通过新闻稿和发布会公布数字：预计2027年全国二手房名义价格上涨2%，是几家机构中最保守的一个。",
+  "分城市看，差别很大。Eiendom Norge预计Tromsø涨6.5%，Bergen涨4.5%，Stavanger涨3.5%，Kristiansand涨3%，Trondheim只涨1%，而Oslo预计全年持平（0%）。新闻稿说，Oslo今年预计以接近下跌2%收尾。",
+  "利率是最主要的因素。Eiendom Norge的预测假设Norges Bank在2027年加息一次；新闻稿说，如果利率更低、或者不加息，房价涨幅很可能高于预测。总裁Henning Lauridsen在新闻稿中对预测作了说明。",
+  "为什么Oslo不涨：按新闻稿的分析，Oslo待售房源多、房价水平本来就高，加息的影响更明显；同时Oslo人口增长明显放缓，预计来自乌克兰难民和欧洲经济区劳工移民的住房需求也会减少。",
+  "新房建设方面，新闻稿提到新房销售自2022年夏天以来大幅下降，今年又再次走低，预计明年开工量不会明显回升。Trondheim明年完工的新房较多，这是当地涨幅预测偏低的原因之一；Bergen和Stavanger的新房销售相对较好。",
+  "Tromsø这几年房价涨得快，新闻稿认为与旅游业和短租有关，明年涨势可能放缓；如果政府收紧短租规定，秋季前景可能变弱，这一点目前尚未确定。",
+  "以上为行业机构的预测，不是确定结果，实际走势以之后公布的房价统计为准。不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Eiendom Norge：Prognose for boligmarkedet 2027（NTB Kommunikasjon，2026年12月22日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19185362/prognose-for-boligmarkedet-2027?lang=no"
+  ],
+  [
+   "NTB/bygg.no：Forventer økte boligpriser i 2027 – høyest økning i Tromsø",
+   "https://www.bygg.no/bolig/forventer-okte-boligpriser-i-2027-hoyest-okning-i-tromso/2985175"
+  ]
+ ]
+},
+{
+ "slug": "eide-eea-eu-law-backlog-halve-2027",
+ "cat": "yaowen",
+ "date": "2026-12-22",
+ "title": "外交大臣Eide承诺：明年把积压的欧盟法规减少约300项；今年已纳入606项，仍有550多项排队",
+ "lead": "据NTB今天下午引述DN的报道，外交大臣Espen Barth Eide（工党）表示，到2027年底要把等待纳入挪威法律的欧盟法规（EØS-etterslepet）减少约300项，目标已告知欧盟委员会。",
+ "points": [
+  "今年挪威把606项欧盟法规纳入国内法，但因为欧盟不断出台新规，积压只减少了约40项",
+  "目前仍有550多项欧盟法规在排队等待纳入",
+  "最老的一项来自2003年，涉及转基因食品和饲料",
+  "Eide的目标：2027年底前把积压减少约300项"
+ ],
+ "body": [
+  "挪威不是欧盟成员，但通过《欧洲经济区协定》（EØS-avtalen）参与欧盟内部市场，需要把相关的欧盟法规纳入挪威法律。法规从欧盟通过到在挪威生效之间往往有一段时间差，没来得及处理的就形成“积压”。",
+  "据NTB 12月22日的报道，今年挪威共纳入了606项欧盟法规。不过由于欧盟一直在通过新规，积压总量只减少了大约40项，目前仍有550多项在排队，其中最老的一项可以追溯到2003年，内容是转基因食品和饲料。",
+  "外交大臣Espen Barth Eide（工党）对DN表示，政府给自己定了具体目标：到明年年底，把积压减少约300项。他说这个目标已经和欧盟委员会沟通过。",
+  "这和普通人有什么关系：欧洲经济区规则涉及消费者权益、产品安全、金融服务、交通、数据保护等很多日常领域。纳入速度加快，意味着一些欧盟已经实行的规定可能会更快在挪威生效。具体哪些法规、何时生效，要看政府和议会后续的决定，以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：Løfte fra Eide: Køen av EU-lover skal halveres i 2027（2026年12月22日）",
+   "https://www.adressa.no/nyheter/innenriks/i/AR35pz/loefte-fra-eide-koeen-av-eu-lover-skal-halveres-i-2027"
+  ]
+ ]
+},
+{
+ "slug": "matsentralen-more-food-before-christmas-need-still-high",
+ "cat": "shenghuo",
+ "date": "2026-12-22",
+ "title": "圣诞前食物银行Matsentralen收到更多食物，但十家合作组织里仍有六家说不够分",
+ "lead": "据NTB今天引述Nettavisen的报道，在各地Matsentralen领取食物的救助组织现在都能拿到食物，但六成合作组织表示，仍不足以满足所有前来求助的人。",
+ "points": [
+  "Matsentralen是把食品行业剩余食物转给救助组织的食物银行网络",
+  "所有在Matsentralen取货的救助组织现在都能领到食物",
+  "但十家合作组织中有六家说，食物还不够分给所有求助者",
+  "Matsentralen Norge提醒：需求不只在圣诞，节后同样需要"
+ ],
+ "body": [
+  "Matsentralen是挪威的食物银行网络，把食品生产商、批发商和超市卖不掉但仍可食用的食物收集起来，再分给教会、慈善机构、志愿组织等，由这些组织发给有需要的人。",
+  "据NTB 12月22日的报道，今年圣诞前Matsentralen收到的食物增加了，所有在各地Matsentralen取货的救助组织现在都能领到食物。不过调查显示，十家合作组织中有六家表示，现有的食物仍不够分给所有来求助的人。",
+  "Matsentralen Norge的传播主管Silje-Maria Markussen说，志愿组织一方面得到的支持在减少，另一方面需要帮助的人越来越多，有些组织已经难以维持原来的服务。她提醒，人们一年到头都要吃饭，圣诞过后也一样。",
+  "如果自己或身边的人在节日期间经济紧张，可以联系所在地区的救世军（Frelsesarmeen）、教会城市救助（Kirkens Bymisjon）等组织了解领取食物的方式，也可以向当地NAV办公室咨询经济援助（økonomisk sosialhjelp）。各组织的发放时间在节日期间可能调整，以各组织公布为准。",
+  "想帮忙的读者，也可以通过这些组织捐款或报名做志愿者。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：Matsentralen har fått mer mat før jul – men behovet er fortsatt stort（2026年12月22日）",
+   "https://www.adressa.no/nyheter/innenriks/i/yz7Jqx/matsentralen-har-faatt-mer-mat-foer-jul-men-behovet-er-fortsatt-stort"
+  ]
+ ]
+},
+{
+ "slug": "svalbard-guide-requirements-postponed-2028",
+ "cat": "yaowen",
+ "date": "2026-12-22",
+ "title": "Svalbard导游新资质要求推迟一年：原定2027年7月1日实施，改为2028年7月1日",
+ "lead": "据NTB今天上午报道，Svalbard导游必须具备相应资质并获批准的新规定推迟一年实施，原因是审批制度的建立比预想的更难。",
+ "points": [
+  "新的导游资质和审批要求原定2027年7月1日起实施",
+  "现推迟到2028年7月1日",
+  "原因：审批制度搭建比预期困难，按原计划可能只有较少导游能及时获批",
+  "旅游业、Longyearbyen地方议会（lokalstyre）和Sysselmesteren都曾要求推迟"
+ ],
+ "body": [
+  "据NTB 12月22日上午的报道，Svalbard针对导游的新资质要求将推迟一年。按原计划，在Svalbard带团的导游从2027年7月1日起需要具备规定的能力并获得批准，现在改为从2028年7月1日起实施。",
+  "推迟的理由是：建立导游审批制度比预想的更困难，如果按原时间表执行，能及时获得批准的导游可能会偏少，影响当地旅游业运作。",
+  "报道说，旅游业界、Longyearbyen地方议会（Longyearbyen lokalstyre）以及代表国家管理Svalbard的Sysselmesteren都曾提出推迟的要求。",
+  "对读者的意义：Svalbard是不少在挪威的华人和国内来访亲友的旅游目的地。2028年7月之前，当地导游服务按现行规定运作；计划去Svalbard参加冰川、雪地摩托等需要导游的活动，可选择正规的旅游公司。新规定的具体内容和实施时间以政府和Sysselmesteren公布为准。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：Innføring av nye guidekrav på Svalbard utsettes（2026年12月22日）",
+   "https://www.adressa.no/nyheter/innenriks/i/Oy3X1q/innfoering-av-nye-guidekrav-paa-svalbard-utsettes"
+  ]
+ ]
+},
+{
  "slug": "udi-une-access-currency-register-hearing-march-18-2027",
  "cat": "yimin",
  "date": "2026-12-22",
