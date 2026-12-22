@@ -2,6 +2,209 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "udi-une-access-currency-register-hearing-march-18-2027",
+ "cat": "yimin",
+ "date": "2026-12-22",
+ "title": "政府提议让UDI和UNE直接查“外汇登记”：办居留和入籍案件时可核对身份、国籍和家庭关系，征求意见到3月18日",
+ "lead": "司法和应急部提出修改《外汇登记法》（valutaregisterloven），让移民局UDI和移民上诉委员会UNE在处理移民法和国籍法案件时，可以自己查询记录跨境汇款和换汇的外汇登记。征求意见截止日期是2027年3月18日。",
+ "points": [
+  "外汇登记（valutaregisteret）记录进出挪威的汇款、换汇等跨境交易",
+  "提案让UDI和UNE有自己的查询权限，警察局里办移民案件的人员也能直接查",
+  "用途：在移民法（utlendingsloven）和国籍法（statsborgerloven）案件中核对申请人提供的信息",
+  "这还只是征求意见稿，截止2027年3月18日，最终是否实施、何时实施以政府和议会决定为准"
+ ],
+ "body": [
+  "据政府网站regjeringen.no 12月21日发布的新闻稿，司法和应急部与财政部一起，把《外汇登记法》的修改草案送出征求意见。核心内容是：让移民管理部门可以使用外汇登记里的信息。",
+  "外汇登记是什么：挪威的银行和支付机构要把进出挪威的跨境转账、外币兑换等交易报告给这个登记库，目前主要供警察、税务和海关等机构使用，用来打击经济犯罪和逃税。",
+  "改了以后谁能查：草案提议给移民局（UDI）和移民上诉委员会（UNE）各自的查询权限；同时扩大警察的查询范围，让警察局里负责移民案件的工作人员也能直接查询，不用再通过别的机构转查。",
+  "查来做什么：按征求意见文件的说法，这些信息可以用来核对移民法和国籍法案件中的资料。文件提到，外汇登记可以帮助弄清或核实一个人的身份、国籍、原籍国和家乡，以及家庭网络和联系；在身份存疑、或怀疑有人提供假身份信息的案件中，可能成为重要证据。司法和应急大臣Astri Aas-Hansen（工党）在新闻稿中表态支持这一修改。",
+  "对在挪威的华人意味着什么：如果这项修改最终通过，申请家庭团聚、永居、入籍，或者被审查是否撤销居留和国籍时，移民部门可能会参考申请人的跨境汇款和换汇记录。给国内家人汇款本身是正常行为；关键是申请材料里关于身份、家庭关系和经济情况的说明要真实、前后一致。",
+  "下一步：征求意见截止到2027年3月18日，任何人和机构都可以通过regjeringen.no提交意见。之后政府还要决定是否向议会提出法案，具体内容和生效时间以政府和议会最终决定为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Ap-regjeringen vil la utlendingsmyndighetene undersøke valutatransaksjoner（2026年12月21日）",
+   "https://www.regjeringen.no/no/aktuelt/ap-regjeringen-vil-la-utlendingsmyndighetene-undersoke-valutatransaksjoner/id3198251/"
+  ],
+  [
+   "Regjeringen：Høring – endringer i valutaregisterloven（征求意见至2027年3月18日）",
+   "https://www.regjeringen.no/no/dokumenter/horing-endringer-i-valutaregisterloven-utlendingsmyndighetenes-tilgang-til-og-bruk-av-opplysninger-fra-valutaregisteret/id3197696/"
+  ]
+ ]
+},
+{
+ "slug": "house-price-forecast-2027-dnb-eiendom-nbbl-eiendom-norge-today",
+ "cat": "jingji",
+ "date": "2026-12-22",
+ "title": "房价走势｜明年房价涨多少？DNB Eiendom预测2.5%、NBBL预测3%，Eiendom Norge今天上午公布年度预测",
+ "lead": "据NTB今天早上的报道，房地产业者普遍预计2027年房价只是温和上涨：DNB Eiendom预测全国涨2.5%，NBBL预测涨3%。DNB Eiendom认为Oslo房价今年下跌后可能已经见底，但2028年前不会再涨。",
+ "points": [
+  "DNB Eiendom预测2027年全国二手房价涨2.5%，NBBL预测涨3%",
+  "DNB Eiendom总裁Nils Elven：Oslo今年房价自2017年以来首次全年下跌，可能已经见底，但2028年前预计没有上涨",
+  "NBBL首席经济学家Hilde Midsem：和预期的工资增长相比，这个涨幅不算高；各地差距会缩小一些，Tromsø和Bergen仍领先",
+  "2021年第一季度到2026年第三季度，新房价格和建筑成本涨了37%，二手房只涨21%"
+ ],
+ "body": [
+  "每年圣诞前，挪威的房地产行业都会公布对来年的房价预测。NTB今天（12月22日）早上6点发布的报道汇总了几家机构的看法：总的方向是“涨，但涨得不多”。",
+  "全国最大的房产中介之一DNB Eiendom预测，2027年全国房价上涨2.5%。总裁Nils Elven对NTB说，他预计明年的成交量会回到正常水平，但不会出现房价大涨。他特别提到Oslo：今年Oslo房价自2017年以来第一次全年下跌，他认为现在可能已经到了底部，但在2028年之前预计不会有上涨。",
+  "住房合作社协会NBBL的预测稍高，为3%。首席经济学家Hilde Midsem说，与明年预期的工资增长相比，这个预测是温和的。她预计各地房价涨幅的差距会缩小一些，但Tromsø和Bergen仍会领先全国。",
+  "报道还引用了一组数字：从2021年第一季度到2026年第三季度，新房价格和建筑成本上涨了37%，而同期二手房价格只涨了21%。新房和二手房之间的价差拉大，是近年新房开工少的原因之一。",
+  "背景：本月初Eiendom Norge公布，11月全国房价比10月下跌0.8%，Oslo是今年唯一下跌的大城市，Tromsø今年以来涨幅超过10%。央行12月17日把政策利率维持在4.5%，但表示明年可能还要加息，这会影响买房人的贷款成本。",
+  "下一个要看的数字：房地产中介协会Eiendom Norge按计划今天上午公布2027年住房市场预测，去年它曾预测2026年房价涨6%。新预测的具体数字以Eiendom Norge公布为准，本站会在公布后跟进。",
+  "以上为机构预测，不是确定结果，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "NTB/Adresseavisen：Boligaktører tror på moderat boligprisvekst neste år（2026年12月22日）",
+   "https://www.adressa.no/nyheter/innenriks/i/KLpkOe/boligaktoerer-tror-paa-moderat-boligprisvekst-neste-aar"
+  ],
+  [
+   "NBBL：NBBL venter 3 prosent boligprisvekst i 2027",
+   "https://kommunikasjon.ntb.no/pressemelding/19169835/nbbl-venter-3-prosent-boligprisvekst-i-2027?lang=no"
+  ],
+  [
+   "Eiendom Norge：Pressekonferanse for Eiendom Norges prognose for 2027（新闻发布会通知）",
+   "https://kommunikasjon.ntb.no/pressemelding/19181348/presseinvitasjon-pressekonferanse-for-eiendom-norges-prognose-for-2027?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "ssb-aku-unemployment-november-2026-4-6",
+ "cat": "jingji",
+ "date": "2026-12-22",
+ "title": "SSB今天公布：11月失业率（AKU趋势值）4.6%，比上月高0.1个百分点，就业人数约292.3万",
+ "lead": "统计局SSB今天上午公布11月劳动力调查（AKU）：按趋势值计算，15–74岁人口的失业率为4.6%，比上月高0.1个百分点；失业人数约13.9万，就业人数约292.3万。",
+ "points": [
+  "失业率4.6%（趋势值），比上月高0.1个百分点",
+  "失业人数约139,000人，就业人数约2,923,000人，比上月多约2,000人",
+  "就业人口占15–74岁人口的69.7%",
+  "SSB下一次公布AKU数据是2027年1月26日"
+ ],
+ "body": [
+  "统计局SSB的劳动力调查（Arbeidskraftundersøkelsen，简称AKU）今天（12月22日）更新了11月的数据。SSB统计页面上的趋势值显示，15到74岁人口中，失业人数约为139,000人，占劳动力的4.6%，比上月高0.1个百分点。",
+  "就业方面，就业人数约为2,923,000人，比上月增加约2,000人；就业人口占15–74岁人口的比例为69.7%。",
+  "为什么和NAV的数字不一样：NAV本月初公布的11月登记失业率是2.0%，只算在NAV登记、正在找工作的全职失业者。AKU是抽样问卷调查，按国际标准统计，没有工作、在找工作并且能马上上岗的人都算失业，包括没在NAV登记的学生和年轻人，所以数字通常比NAV高得多。两者常被一起用来判断就业市场的冷暖。",
+  "背景：央行Norges Bank 12月17日把政策利率维持在4.5%，同时表示明年可能还要加息。央行在决定利率时会参考失业率等就业市场数据；就业市场越紧，工资和物价上涨的压力通常越大。",
+  "SSB说，AKU下一次更新是2027年1月26日。具体数字和计算方法以SSB统计页面为准。本文只介绍统计数据，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "SSB：Arbeidskraftundersøkelsen（2026年12月22日更新）",
+   "https://www.ssb.no/arbeid-og-lonn/sysselsetting/statistikk/arbeidskraftundersokelsen"
+  ]
+ ]
+},
+{
+ "slug": "krf-proposal-automatic-norgespris-south-norway",
+ "cat": "qian",
+ "date": "2026-12-22",
+ "title": "KrF提议Norgespris自动给到每户、不用申请：据估算每年多花约2.3 mrd. kr，政府此前表示不打算这样做",
+ "lead": "基督教民主党（KrF）向议会提交建议案：在电价预计高于Norgespris的电价区，所有家庭自动享受Norgespris，不想要的可以退出、改拿普通电费补贴。据NRK估算，这可能每年多花约2.3 mrd. kr。",
+ "points": [
+  "建议案12月17日提交议会，提案人包括KrF议员Hans Edvard Askjer；党魁Dag-Inge Ulstein也公开支持",
+  "内容：在预计现货电价高于Norgespris的电价区，自动给所有用户Norgespris，不想要的可以选择退出",
+  "据Sime引用Elhub数据，南部四个电价区约四分之一的家庭还没登记Norgespris",
+  "能源大臣Terje Aasland今年1月曾书面答复说没有这样做的打算；建议案目前刚被议会接收，结果尚未确定"
+ ],
+ "body": [
+  "Norgespris是政府推出的固定电价方案，家庭登记后按固定价格付电费。按红绿党派的预算协议，2027年Norgespris将从每千瓦时40 øre提高到45 øre（不含增值税）。现在的规则是，用户必须主动登记，而且想在2027年继续用，也要重新登记。",
+  "据议会网站，KrF议员Hans Edvard Askjer等人12月17日提交了一份建议案（Dokument 8:87 S），请政府让Norgespris（包括区域供暖）在预计现货电价高于当时Norgespris的电价区自动生效，不用申请。不想用Norgespris的用户可以退出，改为领取普通的电费补贴（strømstøtte）。",
+  "KrF党魁Dag-Inge Ulstein周一公开为这个提议造势。据基督教报纸Dagen报道，他希望南部四个电价区的家庭都自动得到Norgespris。Dagen引用NRK的估算说，这可能每年多花约2.3 mrd. kr。报道也提到批评意见：有人担心方案更贵，而且会削弱电价信号、让人不再注意省电。",
+  "建议案提到，据电价比较网站Sime引用Elhub 12月13日的数据，南部四个电价区约每四户中就有一户还没登记Norgespris。KrF在自己的替代预算里，曾提议把2027年的Norgespris定为41 øre。",
+  "政府的态度：建议案中引用了能源大臣Terje Aasland在2026年1月20日的书面答复，当时他表示没有让Norgespris自动生效的打算。能源部国务秘书Marte Haabeth Grindaker这次也对KrF的提议作了回应。",
+  "对读者的影响：目前议会只是收到了建议案，还没有委员会审议和表决，结果无法预测。在规则改变之前，想在2027年用Norgespris的家庭仍需自己去电网公司登记，具体截止日期和办法以电网公司和监管机构公布为准。"
+ ],
+ "sources": [
+  [
+   "Stortinget：Representantforslag om å gi alle husholdninger i områder med dyr strøm Norgespris automatisk（2026年12月17日）",
+   "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-087s/"
+  ],
+  [
+   "Dagen：KrF vil gi automatisk norgespris til alle i Sør-Norge（2026年12月21日）",
+   "https://www.dagen.no/nyheter/ulstein-vil-gi-alle-norgespris/1706354"
+  ],
+  [
+   "The Local：Today in Norway（2026年12月21日）",
+   "https://www.thelocal.no/20261221/today-in-norway-a-roundup-of-the-latest-news-on-monday-251"
+  ]
+ ]
+},
+{
+ "slug": "arna-stanghelle-first-tunnel-contract-signed-haehre",
+ "cat": "jiaotong",
+ "date": "2026-12-22",
+ "title": "Bergen到Voss新铁路和E16：Arna–Stanghelle第一份隧道合同签了，法院驳回竞标对手的禁令申请，明年初可能开工",
+ "lead": "Statens vegvesen和Bane NOR的联合项目Arna–Stanghelle（新E16和Vossebanen）12月18日签下第一份隧道合同，承包商是Hæhre Entreprenør，合同金额约1.3 mrd. kr（不含增值税）。此前另一家竞标方申请临时禁令，Oslo tingrett已驳回。",
+ "points": [
+  "合同E01：施工隧道、竖井和准备工程，约1.3 mrd. kr，Hæhre Entreprenør AS中标",
+  "另一竞标方提出申诉并申请临时禁令，Oslo tingrett 12月2日开庭、12月18日驳回",
+  "将在Romslo、Langhelleneset和Gamle Fossen修三条共3.7公里的施工隧道，工期约两年半",
+  "主隧道工程计划2029年开始；E16的Trengereid路口将改建"
+ ],
+ "body": [
+  "原消息：Statens vegvesen 12月18日（周五）通过NTB发布新闻稿。Arna–Stanghelle是公路局和铁路局Bane NOR合作的“联合项目”（Fellesprosjektet），要在Bergen东边的Arna和Vaksdal的Stanghelle之间同时修新的E16公路和新的Vossebanen铁路，大部分在隧道里，目的是避开现在常因落石和雪崩封闭的老路。",
+  "第一份隧道合同（E01）在10月16日授予Hæhre Entreprenør AS，内容是施工隧道、竖井和准备工程，价值约1.3 mrd. kr（不含增值税）。另一家竞标公司对结果提出申诉，并向法院申请临时禁令。Oslo tingrett在12月2日审理，12月18日作出裁决，驳回了禁令申请，合同随即签署。",
+  "要修什么：在Romslo、Langhelleneset和Gamle Fossen三处修三条施工隧道，总长3.7公里，每条都有通往Sørfjorden的竖井。这些工程要在2029年主隧道开工前完成，预计需要约两年半。",
+  "什么时候开工：据新闻稿，新年前后双方会先进入合作阶段，最早明年初就可能开始施工。项目经理Kari Bremnes在新闻稿中介绍了接下来的安排。E16上的Trengereid路口也将改建。",
+  "对出行的影响：工程期间E16沿线部分路段可能会有交通管制。具体施工时间和封路安排以Statens vegvesen和Bane NOR公布为准，开车或坐火车去Voss方向前可以先查vegvesen.no和Vy的交通信息。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen/NTB：Første tunnelkontrakt i Fellesprosjektet Arna–Stanghelle er signert（2026年12月18日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19182625/forste-tunnelkontrakt-i-fellesprosjektet-arna-stanghelle-er-signert?publisherId=17847490&lang=no"
+  ]
+ ]
+},
+{
+ "slug": "guxue-xiaojing",
+ "cat": "guxue",
+ "date": "2026-12-22",
+ "book": "孝经",
+ "fanti": {
+  "name": "孝經",
+  "hook": "孝順就是事事聽話？書裡孔子說不",
+  "quotes": [
+   "夫孝，德之本也，教之所由生也。",
+   "身體髮膚，受之父母，不敢毀傷，孝之始也。",
+   "天地之性，人為貴。",
+   "居則致其敬，養則致其樂，病則致其憂，喪則致其哀，祭則致其嚴。",
+   "當不義，則子不可以不爭於父。"
+  ]
+ },
+ "title": "古书一页｜《孝经》：孝顺就是事事听话？书里孔子说不",
+ "lead": "《孝经》是儒家经典里最短的一部，全书不到两千字，写成孔子和学生曾子的对话。一句话概括：孝是一切品德的根本，从爱护自己的身体开始，到在社会上做个有用的人为止，而且父母做错了事，子女应该劝。",
+ "points": [
+  "作者：说法不一。有人认为是孔子自己写的，有人认为是孔子讲、曾子记，也有人认为是曾子的学生整理成书，还有人认为是汉代儒生所作；《吕氏春秋》已经引用过它，所以一般认为先秦就有，具体作者存疑",
+  "篇幅：通行的今文本共18章，从“开宗明义章”到“丧亲章”；另有古文本22章，内容大体相同。唐玄宗以今文本为底本作《御注孝经》，并刻成石碑",
+  "地位：汉代起就设专门讲授它的博士，后来列入“十三经”，明清科举也要考",
+  "最有名的一句：身体发肤，受之父母，不敢毁伤，孝之始也"
+ ],
+ "body": [
+  "【浓缩成五句话】一、孝是一切品德的根本，教化都从这里开始。二、孝的起点是爱惜父母给的身体，不让自己受伤；终点是做人做事有成就，让父母因你而光彩。三、天子、诸侯、卿大夫、士和平民，各有各的尽孝方式，身份越高，责任越大。四、侍奉父母要在平时恭敬、奉养时让他们开心、生病时真心担忧、去世后尽哀、祭祀时庄重。五、孝不等于盲从，父母做了不合道义的事，子女应该劝阻。",
+  "【名句】夫孝，德之本也，教之所由生也。——孝是道德的根本，一切教化都由此产生。这是孔子在全书第一章就给出的总纲。",
+  "【名句】身体发肤，受之父母，不敢毁伤，孝之始也。——身体连同头发皮肤都是父母给的，不敢随便损伤，这是孝的开始。紧接着的下一句是“立身行道，扬名于后世，以显父母，孝之终也”：立身做事、走正道，让好名声流传，使父母也因此荣耀，才是孝的完成。",
+  "【名句】天地之性，人为贵。——天地间所有的生命里，人最宝贵。这句出自“圣治章”，书里由此推出：人的行为中，没有比孝更大的。",
+  "【名句】居则致其敬，养则致其乐，病则致其忧，丧则致其哀，祭则致其严。——平时要恭敬，奉养时要让父母快乐，父母生病要真心忧虑，办丧事要尽到哀痛，祭祀时要庄重严肃。五个场合五种态度，比“多给钱”具体得多。",
+  "【名句】当不义，则子不可以不争于父。——遇到不合道义的事，做儿子的不能不向父亲进谏。这里的“争”就是“诤”，直言相劝的意思。",
+  "【书里的小故事】全书一开头，孔子在家里闲坐，曾子在旁边陪着。孔子问他：古代圣王有一种最高的德行和最重要的道理，能让天下和顺、上下没有怨恨，你知道吗？曾子赶紧离开座位站起来回答：我不够聪明，怎么能知道呢？孔子这才说出“孝是德之本”。这个起身答话的动作，后来成了尊师的典故“曾子避席”。另一段在“谏诤章”：曾子问，儿子听从父亲的一切命令，算不算孝？孔子连说两遍“这是什么话！”然后解释：天子有敢直言的大臣才不会失天下，父亲有敢劝说的儿子才不会陷入不义，所以一味听从不能算孝。",
+  "【适合谁读、怎么读】适合想了解中国人“孝”观念从哪里来的人，也适合在海外和父母分隔两地、常常想“怎样才算尽孝”的人。全书很短，一个晚上就能读完，建议先读第一章“开宗明义章”和第十五章“谏诤章”，再看“纪孝行章”的五个“致”。书中有些内容带着古代等级社会的色彩（比如“以孝事君则忠”），读的时候可以把它放回历史背景里理解，不必全盘照搬。"
+ ],
+ "sources": [
+  [
+   "儒家网：余觉中《〈孝经〉起源》（作者说法、今古文、唐玄宗御注）",
+   "https://www.rujiazg.com/article/10091"
+  ],
+  [
+   "《孝经》全文（十八章）",
+   "https://www.sohu.com/a/313290884_744804"
+  ],
+  [
+   "中国哲学书电子化计划：孝经·谏诤章",
+   "https://ctext.org/xiao-jing/filial-piety-in-relation-to-reproof?en=off"
+  ]
+ ]
+},
+{
  "slug": "vestfoldbanen-sorlandsbanen-power-problems-reopened-december-21-2026",
  "cat": "jiaotong",
  "date": "2026-12-21",
