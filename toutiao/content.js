@@ -2,6 +2,118 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "ostre-linje-bus-for-train-2027-ostfold-county-criticism-december-22-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-22",
+ "title": "最新进展：Østre linje明年可能大部分时间没有火车，Østfold郡长说“不会就此罢休”，1月6日再开会",
+ "lead": "Østfold郡政府今晚发出新闻稿，批评Oslo S–Mysen–Rakkestad的Østre linje从2027年1月25日起改坐大巴、而且可能持续到年底；郡里说事先没有被征求意见，议会1月还要处理此事。",
+ "points": [
+  "Østre linje（R22，Oslo S–Mysen–Rakkestad）“大巴替代火车”从2027年1月25日开始，郡政府说可能一直到年底",
+  "郡长Sindre Martinsen-Evje称缺车问题“严重而紧迫”，说郡里事先没有参与方案制定",
+  "1月6日再与铁路局、各市和郡开会，交通部长将出席；议会交通委员会1月5日讨论、15日听证，预计19日表决",
+  "新在哪里：本站12月11日已报道削减方案，今晚的新消息是地方政府公开反对和接下来的时间表"
+ ],
+ "body": [
+  "本站12月11日报道过：由于Østlandet可用列车严重不足，交通部（Samferdselsdepartementet）宣布一批紧急措施，其中R22 Oslo–Mysen–Rakkestad全部火车班次取消、全程改由大巴替代，R12、R13、R14缩短，L1和L2平峰减为半小时一班。",
+  "12月22日晚，Østfold郡政府（Østfold fylkeskommune）通过地方媒体Indre24发布新闻稿，说Østre linje的“大巴替代火车”将从2027年1月25日开始，并且可能持续到明年年底。交通部此前的说法是措施预计到2027年夏天，如有需要可能延续到12月新线路R28开通。",
+  "郡长（fylkesordfører）Sindre Martinsen-Evje在新闻稿中说，缺车问题“严重而紧迫”，并表示郡里不会在这件事上让步。他12月18日主持了与铁路局（Jernbanedirektoratet）的线上会议，称Østfold郡政府事先没有参与方案的制定。",
+  "接下来的时间表：2027年1月5日议会交通委员会讨论，1月6日铁路局将与相关各市、各郡再开会，交通部长出席；1月15日举行听证，议会预计1月19日作最后处理。方案最终会不会调整，目前尚未确定。",
+  "背景是列车短缺：10月25日一列区域列车在Lillestrøm站起火，之后又有列车因刹车部件问题停用。据Dagsavisen 12月初的报道，Vy当时共有34组列车停运。交通部说已订购85列新车，2027–2028年陆续投入使用。",
+  "住在Mysen、Rakkestad一带、每天坐火车进Oslo的读者，1月下旬起通勤时间可能变长。具体开始日期、大巴站点和班次，请以Vy、Entur和铁路局的官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Indre24：Rammer pendlerne i Indre Østfold hardt（Østfold fylkeskommune新闻稿，2026年12月22日）",
+   "https://indre24.no/2026/12/22/rammer-pendlerne-i-indre-ostfold-hardt/"
+  ],
+  [
+   "Indre24：Strakstiltak: Kutter i flere togstrekninger（2026年12月11日）",
+   "https://indre24.no/2026/12/11/strakstiltak-kutter-i-flere-togstrekninger/"
+  ],
+  [
+   "Dagsavisen：Kan ikke love at togene er tilbake før jul（2026年12月2日）",
+   "https://www.dagsavisen.no/nyheter/kan-ikke-love-at-togene-er-tilbake-for-jul/10663426"
+  ]
+ ]
+},
+{
+ "slug": "cod-quota-2027-up-14-percent-first-rise-six-years-saithe-down",
+ "cat": "jingji",
+ "date": "2026-12-22",
+ "title": "鳕鱼配额六年来首次上调：北部2027年鳕鱼总配额32.5万吨、增14%，黑线鳕增18%，绿青鳕减22%",
+ "lead": "渔业部今天公布北纬62度以北鳕鱼、黑线鳕和绿青鳕2027年的捕捞规定。渔业和海洋大臣Marianne Sivertsen Næss说，这是六年来鳕鱼配额第一次增加。",
+ "points": [
+  "鳕鱼（torsk）总配额32.5万吨，增14%；挪威配额约15.7万吨，增12%",
+  "黑线鳕（hyse）总配额约18.03万吨，增18%；挪威配额约8.9万吨，增14%",
+  "绿青鳕（sei）按捕捞规则减22%，挪威配额约11.45万吨，减24%",
+  "1月1日起各船先按90%配额作业，之后再调整"
+ ],
+ "body": [
+  "贸工和渔业部（Nærings- og fiskeridepartementet）12月22日中午发布新闻稿，公布北纬62度以北海域2027年鳕鱼、黑线鳕和绿青鳕的配额和捕捞规定。",
+  "鳕鱼是最受关注的鱼种。明年总配额（各国合计）为32.5万吨，比今年增加14%；挪威分到的配额（含沿岸鳕鱼）约156,997吨，增加12%。渔业和海洋大臣Marianne Sivertsen Næss表示，这是六年来鳕鱼配额首次上调。",
+  "黑线鳕总配额约180,336吨，增加18%，挪威配额约88,973吨，增加14%。绿青鳕则相反：按照既定的捕捞规则，总配额约127,807吨，减少22%；挪威配额约114,521吨，减少24%。今年没捕完的绿青鳕配额能否转到明年，新闻稿说要等明年初有了新的鱼群数据再定。",
+  "其他安排包括：从1月1日起各船先按90%的船只配额作业，之后根据今年的转移情况调整；鲜鱼计划由7,950吨增至8,900吨；沿岸小船的“开放组”鳕鱼配额为10,393吨；Aust-Finnmark部分海域4月1日至6月15日继续禁止15米以上船只用丹麦式拖网作业。",
+  "对普通读者来说，配额变化会影响渔业和出口，但超市里鳕鱼的价格还受汇率、需求和加工成本等很多因素影响，不能直接推断会涨还是会跌。具体规定以渔业部和渔业局（Fiskeridirektoratet）公布的条例为准。"
+ ],
+ "sources": [
+  [
+   "Nærings- og fiskeridepartementet：Regulering av torsk, hyse og sei i nord i 2027（NTB Kommunikasjon，2026年12月22日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19185803/regulering-av-torsk-hyse-og-sei-i-nord-i-2027?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "medietilsynet-no-tv-radio-ads-christmas-day-december-25-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-22",
+ "title": "圣诞节当天电视和广播没有广告：媒体管理局提醒，12月25日全天0点到23点59分禁播普通广告",
+ "lead": "媒体管理局（Medietilsynet）今天提醒各电视台和电台：1. juledag（12月25日，周五）全天禁止播放普通广告。今年已有两家电视公司因此收到警告。",
+ "points": [
+  "12月25日全天（00:00–23:59）电视和广播不能播普通广告",
+  "一年有四天禁播：耶稣受难日、复活节第一天、圣灵降临节第一天和圣诞节第一天",
+  "不少电视台会把这些天的广告时段让给公益组织",
+  "今年TV 2和TVNorge的母公司Discovery Networks Norway已收到警告，TV 2已上诉"
+ ],
+ "body": [
+  "媒体管理局12月22日上午发布新闻稿，提醒广播电视公司：12月25日（1. juledag，今年是周五）不允许播出普通的广播和电视广告，禁令覆盖整天，从0点到23点59分。",
+  "按照挪威的广播法规，每年有四天禁止播放这类广告：耶稣受难日（langfredag）、复活节第一天、圣灵降临节第一天和圣诞节第一天。媒体管理局说，很多电视台会在这些日子把广告时段让给非营利组织播放公益信息。",
+  "媒体管理局法律和监管部门主任Hanne Sekkelsten在新闻稿中解释，电视公司对“一整天”该怎么算与管理局理解不同，所以这次特别强调了时间范围。",
+  "据新闻稿，今年媒体管理局已对TV 2和Discovery Networks Norway（TVNorge的所有者）发出警告；TV 2已向媒体申诉委员会（Medieklagenemnda）提出申诉，结果尚未公布。",
+  "对观众来说，这意味着圣诞节当天看挪威电视台节目时基本不会被普通商业广告打断。网络视频平台和其他国家的频道不一定受同样规定约束，以各平台实际情况为准。"
+ ],
+ "sources": [
+  [
+   "Medietilsynet：Medietilsynet minner om at det er forbudt med radio- og tv-reklame 1. juledag（NTB Kommunikasjon，2026年12月22日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19183061/medietilsynet-minner-om-at-det-er-forbudt-med-radio-og-tv-reklame-1-juledag?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "plastic-christmas-trees-more-popular-than-real-survey-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-22",
+ "title": "今年圣诞树买真的还是塑料的？调查：44.5%的人用塑料树，用真树的不到三成",
+ "lead": "据英文媒体The Local今天转述的一项调查，今年打算摆塑料圣诞树的挪威人比摆真树的多；SSB数字也显示，挪威进口的真圣诞树比二十多年前少了很多。",
+ "points": [
+  "InFact为Nationen做的调查：44.5%打算用塑料树，29.8%用真树，22.5%不摆树",
+  "据SSB数字，2000年前后挪威每年进口约40万棵圣诞树，主要来自丹麦",
+  "去年进口的圣诞树约11.6万棵",
+  "还没买树的读者：圣诞前几天卖树点存货可能已不多"
+ ],
+ "body": [
+  "The Local 12月22日的每日新闻汇总提到，民调机构InFact为农业报Nationen做的调查显示，今年44.5%的受访者打算摆塑料（人造）圣诞树，29.8%打算摆真树，另有22.5%说今年不摆圣诞树。",
+  "这说明塑料树在挪威已经超过真树成为更常见的选择。报道还引用挪威统计局（SSB）的数字：2000年前后，挪威每年进口约40万棵圣诞树，大部分来自丹麦；去年进口量约11.6万棵。",
+  "调查报道没有给出人们改选塑料树的具体原因。一般来说，塑料树可以年年用、不掉针，真树则有香味，很多家庭仍把去林子里或卖树点挑树当成节日传统。",
+  "对刚来挪威、第一次在这里过圣诞的读者：真树一般在超市、园艺店和临时卖树点有售，摆放时注意远离蜡烛和取暖器，并给树底座加水。离圣诞只剩两天，不少卖树点存货可能已经不多，具体以各商家为准。"
+ ],
+ "sources": [
+  [
+   "The Local：Today in Norway: A roundup of the latest news on Tuesday（2026年12月22日）",
+   "https://www.thelocal.no/20261222/today-in-norway-a-roundup-of-the-latest-news-on-tuesday-268"
+  ]
+ ]
+},
+{
  "slug": "house-price-forecast-2027-eiendom-norge-2-percent-oslo-flat",
  "cat": "jingji",
  "date": "2026-12-22",
