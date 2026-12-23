@@ -211,7 +211,7 @@ page("index.html", cfg.brand, "挪威头条：用中文报道挪威新闻，政�
 
 // 栏目页
 for (const [id, n] of CATS) {
- const ps = posts.filter(p => p.cat === id); if (id === "guxue") ps.sort((a, b) => ((GX_BOOKS[a.book] || {}).no || 999) - ((GX_BOOKS[b.book] || {}).no || 999)); // 古书按成书年代排列
+ const ps = posts.filter(p => p.cat === id); // 古书一页和其他栏目一样按发布日期倒序：最新的在最上面（网站主人2026-12-23要求）
  page(id + ".html", n, `挪威头条「${n}」栏目：用中文读懂挪威的${n}新闻。`,
  `<div class="main"><div class="col"><section class="box"><div class="bt">${n}</div>${id === "guxue" ? guxueArt({ name: "古書一頁", hook: "每天濃縮一部經典", quotes: ["人之初性本善", "玉不琢不成器人不學不知義", "勤有功戲無益"] }) : ""}${ps.map(item).join("") || '<p class="empty">本栏目正在建设中，敬请期待。</p>'}</section></div>${side()}</div>`, { on: id, noindex: ps.length === 0, serif: id === "guxue" });
 }
