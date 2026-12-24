@@ -2,6 +2,93 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "ukraine-russia-christmas-ceasefire-48-hours-december-24-2026",
+ "cat": "yaowen",
+ "date": "2026-12-24",
+ "title": "俄乌圣诞停火正在进行：48小时停火持续到挪威时间25日22点，双方互指对方违反，Zelensky提议延长到1月8日",
+ "lead": "俄罗斯和乌克兰商定的三次节日停火中的第一次，已于挪威时间23日22点开始，按计划持续到圣诞节当天（25日）22点。停火开始前一天，俄方的大规模空袭造成乌克兰多地死伤和停电。",
+ "points": [
+  "第一次停火为期48小时：挪威时间12月23日22:00到12月25日22:00；第二次从12月31日开始，第三次在1月6日至7日",
+  "据俄罗斯国防部说，乌方24日上午前违反停火346次；乌克兰军方下午称俄方违反“超过100次”，双方说法都无法独立核实",
+  "Zelensky提议把停火延长到1月8日东正教圣诞节；法、意、德、波、英领导人和欧盟发表联合声明支持；克里姆林宫发言人Peskov说没有讨论过延长",
+  "停火前俄方空袭造成至少19人死亡，Kyiv和Zaporizhzhia超过35万户停电（据NTB-Reuters）"
+ ],
+ "body": [
+  "据芬兰广播公司Yle瑞典语频道和NTB转发的路透社报道，俄乌双方在美国总统Trump推动下商定了三次节日期间的48小时停火。第一次从莫斯科时间24日0点（挪威时间23日22点）开始，到挪威时间圣诞节当天（25日）22点结束。",
+  "按报道，第二次停火从12月31日开始，第三次在1月6日至7日，也就是东正教圣诞节前后。具体时间以双方和各大通讯社的后续公布为准。",
+  "停火开始前，俄方对乌克兰发动了新一轮空袭。NTB-Reuters报道，至少19人死亡，Kyiv和Zaporizhzhia共超过35万户断电，乌克兰国有能源公司DTEK说仅Kyiv就有约33万户受影响。俄方则称击落了850架乌克兰无人机。",
+  "克里姆林宫发言人Peskov 23日表示，俄方打算遵守停火，前提是乌方也遵守。但24日双方开始互相指责：俄罗斯国防部说乌方违反停火346次，乌克兰军方说俄方违反超过100次。这些数字来自交战双方，无法独立核实。",
+  "Zelensky在X上提议，把停火一直延长到1月8日。法国、意大利、德国、波兰、英国领导人和欧盟在平安夜发表联合声明，支持从12月24日到1月8日全面停火。Peskov对此回应说，双方没有讨论过延长，莫斯科的理解仍是三次分开的停火。",
+  "停火能否维持、会不会延长，目前都还不确定，本站会继续关注。在挪威的乌克兰难民和关心局势的读者，可留意挪威外交部和各大媒体的最新消息。"
+ ],
+ "sources": [
+  [
+   "Svenska Yle：Julvapenvilan i Ukraina har inletts",
+   "https://yle.fi/a/7-10111013"
+  ],
+  [
+   "ABC Nyheter (NTB-Reuters)：Russland etter ny angrepsbølge: Kommer til å overholde våpenhvilen",
+   "https://www.abcnyheter.no/nyheter/russland-etter-ny-angrepsbolge-kommer-til-a-overholde-vapenhvilen/1772192"
+  ],
+  [
+   "ABC Nyheter (NTB-Reuters)：Russland bombarderer Ukraina før våpenhvile",
+   "https://www.abcnyheter.no/nyheter/russland-bombarderer-ukraina-for-vapenhvile-16-drept-og-hundretusener-uten-strom/1771787"
+  ]
+ ]
+},
+{
+ "slug": "majorstua-metro-station-contribution-borgarting-oslo-kommune-loses-december-2026",
+ "cat": "jingji",
+ "date": "2026-12-24",
+ "title": "Oslo kommune二审再输：Borgarting lagmannsrett认定，市政府向地产商收取Majorstua地铁站建设费不合法，涉及1,950万kr",
+ "lead": "据行业组织Norsk Eiendom 22日发布的新闻稿，Borgarting lagmannsrett一致判决Oslo kommune败诉：要求一家地产公司为Majorstua T-bane站升级出钱的做法不合法。判决尚未生效，市政府还可上诉到最高法院。",
+ "points": [
+  "争议金额：现金分摊1,950万kr，加上道路和人行道约2,950万kr",
+  "法院认为，Majorstua站的升级无论如何都会进行，因此不能要求这个开发项目分摊费用",
+  "Oslo kommune在2025年10月的Oslo tingrett一审中已经败诉；车站升级总花费约9亿kr",
+  "判决未生效，Oslo kommune约有一个月时间决定是否上诉到Høyesterett"
+ ],
+ "body": [
+  "这起官司的一方是地产公司Fridtjof Eiendom，另一方是Oslo kommune。按Norsk Eiendom的新闻稿，市政府在审批开发项目时，要求开发商为Majorstua T-bane站的升级分摊费用，现金部分1,950万kr，加上道路和人行道等约2,950万kr。",
+  "Borgarting lagmannsrett一致认为，这笔分摊不合法。理由是，Majorstua站的升级本来就会进行，与这个开发项目没有必然联系，因此不能把费用转嫁给开发商。市政府最终花了约9亿kr升级了现有车站。",
+  "这是Oslo kommune第二次在这起案件中败诉，一审是2025年10月的Oslo tingrett。Fridtjof Eiendom董事会主席Martin Reimers在新闻稿中称这是“非常重要的胜利”；Norsk Eiendom总经理Tone Tellevik Dahl说，这是一次重要的原则性澄清。",
+  "需要注意的是，以上说法来自胜诉一方所在的行业组织，Oslo kommune的回应尚未看到。判决还没有生效，市政府大约有一个月时间决定是否上诉到Høyesterett。",
+  "对普通人来说，这类“开发商分摊基础设施费用”（utbyggingsavtale）的规则会间接影响新房成本。如果最终判决维持，今后市政府向开发商收费的空间可能会受到更严格的限制，但具体影响还要看后续进展。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon（Norsk Eiendom）：Seier i lagmannsretten",
+   "https://kommunikasjon.ntb.no/pressemelding/19186048/seier-i-lagmannsretten?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "fritt-ord-grants-december-2026-icorn-barents-observer-snl",
+ "cat": "yaowen",
+ "date": "2026-12-24",
+ "title": "Fritt Ord公布今年最后一轮资助：Store norske leksikon获100万kr做“小挪威百科”，Barents Observer和ICORN也在名单上",
+ "lead": "言论自由基金会Fritt Ord 22日公布了2026年第四轮、也是最后一轮资助名单，覆盖百科全书、流亡作家网络、北极地区新闻和地方调查报道等项目。",
+ "points": [
+  "Store norske leksikon获1,000,000 kr，用于“Lille norske leksikon 2027”，是本轮列出的最大单笔资助",
+  "为受迫害作家提供“避难城市”的国际网络ICORN获700,000 kr",
+  "关注北极和俄罗斯边境地区的Barents Observer获200,000 kr，用于2027–2029年的项目",
+  "Litteraturhuset i Skien获200,000 kr，为2028年Ibsen纪念年做准备；地方报Vest-Telemark Blad获70,000 kr做数据中心调查报道"
+ ],
+ "body": [
+  "Fritt Ord是挪威一家支持言论自由、新闻和公共讨论的私人基金会，每年分几轮公布资助项目。22日发布的是今年第四轮，也是最后一轮。",
+  "本轮金额最大的一笔给了网络百科全书Store norske leksikon：1,000,000 kr，用于2027年的“Lille norske leksikon”项目。",
+  "ICORN获700,000 kr。按新闻稿，这个网络有93个“避难城市”，已帮助来自80个国家的400名作家。Barents Observer获200,000 kr，用于2027到2029年的写作自由项目，这家媒体长期报道挪威北部、俄罗斯和北极地区。",
+  "文化和地方新闻方面，Skien的文学之家获200,000 kr，为2028年Ibsen诞辰200周年做准备；Vest-Telemark地区的地方报Vest-Telemark Blad获70,000 kr，用于一组关于Fyresdal一个数据中心的调查报道。",
+  "完整名单和其他获资助项目可在Fritt Ord的新闻稿中查看。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon（Fritt Ord）：Disse prosjektene får støtte fra Fritt Ord i desember 2026",
+   "https://kommunikasjon.ntb.no/pressemelding/19185453/disse-prosjektene-far-stotte-fra-fritt-ord-i-desember-2026?lang=no"
+  ]
+ ]
+},
+{
  "slug": "ruter-christmas-timetable-julaften-juledag-romjul-2026",
  "cat": "jiaotong",
  "date": "2026-12-24",
