@@ -2,6 +2,114 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "grefsenveien-manhole-smoke-tram-closed-christmas-day-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-25",
+ "title": "Oslo Grefsenveien井盖冒白烟：圣诞节晚上双向封路、这一带电车停开，Sporveien已安排替代交通",
+ "lead": "12月25日晚上19点左右，Oslo Grefsen一带Grefsenveien上的一个井盖冒出白烟。警方和消防在现场查原因，道路双向和这一段的电车线路都被封闭，暂无人员受伤危险。",
+ "points": [
+  "紧急部门约19点接报，最初有人说是热蒸汽，消防后来描述为白烟。",
+  "据Oslo警方，原因可能和电有关，并且与区域供热（fjernvarme）无关；具体原因尚未确认。",
+  "道路双向封闭，这一带的两条电车线路受影响，Sporveien说已安排替代交通。",
+  "警方说找到原因之前会一直封路，没有人员受伤的危险。"
+ ],
+ "body": [
+  "据NTB报道，圣诞节当天（12月25日）晚上19点左右，紧急部门接到报告：Oslo Grefsen的Grefsenveien上，一个位于电车轨道附近的井盖冒出烟雾。最初的报告说是热蒸汽，消防部门到场后描述为白烟。",
+  "Oslo消防的值班指挥Tim Angell在20点30分前不久对NTB说，消防正在等市政府提供井下设施的图纸，并要先确认电车供电已经切断，才会打开井盖下去查看。",
+  "Oslo警方在通报中说，相关部门都在现场调查，原因可能与电有关，并说这次事件与区域供热管网无关。警方行动负责人Marita Aune对NTB表示，目前了解的情况不多，在找到原因之前道路会保持封闭。",
+  "交通方面：Grefsenveien这一段双向封闭，途经这里的两条电车线路都受到影响。Sporveien表示已经安排了替代交通。警方说现场没有人员受伤的危险。",
+  "截至NTB最后更新（20点47分），原因仍未查明。今晚或明天（12月26日）要在Grefsen、Storo一带坐电车的读者，出发前请先在Ruter应用或ruter.no查看实时信息，恢复时间以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen (NTB): Hvit røyk står opp av kumlokk på Grefsen i Oslo – sperrer trafikken",
+   "https://www.adressa.no/nyheter/innenriks/i/7P5AXK/damp-staar-ut-av-kumlokk-paa-grefsen-i-oslo-sperrer-trafikken"
+  ],
+  [
+   "Vårt Oslo: Varm damp sprutende opp fra kumlokk i trikkesporet i Grefsenveien",
+   "https://www.vartoslo.no/varm-damp-sprutende-opp-fra-kumlokk-i-trikkesporet-i-grefsenveien/1381267"
+  ]
+ ]
+},
+{
+ "slug": "teenager-charged-attempted-terrorism-sorost-pst-december-25-2026",
+ "cat": "yaowen",
+ "date": "2026-12-25",
+ "title": "Sørøst警区一名少年涉嫌“企图实施恐怖行为”被起诉并羁押；PST参与调查，未透露涉及何种意识形态",
+ "lead": "据NTB圣诞节晚上的报道，Sørøst警区确认逮捕了一名少年，他涉嫌企图实施恐怖行为，已被地方法院裁定羁押。挪威警察安全局（PST）参与调查。",
+ "points": [
+  "Sørøst警区警察律师Lisa Dalhaus确认，一名少年因涉嫌企图实施恐怖行为被起诉（siktet）。",
+  "据报道，他在周一被带到地方法院，并被裁定羁押。",
+  "PST参与调查，但不愿透露此人与哪种意识形态有关。",
+  "PST在11月已把挪威发生恐怖袭击企图的威胁等级从“可能”上调为“很可能”。"
+ ],
+ "body": [
+  "NTB 12月25日晚上报道（消息最早由NRK披露），Sørøst警区的警察律师Lisa Dalhaus确认，警方逮捕了一名少年，他涉嫌企图实施恐怖行为，目前处于被起诉（siktet）状态。在挪威，siktet表示警方怀疑其涉案，并不等于已被定罪。",
+  "报道说，这名少年在“周一”被带到地方法院，法院裁定对他进行羁押（varetektsfengsling）。警方没有公开案件的具体细节，例如涉嫌计划的目标或地点。",
+  "挪威警察安全局（PST）参与了调查，但表示不会说明此人与哪种意识形态有关联。",
+  "背景方面，PST在今年11月把挪威发生恐怖袭击企图的威胁评估从“可能”上调为“很可能”。PST高级顾问Caroline Iwarsson本月早些时候对NRK说，挪威最大的两类恐怖威胁仍来自伊斯兰极端主义和极右翼极端主义，“虚无主义极端主义”是正在出现的新现象。",
+  "本案仍在调查中，此人是否有罪须由法院认定。目前警方没有就此对公众发布新的安全提示，后续情况以警方和PST的官方通报为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen (NTB): Tenåring siktet for forsøk på terrorhandling",
+   "https://www.adressa.no/nyheter/innenriks/i/0v4APB/tenaaring-siktet-for-forsoek-paa-terrorhandling"
+  ]
+ ]
+},
+{
+ "slug": "udi-ukrainians-protection-2027-scenarios-7000-15000",
+ "cat": "yimin",
+ "date": "2026-12-25",
+ "title": "UDI预测：2027年可能有7,000到15,000名乌克兰人来挪威申请保护；目前持有效集体保护的约8.6万人",
+ "lead": "移民局UDI的一份情景分析显示，在最可能的情况下，明年来挪威申请保护的乌克兰人在7,000到15,000人之间。这个预测的前提是战争继续、临时集体保护制度延长。",
+ "points": [
+  "UDI给出三种情景：中间情景7,000–15,000人；最低情景不到6,000人；最高情景20,000到100,000人，后两种都被认为不太可能。",
+  "预测假设战争继续、没有和平协议，并且临时集体保护制度继续延长。",
+  "2022年以来已有109,375名乌克兰人在挪威申请保护。",
+  "截至2026年11月30日，登记居住在挪威、持有效集体保护的有85,768人。"
+ ],
+ "body": [
+  "据NTB 12月25日报道，移民局UDI在一份文件中对2027年乌克兰人来挪威申请保护的人数做了几种情景预测。文件内容最早由媒体Utrop刊出。",
+  "在UDI认为最可能的中间情景下，明年会有7,000到15,000名乌克兰人申请保护。最低情景是不到6,000人，最高情景则是20,000到100,000人，UDI认为两个极端情景的可能性都不大。",
+  "这些预测有两个前提：一是战争继续、没有达成和平协议；二是挪威对乌克兰人的临时集体保护制度继续延长。如果局势或政策变化，实际人数可能和预测有很大差别。",
+  "UDI的数据显示，从2022年至今，已有109,375名乌克兰人在挪威申请保护。截至2026年11月30日，登记居住在挪威、持有有效集体保护的人数为85,768人。",
+  "此前本站报道过，政府已向议会提交修法，把集体保护的最长期限从5年延长到7年，这类居留仍属临时性质。对有乌克兰亲友打算来挪威的读者来说，申请条件和流程请以UDI官网（udi.no）为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen (NTB): UDI: Opptil 15.000 ukrainere kan komme til å søke beskyttelse i Norge neste år",
+   "https://www.adressa.no/nyheter/innenriks/i/mM1jdq/udi-opptil-15-000-ukrainere-kan-komme-til-aa-soeke-beskyttelse-i-norge-neste-aar"
+  ]
+ ]
+},
+{
+ "slug": "flesland-romjul-busiest-days-december-27-28-january-3-avinor",
+ "cat": "jiaotong",
+ "date": "2026-12-25",
+ "title": "圣诞后从Bergen坐飞机注意：Avinor预计Flesland在12月27、28日各有约1.75万旅客，1月3日周日最忙，约1.94万人",
+ "lead": "Avinor此前公布的预测显示，12月16日到1月5日共有超过30万人经过Bergen lufthavn Flesland。节后返程高峰集中在12月27、28日和1月3日，机场建议提前出门。",
+ "points": [
+  "Avinor 12月16日发布预测：整个节日期间Flesland预计有303,339名旅客。",
+  "节后几天的预测人数：12月27日约17,796人，12月28日约17,561人，1月3日（周日）约19,382人为全期最高，1月4日约17,407人。",
+  "机场负责人Helge Eidsnes呼吁旅客预留充足时间。",
+  "液体每件不超过100 ml、装在一个不超过1升的透明密封袋里；充电宝必须随身携带，不能托运。"
+ ],
+ "body": [
+  "Avinor在12月16日发布新闻稿说，从12月16日到1月5日，预计有超过30万人经过Bergen lufthavn Flesland，总数为303,339人。圣诞前的高峰已经过去，节后返程的高峰还在后面。",
+  "按Avinor的逐日预测，12月27日（周日）约有17,796名旅客，12月28日约17,561人。整个节日期间最忙的一天是1月3日（周日），约19,382人，1月4日也有约17,407人。",
+  "Bergen lufthavn Flesland的机场负责人Helge Eidsnes在新闻稿中呼吁旅客预留充足的时间。新闻稿还提到，Flesland已连续13个月创下旅客人数纪录。",
+  "安检规定方面，Avinor提醒：手提行李里的液体每件不超过100 ml，全部装进一个容量不超过1升、可重新封口的透明袋；充电宝必须放在随身行李中，不能托运。",
+  "以上是Avinor在12月16日公布的预测数字，实际客流和航班情况可能不同。出发当天请在航空公司或avinor.no查看航班实时信息，以官方为准。"
+ ],
+ "sources": [
+  [
+   "NTB Kommunikasjon (Avinor): Over 300 000 skal reise gjennom Flesland i julen",
+   "https://kommunikasjon.ntb.no/pressemelding/19177810/over-300-000-skal-reise-gjennom-flesland-i-julen?lang=no"
+  ]
+ ]
+},
+{
  "slug": "finland-downed-object-likely-russian-cruise-missile-store-december-25-2026",
  "cat": "yaowen",
  "date": "2026-12-25",
