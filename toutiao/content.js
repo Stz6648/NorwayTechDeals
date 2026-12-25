@@ -2,6 +2,103 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "finland-downed-object-likely-russian-cruise-missile-store-december-25-2026",
+ "cat": "yaowen",
+ "date": "2026-12-25",
+ "title": "芬兰总统Stubb：周三在芬兰中部被击落的不明飞行物“极有可能”是俄罗斯巡航导弹；首相Støre说北欧正处在严峻的安全形势中",
+ "lead": "芬兰空军12月23日击落一个从东部边境飞入的无人飞行物。圣诞节当天，芬兰总统Stubb在记者会上说，它极有可能是一枚带炸药的俄罗斯Kh-101巡航导弹，但目前没有理由认为这是专门针对芬兰的行动。",
+ "points": [
+  "芬兰空军说，战机12月23日（周三）当地时间11点55分在芬兰中部Pihtipudas东北约20公里处击落该物体，它是从芬兰与俄罗斯的东部边境飞进来的。",
+  "芬兰总统Alexander Stubb 12月25日表示，该物体极有可能是俄罗斯Kh-101巡航导弹，并且装有炸药；他同时说，没有理由认为这是蓄意针对芬兰。",
+  "挪威首相Jonas Gahr Støre当天下午对NTB说，芬兰的处理说明“我们正处在严峻的安全形势中”，俄罗斯对乌克兰的战争也影响着本地区的安全。",
+  "俄方和北约是否作出回应，目前所读的报道中尚未提到，以官方后续公布为准。"
+ ],
+ "body": [
+  "据欧洲新闻台（Euronews）12月25日的报道，芬兰空军在周三（12月23日）当地时间11点55分出动战机，击落了一个从东部边境进入芬兰领空的无人飞行物，地点在芬兰中部Pihtipudas东北约20公里。空军当时表示，还不能确定它是无人机还是导弹。",
+  "圣诞节当天，芬兰总统Alexander Stubb在记者会上给出了初步结论：这个物体极有可能是一枚俄罗斯的Kh-101巡航导弹，而且里面装有炸药。不过他也强调，目前没有理由相信这是一次专门针对芬兰的蓄意行为。事发当天，Stubb曾在社交媒体上称赞空军反应迅速、果断，并提醒国家必须保持警惕。",
+  "芬兰与俄罗斯的陆地边境长约1,340公里，芬兰在2023年加入北约。报道提到，今年芬兰已发生过多起无人机越境事件，芬兰边防部门本月早些时候表示，正在为东部边境和沿海采购反无人机系统。",
+  "挪威方面，首相Jonas Gahr Støre（工党）25日下午接受NTB采访时说，芬兰当局对此事的处理表明，北欧正处在一个严峻的安全形势之中；他还表示，俄罗斯对乌克兰的战争影响着整个地区的安全。",
+  "目前这仍是初步判断，最终结论以芬兰官方的调查结果为准。俄罗斯方面和北约是否作出正式回应，本文所依据的报道中暂未提及。",
+  "对在挪威生活的读者来说，这件事目前不影响日常出行和民航，挪威当局也没有就此发布面向公众的新提示。如有变化，请留意挪威政府和相关机构的官方通知。"
+ ],
+ "sources": [
+  [
+   "Euronews: Finland says downed unmanned object likely Russian missile",
+   "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile"
+  ],
+  [
+   "Adresseavisen (NTB): Støre: Vi står i en alvorlig sikkerhetssituasjon",
+   "https://www.adressa.no/nyheter/innenriks/i/EbwA9G/stoere-vi-staar-i-en-alvorlig-sikkerhetssituasjon"
+  ]
+ ]
+},
+{
+ "slug": "store-christmas-interview-ntb-budget-2027-landsmote-december-25-2026",
+ "cat": "yaowen",
+ "date": "2026-12-25",
+ "title": "首相Støre圣诞专访：当首相最难的是没法“只做自己”；表示会继续干下去，明年要和红绿阵营各党更常坐下来谈",
+ "lead": "圣诞节当天NTB刊出对首相Jonas Gahr Støre的年终专访。他谈到2027年国家预算的谈判过程、工党春天的全国代表大会，以及今年最深的个人感受。",
+ "points": [
+  "Støre说，这份工作他最不喜欢的是几乎没有完全属于自己的时间，首相是全天候的，他接受这一点。",
+  "2027年国家预算由他负责谈成，其中绿党（MDG）是难点；他希望红绿阵营各党今后更经常地见面沟通。",
+  "工党春天召开全国代表大会，Støre表示自己“百分之百”投入，打算继续担任党的领导。",
+  "他说今年个人印象最深的是国王Harald去世，并认为国王Haakon会以合适的节奏让君主制焕新。"
+ ],
+ "body": [
+  "12月25日，挪威通讯社NTB发布了对首相Jonas Gahr Støre（工党）的圣诞专访，Dagsavisen等多家媒体转载。被问到当首相最不喜欢什么，Støre的回答是：很难有完全属于自己的时间。他说首相这份工作是全天候的，他接受这一点。",
+  "专访提到，Støre在圣诞前的一段时间里曾到美国Miami，与美国总统Donald Trump及其他二十国集团领导人会面。",
+  "国内政治方面，Støre负责把2027年国家预算谈下来，报道说绿党（MDG）是谈判中的难点。他表示，希望红绿阵营各党以后能更经常地坐在一起沟通。",
+  "工党将在明年春天召开全国代表大会。Støre说自己对这个角色“百分之百”投入，打算继续干下去。报道同时提到，中间党（Sp）领导人Trygve Slagsvold Vedum即将卸任。",
+  "回顾这一年，Støre提到年初的委内瑞拉行动和几周后对伊朗的大规模袭击等国际事件；他说个人感受最深的是国王Harald去世，并表示相信国王Haakon会以合适的节奏让君主制焕新。",
+  "另据此前公布的安排，国王Haakon继位后的首次新年致辞在12月31日19点30分，Støre的新年讲话在1月1日19点30分，具体以官方和电视台安排为准。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen (NTB): Støres jul: Savner å bare være Jonas",
+   "https://www.dagsavisen.no/nyheter/stores-jul-savner-a-bare-vaere-jonas/10700200"
+  ],
+  [
+   "Radio Haugaland (NTB): Støres jul: Savner å bare være Jonas",
+   "https://radioh.no/stores-jul-savner-a-bare-vaere-jonas/"
+  ]
+ ]
+},
+{
+ "slug": "romjul-weather-mild-wet-cooler-new-year-met-forecast-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-25",
+ "title": "圣诞到新年之间天气怎样？气象学家说romjul大多温和多雨，西部雨最多、东部干燥时段更长，新年前后才可能转冷",
+ "lead": "挪威气象局的气象学家12月22日、23日对romjul（圣诞到新年之间）的天气作了展望：南北都比往年同期暖，Vestlandet雨水不断，想去山里滑雪最好等圣诞头几天过后。",
+ "points": [
+  "气象局国家气象学家Julie Solsvik Vågane对NTB说：低压从西边一个接一个过来，Vestlandet以雨和阵雨为主；Østlandet受影响最小，干燥时段较长。",
+  "北部异常温暖，Tromsø和Finnmark多地romjul里有几天预计在零度以上；南部也偏暖，多数地方难见白色圣诞。",
+  "山区降水可能是雪，但要海拔较高才行；Sunnmøre一带雪线约在600到1,000米。",
+  "气象学家普遍预计临近新年会有所降温，但会冷到什么程度还不确定，以最新预报为准。"
+ ],
+ "body": [
+  "圣诞节过后很多人要走亲访友、回家或者上山滑雪。综合NTB和地方媒体12月22日、23日对挪威气象局（MET）气象学家的采访，今年romjul整体是“温和、多云、多雨”的格局，不会有特别严重的恶劣天气，但也谈不上好天气。",
+  "国家气象学家Julie Solsvik Vågane对NTB介绍，低压系统会从西边排着队过来，Vestlandet以降雨和阵雨为主；Østlandet受这些低压影响最小，虽然也会有些雨和云，但干燥的时段更长。Midt-Norge平安夜天气不错，之后romjul大多阴沉。临近新年气温预计略有下降，很多地方也会变得干一些。",
+  "北部今年特别暖：她说Tromsø和Finnmark不少地方在romjul里有几天预计在零度以上。南部同样比正常偏暖，大部分地区白色圣诞的机会不大。山区的降水可能是雪，但要到相当高的地方才行；不少地方雪还不多，她建议想上山的人等圣诞头几天过去再出发。",
+  "在Sunnmøre，国家气象学家Emili Carin Rønning对当地报纸Sunnmørsposten说，12月25日到27日阴、湿、温和，雨量不会很大，低地整个romjul都在零度以上，雪线约600到1,000米；28日、29日还会有降水，新年前气温有所下降，但预计不会跌破零度。",
+  "Haugalandet一带的地方电台引用气象学家Halldis Berge的预报：圣诞节当天多地持续下雨，26日和之后几天雨和阵雨不断；29日起Sauda可能下雪，沿海到romjul末期夜间气温接近零度，可能雨雪交加。新年夜沿海预计3到4度、Sauda约零下3度，但长期预报不确定性较大。",
+  "出行提醒：开车翻山前请查看Statens vegvesen的路况（vegvesen.no/trafikk或“Vegvesen trafikk”应用），出发前看一下yr.no和varsom.no上的最新预报和预警。以上都是几天前的展望，天气变化以气象局最新发布为准。"
+ ],
+ "sources": [
+  [
+   "Radio Haugaland (NTB): Meteorolog om romjulsværet – Dårlig nytt（12月22日）",
+   "https://radioh.no/meteorolog-om-romjulsvaeret-darlig-nytt/"
+  ],
+  [
+   "Sunnmørsposten: Har ikke kjempevær å presentere for dere（12月22日）",
+   "https://www.smp.no/nyheter/n/j3zx80/har-ikke-kjempevaer-aa-presentere-for-dere"
+  ],
+  [
+   "Radio Haugaland: Våt jul og mild romjul – men så kan været snu（12月23日）",
+   "https://radioh.no/vat-jul-og-mild-romjul-men-sa-kan-vaeret-snu/"
+  ]
+ ]
+},
+{
  "slug": "vipps-outage-christmas-eve-2026-fixed",
  "cat": "shenghuo",
  "date": "2026-12-25",
