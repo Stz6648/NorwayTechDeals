@@ -2,6 +2,92 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "norway-likely-osce-chair-vienna-permanent-council-december-26-2026",
+ "cat": "yaowen",
+ "date": "2026-12-26",
+ "title": "挪威很可能出任欧安组织（OSCE）轮值主席国：Wien周六紧急会议推荐挪威、阿塞拜疆、奥地利和亚美尼亚分别担任未来四年的主席",
+ "lead": "据NTB转发美联社的报道，欧洲安全与合作组织（OSCE）常设理事会周六在Wien召开闭门紧急会议，推荐挪威等四国担任今后四年的轮值主席国。如果到12月31日17点没有成员国书面否决，这一安排就算通过。",
+ "points": [
+  "据外交人士说，常设理事会推荐挪威、阿塞拜疆、奥地利和亚美尼亚担任未来四年的轮值主席国，具体年份顺序以OSCE正式公布为准",
+  "最终由57个成员国的外长决定；只要12月31日挪威时间17点前没有成员国提出书面否决，就视为通过",
+  "挪威此前只在1999年担任过一次主席国，当时的外交大臣是基民党（KrF）的Knut Vollebæk",
+  "报道说，主席人选之争曾让组织面临瘫痪，可能影响将来对乌克兰停火的监督工作"
+ ],
+ "body": [
+  "NTB周六晚上（12月26日）转发美联社消息说，欧洲安全与合作组织（OSCE）常设理事会当天在Wien的Hofburg宫召开了一次闭门紧急会议。据外交人士介绍，会议推荐挪威、阿塞拜疆、奥地利和亚美尼亚担任今后四年的轮值主席国。",
+  "这一推荐还需要57个成员国的外长最终拍板。按程序，如果到12月31日挪威时间17点没有任何成员国提交书面否决，安排就会被视为通过。报道说，这个结果是在现任主席国瑞士主导下经过几个月谈判才达成的。挪威具体在哪一年担任主席，报道未详细说明，以OSCE和挪威外交部正式公布为准。",
+  "OSCE总部设在Wien，成立于冷战时期，被称为世界上最大的地区安全组织，俄罗斯和乌克兰都是成员国。轮值主席国的外交大臣负责为组织把握政治方向；由于大多数决定需要全体一致同意，主席国常常要在各方之间做调解。",
+  "挪威过去只担任过一次OSCE主席国，那是1999年，当时的外交大臣是基督教民主党（KrF）的Knut Vollebæk。",
+  "据报道，此前围绕主席人选的争执一度可能让组织陷入瘫痪，其中包括将来如果俄乌达成停火，OSCE可能承担的监督工作。截至发稿，挪威政府尚未就此发表正式声明。"
+ ],
+ "sources": [
+  [
+   "ABC Nyheter（NTB-AP）：Norge blir trolig formannskapsland i OSSE（2026年12月26日）",
+   "https://www.abcnyheter.no/nyheter/norge-blir-trolig-formannskapsland-i-osse/1774032"
+  ]
+ ]
+},
+{
+ "slug": "second-christmas-day-road-accidents-e16-vaksdal-aseral-skien-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-26",
+ "title": "圣诞节第二天下午多地发生交通事故：E16 Vaksdal三车相撞一度双向封路，Åseral和Skien各有严重事故、伤者送医",
+ "lead": "12月26日周六下午，Vestland、Agder和Telemark先后发生交通事故。E16在Vaksdal封路约一个半小时后重新开放；Åseral一起单车事故三人送医，因天气不好救护直升机无法起飞。",
+ "points": [
+  "E16在Vaksdal的Fossmark附近（Bergen东北）15点左右发生三车相撞，双向交通中断，据报道无人重伤，路段后来已重新开放",
+  "Agder的Åseral 16点30分左右发生单车事故，车上三人被送往医院，警方将事故定为严重，伤情尚不清楚",
+  "据警方说，因为天气差，救护直升机无法出动，只能派地面救护车",
+  "Skien一条限速60的路段发生两车迎面相撞，一人一度被困车内，两人都已送医，事发时道路双向封闭"
+ ],
+ "body": [
+  "据NTB周六下午的报道，圣诞节第二天（12月26日）下午，挪威多地接连发生交通事故，正好赶上不少人走亲访友、准备返程的时段。",
+  "Vestland方面，E16在Vaksdal市Fossmark附近、Bergen东北方向，15点左右发生一起三辆车相撞的事故，双向交通一度完全停顿。据警方说，事故中没有人受重伤，三辆车都需要拖走。16点30分左右警方在现场人工疏导交通，道路交通中心随后通报路段已重新开放。",
+  "Agder方面，警方16点30分接报，Åseral市发生一起单车事故，车上有三人。救护车约15分钟后到达现场，事故被定为严重，三人都被送往医院，伤情尚未公布。据Agder警区值班负责人对Agderposten说，由于天气恶劣，救护直升机无法起飞，只能改派地面救护车。",
+  "Telemark方面，Skien一条限速60公里的道路上发生两车迎面相撞。据警方说，事故涉及两人，其中一人一度被困车内，经救援后两人都在16点前被送往医院。事发时道路双向封闭。",
+  "这几起事故的原因警方尚未说明。接下来几天南部山区还有强吹雪预警，开车出行前建议在vegvesen.no/trafikk查看实时路况，或拨打175，路滑和能见度差时放慢车速、拉开车距。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：E16 i Vaksdal i Vestland åpnet etter trafikkuhell（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/dJm1Wz/e16-i-vaksdal-i-vestland-stengt-etter-trafikkuhell"
+  ],
+  [
+   "Adresseavisen（NTB）：Alvorlig trafikkulykke i Agder – tre personer involvert（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/AR3wAx/alvorlig-trafikkulykke-i-agder-tre-personer-involvert"
+  ],
+  [
+   "Adresseavisen（NTB）：Frontkollisjon i Skien – to sendt til sykehus（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/JnE5dm/frontkollisjon-i-skien-to-sendt-til-sykehus"
+  ]
+ ]
+},
+{
+ "slug": "crea-analysis-russia-energy-crisis-windfall-norway-petroleum-cash-flow-2026",
+ "cat": "jingji",
+ "date": "2026-12-26",
+ "title": "能源危机谁多赚了？CREA分析：俄罗斯今年因能源涨价多收约520亿美元；挪威石油净现金流预计达776.8 mrd. kr",
+ "lead": "据《金融时报》引用的研究机构CREA分析，今年能源价格大涨让俄罗斯额外进账约520亿美元，美国获益更多；能源进口国合计比伊朗战争前的预期多付了约6,800亿美元。挪威作为油气出口国，石油收入也大幅超出原预算。",
+ "points": [
+  "CREA估计俄罗斯今年因能源涨价多收约520亿美元（约517 mrd. kr），其中包括部分经俄罗斯出口的哈萨克斯坦石油",
+  "美国的额外收入约合716 mrd. kr；欧盟、中国和印度是多付账单最多的地区之一",
+  "国际能源署（IEA）称今年是一场历史性的供应危机，最严重时全球石油供应每天减少约1,600万桶",
+  "据修订后的国家预算，挪威2026年石油净现金流预计776.8 mrd. kr，原预算为521.5 mrd. kr"
+ ],
+ "body": [
+  "ABC Nyheter周六（12月26日）报道，研究机构能源与清洁空气研究中心（CREA）做了一项分析，《金融时报》引用了其中的结果：今年能源价格上涨让俄罗斯额外获得约520亿美元的收入，约合517 mrd. kr。这个数字包含一部分经俄罗斯出口的哈萨克斯坦石油。需要注意的是，11月和12月的数据还是预测值，最终数字可能变化。",
+  "按同一分析，美国从能源涨价中获得的额外收入更多，约合716 mrd. kr。另一方面，能源进口国合计比伊朗战争爆发前的预期多付了约6,800亿美元，欧盟、中国和印度都在多付账单最多的地区之列。",
+  "国际能源署（IEA）把今年的情况称为一场历史性的供应危机；据报道，最严重的时候全球石油供应每天减少约1,600万桶。欧洲央行（ECB）在12月17日把利率上调了0.25个百分点。",
+  "挪威作为油气出口国同样收入大增。据SSB数据，挪威11月天然气出口额为111.7 mrd. kr，接近去年同期的三倍，但出口量下降了3.2%。修订后的国家预算预计，2026年国家石油净现金流将达到776.8 mrd. kr，比原预算的521.5 mrd. kr高出不少。",
+  "对在挪威生活的人来说，能源价格高企也体现在电费和油价上。以上数字均来自报道引用的分析和官方预算，最终数据以官方公布为准。本文不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "ABC Nyheter：Ny analyse: Russland har tjent milliarder på energikrisen（2026年12月26日）",
+   "https://www.abcnyheter.no/nyheter/ny-analyse-russland-har-tjent-milliarder-pa-energikrisen/1773731"
+  ]
+ ]
+},
+{
  "slug": "yellow-warning-snofokk-mountain-passes-south-norway-december-28-2026",
  "cat": "jiaotong",
  "date": "2026-12-26",
