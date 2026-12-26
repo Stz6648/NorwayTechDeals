@@ -2,6 +2,101 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "yellow-warning-snofokk-mountain-passes-south-norway-december-28-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-26",
+ "title": "圣诞后翻山回家注意：气象局对南部山区发布黄色“强吹雪”预警，周一凌晨起Strynefjellet、Hardangervidda等山口可能临时封路或改为车队通行",
+ "lead": "Meteorologisk institutt今天发布黄色预警：受强劲西风和局部大雪影响，南部挪威部分山区将出现强吹雪（snøfokk），预警从12月28日周一凌晨1点起生效。打算开车翻山回家的人请提前查路况。",
+ "points": [
+  "黄色预警针对南部挪威部分山区，海拔600–800米以上的山口受影响最大",
+  "预警范围包括Strynefjellet、Jotunheimen、Vikafjellet和Hardangervidda",
+  "道路可能在短时间内宣布封闭或改为车队通行（kolonnekjøring），周一下午起雪线还会下降",
+  "Statens vegvesen提醒部分路段行车条件可能很差，出发前请查看vegvesen.no/trafikk"
+ ],
+ "body": [
+  "据Åndalsnes Avis和Fjuken今天（12月26日）中午的报道，Meteorologisk institutt对南部挪威部分山区发布了黄色预警，原因是强劲的西风加上局部较多降雪，会在山口造成强吹雪（snøfokk）。据报道，预警从12月28日周一凌晨1点起生效，具体起止时间以yr.no和Varsom.no上的官方预警为准。",
+  "受影响最大的是海拔600到800米以上的山口。报道列出的预警范围包括Strynefjellet、Jotunheimen、Vikafjellet和Hardangervidda，这几条都是东西部之间来往的主要翻山路线。",
+  "强吹雪时能见度会急剧下降，路面也容易被雪堆住。报道提醒，相关道路可能在很短时间内宣布封闭，或者改为跟在铲雪车后面的车队通行（kolonnekjøring）。Statens vegvesen表示，局部地区可能出现很困难的驾驶条件。另据预报，周一下午起雪线会逐步下降，低一些的路段也可能出现积雪。",
+  "截至今天上午，Hardangervidda（Rv7）仍然开放，但有路面湿滑的提示；按第三方路况网站fjellovergang.no根据Vegvesen数据所作的估计，今天下午到晚上出现车队通行的概率在两成左右。实际是否封路，以Statens vegvesen实时公布为准。",
+  "很多人会在圣诞假期结束后的周日、周一开车回家。如果计划翻山，建议出发前和途中多次查看vegvesen.no/trafikk或拨打175路况电话，给车加满油、带上保暖衣物和食物，必要时考虑改期或改走低海拔路线。"
+ ],
+ "sources": [
+  [
+   "Åndalsnes Avis：Varsler kraftig snøfokk på fjellovergangene（2026年12月26日）",
+   "https://www.andalsnes-avis.no/nyheter/n/Qrxb2V/varsler-kraftig-snoefokk-paa-fjellovergangene"
+  ],
+  [
+   "Fjuken：Snøfokk i vente på fjellovergangane（2026年12月26日）",
+   "https://www.fjuken.no/nyheiter/n/53ngvb/snoefokk-i-vente-paa-fjellovergangane"
+  ],
+  [
+   "fjellovergang.no：Hardangervidda åpen eller stengt",
+   "https://fjellovergang.no/hardangervidda"
+  ]
+ ]
+},
+{
+ "slug": "listhaug-christmas-interview-ntb-budget-energy-prices-december-26-2026",
+ "cat": "yaowen",
+ "date": "2026-12-26",
+ "title": "进步党主席Listhaug圣诞专访：说党内“当然”为预算谈不拢做过准备；警告电费和电网费如果没人管“可能会非常高”",
+ "lead": "NTB今天下午发布了对进步党（Frp）主席Sylvi Listhaug的圣诞采访。她谈到这次国家预算危机最终没有发生、能源价格问题，以及今年在家过一个传统的挪威圣诞。",
+ "points": [
+  "Listhaug说进步党当然为预算谈判破裂做过准备，但最后这场危机没有出现",
+  "她认为电价和电网费如果不处理，可能会变得非常高",
+  "据报道，在NRK上周公布的最新民调中，进步党支持率为35.1%",
+  "TV 2此前报道Listhaug在预算达成前曾计划与保守党和基督教民主党开会商讨接手执政，她在采访中没有对此置评"
+ ],
+ "body": [
+  "按照NTB圣诞假期的安排，几位反对党党首都会接受专访。今天（12月26日）下午发出的第一篇是进步党（Frp）主席Sylvi Listhaug。据Dagsavisen转载的NTB报道，她今年圣诞和家人在Oslo和Sunnmøre度过，前两年都在外旅行，今年要过一个“传统的挪威圣诞”。",
+  "谈到12月初的国家预算，Listhaug说进步党当然为谈判可能破裂、政府可能出现危机做过准备，不过最后这场危机并没有发生。政府的预算于12月7日周一提出，此后与议会多数达成了协议。",
+  "采访中她把能源价格列为重点议题，认为电价和电网费如果不被认真处理，后果可能非常严重。",
+  "据报道，在NRK上周公布的最新民调中，进步党的支持率为35.1%。民调只反映调查当时的情况，各家机构的结果也会有差别。",
+  "报道还提到，TV 2此前报道称，Listhaug在预算协议达成前曾计划与保守党（Høyre）和基督教民主党（KrF）开会，商讨接手执政的可能。她在这次采访中没有对TV 2的报道发表评论。按NTB的安排，明天（12月27日）将发布对保守党主席Ine Eriksen Søreide的采访，12月28日是中间党主席Trygve Slagsvold Vedum。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen/NTB：Listhaug om budsjettkrisen: – Vi forberedte oss selvsagt（2026年12月26日）",
+   "https://www.dagsavisen.no/nyheter/listhaug-om-budsjettkrisen-vi-forberedte-oss-selvsagt/10700537"
+  ],
+  [
+   "Adresseavisen/NTB：NTBs foreløpige jule- og nyttårsmeny 2026",
+   "https://www.adressa.no/nyheter/innenriks/i/GPad3m/ntbs-foreloepige-jule-og-nyttaarsmeny-2026"
+  ]
+ ]
+},
+{
+ "slug": "exchange-christmas-gifts-norway-rules-angrerett-reklamasjon-romjul",
+ "cat": "shenghuo",
+ "date": "2026-12-26",
+ "title": "圣诞礼物不合适能换吗？在挪威实体店换货不是法定权利，看byttelapp和店家规定；网购有14天退货权（angrerett）",
+ "lead": "圣诞后到新年前（romjul）是换礼物的高峰。很多人以为商店必须给换货，其实在挪威，实体店换货是店家自愿提供的服务；网购和质量问题则有法律保障。下面把几条基本规则整理给大家。",
+ "points": [
+  "在实体店买的东西，法律上没有换货权，能不能换要看收据、byttelapp（换货单）和店家自己的规定",
+  "网上或远程购买的商品，收货后有14天退货权（angrerett），不用说明理由，但定制和拆封的卫生用品等例外",
+  "东西有质量问题可以reklamere（投诉），期限是2年或5年，视商品预期寿命而定",
+  "银行消费专家建议尽早在romjul换，新年打折后可能只能换同价商品或拿tilgodelapp"
+ ],
+ "body": [
+  "据Nordea和DNB的消费者经济学家在往年圣诞前发布的指南，挪威法律并没有规定实体店必须让顾客换货。商店提供的换货权（bytterett）或“åpent kjøp”属于自愿服务，各家条件不同，所以买礼物时最好问清楚，并请店员附上byttelapp，同时保留收据。",
+  "DNB的指南提到，没有收据或byttelapp时，商店没有义务给换。很多商店在romjul期间比较宽松，只要还有货一般愿意换；部分大型连锁店也有自己的规定，例如一个月内可退换。拿到礼物如果附有换货卡，要留意上面写的截止日期。",
+  "需要注意新年打折：圣诞前原价买的东西，节后可能半价出售，这时店家往往只同意换同一款商品，或者按现价给你一张tilgodelapp（购物抵用单），打折商品有时也不在可用范围内。换货的东西一般要求没用过、没有损坏，包装严重破损也可能被拒绝。",
+  "网购规则不同。在挪威以及欧盟/欧洲经济区的网店购买商品，依法有14天的退货权（angrerett），从收到货那天算起，不需要说明理由，但商品要基本保持原样退回。例外包括专门定制的商品（例如刻字）以及因卫生原因已拆封的商品，如化妆品、内衣。从欧洲经济区以外的网店购买，条件由各店自定。",
+  "如果商品本身有质量问题，可以向卖家提出reklamasjon（质量投诉），期限一般是2年，预期寿命较长的商品是5年，卖家可以修理、降价或退款。在Finn.no等平台上从私人手里买的东西没有angrerett，除非事先约定，但卖家隐瞒的缺陷仍可投诉。",
+  "以上为一般规则，具体以各商店条款和Forbrukerrådet（消费者委员会）的说明为准。"
+ ],
+ "sources": [
+  [
+   "Nordea：Bytte julegaver? Her er reglene du bør kjenne（2024年12月19日）",
+   "https://www.nordea.com/no/nyheter/bytte-julegaver-her-er-reglene-du-bor-kjenne"
+  ],
+  [
+   "DNB Nyheter：Bytt julegaver før det er for sent（2023年12月19日）",
+   "https://www.dnb.no/dnbnyheter/no/din-okonomi/bytte-i-romjulen"
+  ]
+ ]
+},
+{
  "slug": "kyiv-missile-attack-after-christmas-ceasefire-ends-december-26-2026",
  "cat": "yaowen",
  "date": "2026-12-26",
