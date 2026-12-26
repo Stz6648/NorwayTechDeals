@@ -2,6 +2,248 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "kyiv-missile-attack-after-christmas-ceasefire-ends-december-26-2026",
+ "cat": "yaowen",
+ "date": "2026-12-26",
+ "title": "最新进展：俄乌圣诞停火一结束，Kyiv就遭导弹袭击；市长呼吁躲进防空洞，部分城区停水停电",
+ "lead": "持续48小时的俄乌圣诞停火在挪威时间12月25日晚上结束，据NTB等媒体报道，仅一个多小时后Kyiv就遭到俄罗斯导弹袭击。基础设施受损，部分城区停水停电，暂无确认的人员伤亡。",
+ "points": [
+  "停火结束一个多小时后Kyiv遭导弹袭击，市长Klitsjko在Telegram上呼吁市民待在防空洞里",
+  "一处基础设施被击中，Dnipro河东岸和西岸部分城区停水，也有停电报告",
+  "Desnianskyi区一栋五层住宅楼受损，截至报道时没有确认的死伤",
+  "新年和1月东正教圣诞节前后还计划各有一次48小时停火；据Reuters，莫斯科已拒绝Zelensky延长停火到1月8日的提议"
+ ],
+ "body": [
+  "本站12月24日报道过，美国斡旋的俄乌圣诞停火为期48小时，持续到挪威时间12月25日（周五）22点左右。据NTB今天凌晨的新闻汇总和inyheter.no报道，停火到期仅一个多小时，乌克兰首都Kyiv就遭到俄罗斯弹道导弹袭击。",
+  "Kyiv市长Vitalij Klitsjko在Telegram上提醒市民留在防空洞里，并说有一处基础设施被击中。报道说，Dnipro河以东的城区和河西部分地区供水中断，正在抢修，另有地方停电。据NTB报道，最近几天Kyiv已有数千户人家没有暖气，而当地气温在零度上下。",
+  "当晚稍后，Desnianskyi区一栋五层住宅楼也受损。截至报道时，没有确认的死亡或受伤人数。据乌克兰通讯社UNN的说法，俄方同时还用无人机攻击了Zaporizhzhia，并向Sumy地区投下制导航空炸弹。",
+  "双方都指责对方违反了停火。另据报道，美国军方说，停火期间双方都没有发动大规模远程攻击，但前线的战斗并没有停。",
+  "接下来，按目前的安排，新年前后和1月东正教圣诞节前后还各有一次48小时停火。乌克兰总统Zelensky希望停火一直延续到1月8日，但据Reuters报道，莫斯科已经拒绝延长。后续停火能否落实，以各方正式公布为准。"
+ ],
+ "sources": [
+  [
+   "inyheter.no：Julefreden fikk en brå slutt（2026年12月26日）",
+   "https://inyheter.no/26/12/2026/julefreden-fikk-en-bra-slutt/"
+  ],
+  [
+   "Adresseavisen/NTB：Nattens viktigste nyheter（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/ezPL7l/nattens-viktigste-nyheter"
+  ]
+ ]
+},
+{
+ "slug": "elnesvagen-hustadvika-fatal-house-fire-christmas-night-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-26",
+ "title": "圣诞节晚上Hustadvika民宅火灾致一人死亡：Elnesvågen一栋多户住宅起火，起火单元和楼上一户已不能住人",
+ "lead": "据NTB报道，12月25日晚上，Møre og Romsdal的Hustadvika市Elnesvågen一栋多户住宅发生火灾，警方凌晨确认有一人死亡，家属已获通知。",
+ "points": [
+  "警方在12月25日22点35分接到火警，大约半小时后火被扑灭",
+  "警方凌晨3点多确认一人死亡，家属已获通知",
+  "起火的单元和楼上一户已经不能住人，其他住户预计很快可以回家",
+  "起火原因警方尚未公布"
+ ],
+ "body": [
+  "据NTB报道，Møre og Romsdal警区在圣诞节当天（12月25日）晚上22点35分接到报警：Hustadvika市Elnesvågen的一栋多户住宅（flermannsbolig）起火。",
+  "火势在大约半小时后被扑灭，随后消防进行了排烟通风。据inyheter.no汇总的警情，当时有几名住户被疏散。",
+  "警方行动负责人Tove Susann Brunvold Holst-Dyrnes在26日凌晨3点左右对媒体说，火灾中有一人死亡，死者家属已经得到通知。警方没有公布死者的身份。",
+  "警方说，起火的那户和正上方的一户目前都不能住人，楼里其他单元预计很快就能恢复居住。截至报道时，警方没有公布起火原因。",
+  "冬季和节日期间是住宅火灾的高发期。消防部门通常提醒居民检查烟雾报警器是否有电、点蜡烛时不要离开房间。如发现火情，请立即拨打110。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：En person bekreftet omkommet i boligbrann i Møre og Romsdal（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/KLpmnG/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal"
+  ],
+  [
+   "inyheter.no：Knivstikking, biljakt og vold mot politiet（2026年12月26日）",
+   "https://inyheter.no/26/12/2026/knivstikking-biljakt-og-vold-mot-politiet/"
+  ]
+ ]
+},
+{
+ "slug": "nannestad-maura-petrol-station-stabbing-december-26-2026",
+ "cat": "yaowen",
+ "date": "2026-12-26",
+ "title": "Nannestad加油站清晨发生持刀伤人：一人身中数刀被送往Ullevål，警方说伤势看起来严重，一人逃离现场",
+ "lead": "据NTB报道，12月26日清晨，Akershus的Nannestad市Maura一处加油站内发生持刀伤人事件。伤者被救护车送往Oslo的Ullevål医院，警方说有一人从现场跑掉。",
+ "points": [
+  "Øst警区在12月26日5点20分左右接到报警",
+  "伤者在加油站里被刺数刀，其中包括手臂，被救护车送往Ullevål医院",
+  "警方行动负责人Arve Hermansen说，伤者看起来伤得很重",
+  "据警方说有一人逃离现场；截至报道时没有逮捕的消息"
+ ],
+ "body": [
+  "据NTB报道，Øst警区在圣诞节第二天（12月26日）清晨5点20分左右接到报警：Nannestad市Maura的一处加油站内有人被刀刺伤。",
+  "警方行动负责人Arve Hermansen对媒体说，伤者在加油站内被刺了好几刀，其中包括一只手臂。伤者被救护车送往Oslo的Ullevål医院，车程约25分钟。Hermansen在6点前不久说，伤者看起来受了重伤。",
+  "据警方说，有一人从现场跑掉。截至本站发稿时所读到的报道，没有提到有人被捕，警方也没有公布事件起因和当事人身份。",
+  "警方仍在调查。后续进展以Øst警区公布的信息为准。如有线索，可拨打警方电话02800。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Person til Ullevål etter knivstikking i Nannestad（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/yz7d5a/person-til-ullevaal-etter-knivstikking-i-nannestad"
+  ],
+  [
+   "inyheter.no：Knivstikking, biljakt og vold mot politiet（2026年12月26日）",
+   "https://inyheter.no/26/12/2026/knivstikking-biljakt-og-vold-mot-politiet/"
+  ]
+ ]
+},
+{
+ "slug": "grefsenveien-reopened-midnight-tram-cables-burned-december-26-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-26",
+ "title": "最新进展：Oslo Grefsenveien午夜已恢复通车；消防说井下电缆几乎全部烧毁，原因可能是电车设施技术故障",
+ "lead": "圣诞节晚上因井盖冒白烟而封闭的Oslo Grefsenveien，据NTB报道已在午夜重新开放，Grefsen到Kjelsås之间的车辆恢复正常通行。",
+ "points": [
+  "Grefsenveien在12月26日零点恢复Grefsen到Kjelsås之间的正常通行",
+  "初步看原因可能是电车基础设施的技术故障",
+  "消防说井下的电缆几乎全部烧毁，但没有人员受伤的危险",
+  "电车线路的恢复情况请以Ruter和Sporveien的实时信息为准"
+ ],
+ "body": [
+  "本站昨天报道过，12月25日晚上7点左右，Oslo Grefsenveien上电车轨道里的一个井盖冒出白烟，这一段道路双向封闭，途经的电车也停开，Sporveien安排了替代交通。",
+  "据NTB今天凌晨的新闻汇总，Grefsenveien已在午夜12点重新开放，Grefsen和Kjelsås之间的道路交通恢复正常。",
+  "关于原因，报道说很可能是电车基础设施出了技术故障。消防部门表示，井下的电缆几乎全部烧毁，但整个过程中没有人员受伤的危险。",
+  "报道没有说明电车何时完全恢复正常运行。今天要在Grefsen、Storo、Kjelsås一带坐电车的读者，出发前请在Ruter应用或ruter.no查看实时信息，以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Nattens viktigste nyheter（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/ezPL7l/nattens-viktigste-nyheter"
+  ]
+ ]
+},
+{
+ "slug": "senja-mefjordvatnan-car-off-road-air-ambulance-drink-driving-suspected-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-26",
+ "title": "Senja凌晨有车冲出路面：司机受伤被直升机送往Tromsø的医院，警方怀疑酒驾",
+ "lead": "据NTB报道，12月26日凌晨，Troms的Senja岛Mefjordvatnan附近一辆车冲出路面。司机受伤，被救援直升机送往Tromsø的北挪威大学医院（UNN），警方已立案调查，怀疑涉嫌酒后驾车。",
+ "points": [
+  "Troms警区在26日凌晨2点45分左右接到报警，事故只涉及一辆车、一个人",
+  "司机受伤，由空中救护送往Tromsø的Universitetssykehuset Nord-Norge",
+  "警方已开始调查，怀疑是酒驾（promillekjøring）",
+  "节日期间警方通常加强路检，开车前不要喝酒"
+ ],
+ "body": [
+  "据NTB报道，Troms警区在圣诞节第二天（12月26日）凌晨2点45分左右接到报告：Senja岛上Mefjordvatnan附近有一辆车冲出了路面。",
+  "警方行动负责人Robin Åsheim Lindberg在凌晨3点15分左右对媒体说，事故只涉及一辆车，车上只有司机一人。司机受了伤，被空中救护送往Tromsø的北挪威大学医院（Universitetssykehuset Nord-Norge）。报道没有说明伤势轻重。",
+  "警方已经立案调查，怀疑司机涉嫌酒后驾车。调查结果以警方后续公布为准。",
+  "挪威的酒驾标准很严：血液酒精含量超过0.2‰即属违法。圣诞和新年期间聚会多，打算开车的读者请滴酒不沾，或者提前安排出租车和公共交通。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Luftambulanse på vei etter utforkjøring på Senja（2026年12月26日）",
+   "https://www.adressa.no/nyheter/innenriks/i/8PB8JQ/luftambulanse-paa-vei-etter-utforkjoering-paa-senja"
+  ]
+ ]
+},
+{
+ "slug": "bsu-deposit-deadline-2026-27500-tax-deduction-banks",
+ "cat": "jingji",
+ "date": "2026-12-26",
+ "title": "年底前存BSU：今年最多存27,500 kr、可抵税2,750 kr；各银行截止时间不同，SpareBank 1说12月30日",
+ "lead": "想用BSU（青年购房储蓄）在2026年报税时抵税，钱必须在今年内到账。几家银行提醒，假期加上转账需要时间，最好不要拖到最后一天。",
+ "points": [
+  "2026年BSU每年最多存27,500 kr，可获10%抵税，存满即少交2,750 kr税",
+  "BSU账户总额上限300,000 kr；按银行说明，BSU面向34岁以下的人",
+  "SpareBank 1说今年最后存款期限是12月30日；DNB说要在12月31日14点30分前转账",
+  "从别的银行转入一般需要一个工作日，具体以开户银行为准"
+ ],
+ "body": [
+  "BSU（Boligsparing for ungdom）是挪威专门给年轻人存首付的储蓄账户，利率通常比普通储蓄高，还能抵税。对刚工作、打算在挪威买第一套房的年轻华人来说，年底是这个账户最重要的时间点：只有在当年内存进去的钱，才算这一年的抵税额度。",
+  "按SpareBank 1和DNB公布的数字，2026年每人每年最多可以往BSU存27,500 kr，抵税比例是10%。SpareBank 1举例说，存满27,500 kr，明年报税时就能少交2,750 kr税。要拿到全额抵税，当年收入需要超过111,000 kr。账户总额最多300,000 kr。",
+  "截止时间各家银行说法不一样。SpareBank 1在12月2日发布的提醒中说，今年往BSU存钱的最后期限是12月30日，钱要在新年前到账，从其他银行转账一般需要一个工作日。DNB则说，在DNB转入BSU要在12月31日（除夕）14点30分之前完成。请以自己开户银行公布的时间为准。",
+  "年龄方面，银行介绍BSU面向34岁以下的人。具体哪一年起不能再存、到期后账户怎么处理，规则以Skatteetaten和银行说明为准。",
+  "DNB的年底提醒还列了个人养老储蓄（IPS）、预支遗产（forskuddsarv）和基金、股票交易等事项，相关额度和抵税规则可在Skatteetaten官网核对。",
+  "本文只介绍规则和时间点，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "SpareBank 1：Fyll opp BSU før nyttår",
+   "https://www.sparebank1.no/nb/bank/privat/sparing/spare-pa-konto/bsu/fyll-opp-bsu-for-nyttar.html"
+  ],
+  [
+   "DNB：Husk dette i god tid før nyttår",
+   "https://www.dnb.no/dnbnyheter/no/din-okonomi/husk-dette-i-god-tid-for-nyttar"
+  ]
+ ]
+},
+{
+ "slug": "immigration-rules-getting-married-in-norway-udi",
+ "cat": "yimin",
+ "date": "2026-12-26",
+ "title": "移民规则｜外国人在挪威结婚要什么条件？不需要居留许可，但必须合法停留并办“婚姻资格证明”，婚后居留还要另外申请",
+ "lead": "不少在挪威的华人会和伴侣在挪威登记结婚。UDI官网说明，外国人在挪威结婚不需要居留许可或挪威国籍，但必须是合法停留，而且结婚本身不会自动带来居留许可。",
+ "points": [
+  "在挪威结婚不需要居留许可，但停留必须合法：居留许可、访问签证或有效的免签停留都可以",
+  "先向Skatteetaten申请prøvingsattest（婚姻资格证明），有效期4个月，要留出等待时间",
+  "“未婚夫妻居留”最长6个月，不能延期，这段时间不算永居和入籍年限",
+  "婚后要通过家庭团聚申请居留，原则上不能在挪威境内递交"
+ ],
+ "body": [
+  "【能不能在挪威结婚】按UDI的说明，外国人在挪威结婚，不需要有挪威居留许可，也不需要是挪威公民，但在挪威的停留必须合法。合法停留包括：持有居留许可、EU/EØS居留、访问签证，或者在免签期限内停留。",
+  "【婚姻资格证明】结婚前要拿到prøvingsattest，也就是证明双方符合结婚条件的文件，结婚时交给主持婚礼的人。这份证明向Skatteetaten申请，所需材料以Skatteetaten的清单为准；证明有效期4个月。UDI提醒，办理需要等待，最好早点申请。",
+  "【怎么证明合法停留】主持人或Skatteetaten可能要求出示证明：有居留许可的出示居留卡；持访问签证的出示贴有签证的护照；免签国家的人出示护照，并证明是最近90天内入境。还没拿到居留卡但合法停留的人（例如申请庇护者），可以通过UDI的确认表格申请一封合法停留证明信。",
+  "【未婚夫妻居留（结婚居留）】在国外的伴侣可以申请来挪威结婚的居留许可，最长6个月，但这不是在挪威结婚的必要条件。持这种许可可以工作、可以出入境，但不能参加免费挪威语和社会知识课程；婚礼推迟也不能延期或续签；这段时间不计入永居和入籍年限。结婚后，至少要在这份许可到期前一个月，和配偶一起递交家庭团聚申请。UDI也说明，这种许可不是用来“考虑要不要结婚”或者多了解对方的。",
+  "【婚后居留】和住在挪威的人或挪威公民结婚，并不会自动获得居留许可，必须另外申请家庭团聚，满足收入等条件（本站12月9日的移民规则文章介绍过配偶团聚的收入要求）。获批后可以工作、可以参加免费挪威语和社会知识课程，时间计入永居和入籍；夫妻必须在挪威共同生活，许可到期前要续签。",
+  "【在哪里递交】原则上不能在挪威境内递交居留申请，即使在挪威结了婚或配偶是挪威人也一样，要从自己是公民的国家，或过去6个月持有居留许可的国家递交。有些情况可以在挪威申请，要先在UDI家庭团聚页面核对；不符合条件却在挪威递交的，申请会被驳回，申请费不退。",
+  "【在国外结婚】如果在中国或其他国家结婚，要先了解当地要求，并确认挪威文件是否需要翻译或加盖海牙认证（apostille）。在国外已经结婚的，由Skatteetaten审核是否在挪威承认这段婚姻；UDI说，来自某些国家的婚姻，Skatteetaten要等UDI批准家庭团聚后才会登记。",
+  "具体条件、材料和最新规定，以UDI官网为准。"
+ ],
+ "sources": [
+  [
+   "UDI：Getting married in Norway",
+   "https://www.udi.no/en/word-definitions/getting-married-in-norway/"
+  ]
+ ]
+},
+{
+ "slug": "guxue-hanfeizi",
+ "book": "韩非子",
+ "fanti": {
+  "name": "韓非子",
+  "hook": "秦王讀了他的書，說見他一面死而無憾",
+  "quotes": [
+   "千丈之堤，以螻蟻之穴潰；百尺之室，以突隙之煙焚。",
+   "法不阿貴，繩不撓曲。",
+   "世異則事異，事異則備變。",
+   "以子之矛，陷子之楯，何如？"
+  ]
+ },
+ "cat": "guxue",
+ "date": "2026-12-26",
+ "title": "古书一页｜《韩非子》：秦王读了他的书，说见他一面死而无憾",
+ "lead": "《韩非子》是战国末年法家思想的集大成之作，“守株待兔”“自相矛盾”“滥竽充数”“讳疾忌医”这些成语都出自这里。据《史记》记载，秦王嬴政读了其中的文章，感叹能和作者交往就死而无憾。一句话概括：国家要靠明确的法令、驾驭臣下的手段和君主的权势来治理，不能只靠道德感化。",
+ "points": [
+  "作者韩非（约前280年—前233年），战国末期韩国的公子，和李斯一起师从荀子；后来出使秦国，在秦国被害。书中部分篇目是否出自韩非本人，学界有不同看法",
+  "现存55篇，通行本分为20卷",
+  "主要内容：把“法”（公开的法令）、“术”（君主用人和考核的方法）、“势”（君主的权位）结合起来；书中用大量寓言故事讲道理",
+  "最有名的一句：以子之矛，陷子之楯，何如？（“自相矛盾”的出处）"
+ ],
+ "body": [
+  "【浓缩成五句话】一、时代变了，办法也要变：用古代圣王的老办法治理今天的国家，就像守着树桩等兔子。二、治国靠法：法令要写清楚、公布出来，对谁都一样，赏罚分明，不看身份高低。三、君主要会用人：按职位考核实际成绩，说到做不到就要追责，不能光听好话。四、权位是根本：君主手里的权力不能旁落，否则再好的法令也推行不下去。五、防微杜渐：大祸往往从小处开始，问题刚露头时就要处理。",
+  "【名句】千丈之堤，以蝼蚁之穴溃；百尺之室，以突隙之烟焚。——千丈长的大堤，会因为蚂蚁打的小洞而崩塌；百尺高的房屋，会因为烟囱缝隙里窜出的火星而烧毁。（出自《喻老》，“千里之堤，溃于蚁穴”就由此而来）",
+  "【名句】法不阿贵，绳不挠曲。——法律不偏袒有地位的人，就像木匠的墨线不会为了弯木头而跟着弯。（出自《有度》）",
+  "【名句】世异则事异，事异则备变。——时代不同了，面对的事情就不同；事情不同了，应对的办法也要跟着变。（出自《五蠹》）",
+  "【名句】以子之矛，陷子之楯，何如？——用你的矛去刺你的盾，会怎么样呢？一个楚国人夸自己的盾什么都刺不穿，又夸自己的矛什么都能刺穿，旁人这样一问，他答不上来。（出自《难一》，楯同“盾”）",
+  "【书里的小故事】名医扁鹊去见蔡桓公，说他皮肤上有小病，不治会加重。桓公说自己没病，还觉得医生想借治“没病的人”邀功。十天后扁鹊说病到了肌肉里，又过十天说到了肠胃，桓公都不理。再过十天，扁鹊远远望见桓公转身就走，说病已经进了骨髓，没法治了。没过几天，桓公果然病重身亡。这就是“讳疾忌医”的来历（见《喻老》），韩非用它说明：问题要在小的时候解决。",
+  "【适合谁读、怎么读】适合对管理、制度和中国历史感兴趣的读者。全书篇幅较长，不必从头读起，可以先读寓言集中的《说林》《内储说》《外储说》，故事短小，很多成语都在里面；再读《五蠹》《显学》《孤愤》，了解韩非的核心主张。读的时候也要注意，韩非的思想强调君主集权和严刑峻法，历来争议很大，可以带着批判的眼光读。"
+ ],
+ "sources": [
+  [
+   "维基百科：韩非子",
+   "https://zh.wikipedia.org/wiki/%E9%9F%A9%E9%9D%9E%E5%AD%90"
+  ],
+  [
+   "中国哲学书电子化计划：《韩非子》原文",
+   "https://ctext.org/hanfeizi/zhs"
+  ]
+ ]
+},
+{
  "slug": "grefsenveien-manhole-smoke-tram-closed-christmas-day-2026",
  "cat": "jiaotong",
  "date": "2026-12-25",
