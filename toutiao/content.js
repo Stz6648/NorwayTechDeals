@@ -2,6 +2,127 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "e6-saltfjellet-closed-snow-drift-warning-monday-december-28-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-27",
+ "title": "最新进展：E6 Saltfjellet周日下午因恶劣天气封路，挪威南北公路“一分为二”；周一南部山区强吹雪黄色预警生效",
+ "lead": "Nordland的E6 Saltfjellet路段周日下午因天气恶劣关闭，Lødingen–Bognes等渡轮班次也取消。本站12月26日报道过南部山区周一的强吹雪预警，这里补充今晚北部的封路情况。",
+ "points": [
+  "E6 Saltfjellet周日下午关闭，Statens vegvesen说周日晚上会再更新，但未来一天天气仍差",
+  "据NTB援引NRK，多班渡轮因天气取消，包括Lødingen–Bognes",
+  "南部山区黄色强吹雪预警：周一（28日）01:00起至当晚24:00",
+  "Strynefjellet、Jotunheimen、Vikafjellet、Hardangervidda、Haukelifjell等山口可能临时封路或改车队通行"
+ ],
+ "body": [
+  "新在哪里：12月26日本站写过气象局对南部山区周一的黄色强吹雪预警。周日下午，北部Nordland的E6 Saltfjellet路段也因天气恶劣关闭。E6是贯穿挪威南北的主干道，Saltfjellet一关，开车往返北挪威和南部的车辆就过不去，NTB形容这是“把挪威分成两半”。",
+  "据NTB周日晚上的报道，Statens vegvesen表示会在周日晚上发布新的路况更新，但未来24小时天气预计仍然很差。路段什么时候重新开放，目前尚未确认，以Statens vegvesen公布为准。",
+  "天气也影响了渡轮。NTB援引NRK说，多班渡轮被取消，其中包括Lødingen–Bognes航线。这条航线是E10和E6之间的重要连接，计划周一从Lofoten、Vesterålen一带南下的人，出发前最好先查渡轮公司和交通部门的最新信息。",
+  "南部方面，气象局的黄色强吹雪预警从周一（12月28日）01:00开始，到当天午夜结束。预计海拔600到800米以上的山口会有强西风和局部大雪，能见度可能很低。周一下午起雪线还会下降。",
+  "预警范围包括Strynefjellet、Jotunheimen、Vikafjellet和Hardangervidda等地，从Haugalandet往东走的人也要注意Haukelifjell。这些路段可能在短时间内封闭或改为车队通行（kolonnekjøring）。",
+  "圣诞后开车翻山回家的读者：出发前查vegvesen.no/trafikk或拨打175，换好冬季轮胎，多留时间，车上备好保暖衣物、水和食物。具体封路和开放时间一律以Statens vegvesen为准。"
+ ],
+ "sources": [
+  [
+   "Brønnøysunds Avis/NTB：E6 stengt over Saltfjellet – uvær deler landet i to（12月27日）",
+   "https://www.banett.no/nyheter/n/z0rKOO/e6-stengt-over-saltfjellet-uvaer-deler-landet-i-to"
+  ],
+  [
+   "Åndalsnes Avis：Varsler kraftig snøfokk på fjellovergangene（12月26日）",
+   "https://www.andalsnes-avis.no/nyheter/n/Qrxb2V/varsler-kraftig-snoefokk-paa-fjellovergangene"
+  ],
+  [
+   "Radio Haugaland：Gult farevarsel for kraftig snøfokk i romjulen（12月26日）",
+   "https://radioh.no/gult-farevarsel-for-kraftig-snofokk-i-romjulen/"
+  ]
+ ]
+},
+{
+ "slug": "ferry-evacuated-sorrollnes-ibestad-battery-smoke-torghatten-december-27-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-27",
+ "title": "Troms一艘混合动力渡轮电池冒烟、乘客全部疏散：Sørrollnes–Stangnes航线周日晚上剩余班次取消",
+ "lead": "周日下午，停在Ibestad市Rolla岛Sørrollnes渡轮码头的一艘柴电混合动力渡轮冒出浓烟，乘客被疏散，附近居民收到紧急警报。没有人受伤。",
+ "points": [
+  "警方16:17首次通报，约15分钟后说乘客已疏散",
+  "Torghatten说原因是一个电池单元故障，没有发现危险气体",
+  "警方曾提醒Sørrollnes居民关窗、留在室内",
+  "Sørrollnes–Stangnes（Harstad）航线当晚剩余班次取消，渡轮要等海事局检查"
+ ],
+ "body": [
+  "据NTB报道，Troms警区周日16:17通报，Ibestad市Rolla岛上Sørrollnes渡轮码头的一艘渡轮冒烟。这是一艘柴油加电池的混合动力船，船东是Torghatten。",
+  "大约15分钟后，警方说乘客已经全部撤离。附近居民收到了紧急警报（nødvarsel）。警方行动负责人Karl Erik Thomassen在警方日志里说，风把烟吹向岸边，烟可能有毒，请Sørrollnes一带居民关好窗户、待在室内。",
+  "消防员在17点前不久进入船上的电池舱。Torghatten传播总监Magne Gisvold对TV 2说，冒烟是一个电池单元出故障造成的，并形容这次是“相对平静、按常规处理”的事件。他说消防员上船检查后没有发现危险气体。",
+  "目前没有人员受伤的报告。船员已回到船上监控，渡轮要等海事局Sjøfartsdirektoratet检查后才能重新运营。",
+  "Torghatten取消了这条航线周日晚上剩下的所有班次。Sørrollnes–Stangnes横渡Vågsfjorden，单程约40分钟，是Rolla岛居民去Harstad的主要交通。周一是否恢复，尚未确认，请留意Torghatten的官方通知。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Ferje evakuert i Troms – befolkningen advart mot røyk（12月27日）",
+   "https://www.adressa.no/nyheter/innenriks/i/z0r2dq/ferje-evakueres-paa-gurnn-av-roeykutvikling-i-troms"
+  ]
+ ]
+},
+{
+ "slug": "slippery-roads-sunday-accidents-sogndal-drobak-e6-ullensaker-december-27-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-27",
+ "title": "周日路面湿滑多地出事故：Sogndal一辆车冲进峡湾、一人伤势危重；Drøbak自行车滑倒一人重伤；E6 Ullensaker四车追尾",
+ "lead": "圣诞后第一个周日，Vestland、Akershus等地发生多起交通事故。据警方和NTB报道，其中两起和路面湿滑有关。",
+ "points": [
+  "Sogndal：一辆车冲进Norafjorden，车沉到水下10–12米，两人被救上岸送医，一人伤势危重",
+  "Drøbak：几名一起骑车的人在湿滑路面上摔倒，一人疑似重伤送往Ullevål",
+  "E6 Ullensaker Mogreina四车相撞，无人受伤，但从Dal方向排起长队",
+  "气温在零度上下，桥面、阴面路段和自行车道容易结冰"
+ ],
+ "body": [
+  "Sogndal：据NTB报道，警方周日10:43接到报警，一辆车在Sogndal冲进Norafjorden。警方行动负责人Steinar Hausvik对Bergens Tidende（BT）说，车子事故后沉在水下约10到12米。车上两人在几分钟内上了岸，其中一人是抓住报警者扔来的绳子游上来的。据现场医护人员说，其中一人伤势危重但意识清醒，被直升机送医；另一人由救护车送往医院。当地居民对BT说路面可能很滑，事故原因以警方调查为准。",
+  "Drøbak：周日上午Drøbak也有一起骑车事故。警方最初通报是自行车与汽车相撞，后来更正说没有汽车参与，是一起骑车的人在湿滑路面上滑倒。据警方说共有三人涉及，两人在现场接受了简单处理，一人疑似重伤，被送往Ullevål医院。",
+  "E6 Ullensaker：周日下午，E6在Ullensaker市Mogreina附近发生四车追尾。警方行动负责人Ronny Mangseth说没有人受伤，但从Dal方向排起了长队，警方一度把车流引到Dalskrysset和Mogreina绕行。",
+  "另外，据NTB报道，周日凌晨Nordland的Gildeskål也有一辆车冲出路面，司机被救援直升机送医检查。",
+  "这几天Østlandet转冷，气温在零度上下，雨后路面、桥面和阴面路段很容易结一层薄冰。开车请降低车速、拉开车距；骑车的人要特别小心，可以考虑换防滑胎或暂时改乘公共交通。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Bil kjørte i vannet ved Sogndal（12月27日）",
+   "https://www.adressa.no/nyheter/innenriks/i/KLp445/bil-kjoerte-i-vannet-ved-sogndal-tilstanden-skal-vaere-kritisk-for-ung-mann"
+  ],
+  [
+   "Adresseavisen/NTB：Sykkelulykke i Drøbak（12月27日）",
+   "https://www.adressa.no/nyheter/innenriks/i/JnE85R/sykkelulykke-i-droebak"
+  ],
+  [
+   "Adresseavisen/NTB：Kø på E6 i Ullensaker etter kjedekollisjon（12月27日）",
+   "https://www.adressa.no/nyheter/innenriks/i/4Ezw2o/koe-paa-e6-i-ullensaker-etter-kjedekollisjon"
+  ]
+ ]
+},
+{
+ "slug": "trondheim-tiller-care-home-evacuated-ashtray-waste-bin-fire-december-27-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-27",
+ "title": "Trondheim Tiller一家养老院因浓烟疏散：警方说起因是烟灰缸里的东西倒进垃圾桶、引燃了塑料",
+ "lead": "周日下午，Trondheim Tiller一家养老院二楼厨房冒出大量浓烟，6名住户和2名员工被疏散。警方说消防员已找到原因。",
+ "points": [
+  "警方周日16:09接到报警，烟从二楼厨房冒出",
+  "6名住户、2名员工被疏散，据NTB报道8人接受了医护人员检查",
+  "Trøndelag警区说，原因是烟灰缸被倒进垃圾桶，引燃了塑料",
+  "烟头、炭灰等要确认完全熄灭后再扔，节日期间尤其要小心明火"
+ ],
+ "body": [
+  "据NTB报道，Trøndelag警区周日16:09接到报警，Trondheim Tiller的一家养老院冒出浓烟，烟来自二楼厨房。",
+  "警方行动负责人Øystein Sagen对NTB说，楼里不应该再有人，现场烟很大。共有6名住户和2名员工被疏散。据NTB报道，这8人都接受了医护人员的检查，尚未有关于伤情的进一步消息。",
+  "警方行动负责人Kirsten Haugen Bergstrøm随后在警方日志中说，消防员已经找到原因：有人把烟灰缸倒进了垃圾桶，里面的东西引燃了塑料。",
+  "这类火灾在日常生活中并不少见。烟头、蜡烛残渣、壁炉和烧烤炭的灰，看起来已经灭了，内部可能还有余温。比较稳妥的做法是先用水浇透，或放进不可燃的金属容器里，过一段时间再倒进垃圾桶。",
+  "圣诞到新年期间家里点蜡烛、放烟花的情况多，各地消防部门也一再提醒注意明火。家里的烟雾报警器（røykvarsler）可以趁这几天按一下测试按钮，确认能正常工作。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Sykehjem evakuert i Trondheim – mye røyk på stedet（12月27日）",
+   "https://www.adressa.no/nyheter/innenriks/i/j3z28b/sykehjem-evakuert-i-trondheim-mye-roeyk-paa-stedet"
+  ]
+ ]
+},
+{
  "slug": "dnb-finans-data-breach-loan-leasing-customers-december-27-2026",
  "cat": "qian",
  "date": "2026-12-27",
