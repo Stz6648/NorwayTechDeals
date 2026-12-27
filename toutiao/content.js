@@ -2,6 +2,91 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "dnb-finans-data-breach-loan-leasing-customers-december-27-2026",
+ "cat": "qian",
+ "date": "2026-12-27",
+ "title": "DNB Finans发现数据泄露：部分贷款和汽车租赁客户的姓名、个人号码可能外泄；银行账户、BankID和密码不受影响",
+ "lead": "DNB Finans周日通过新闻稿说，公司发现一起数据入侵，部分北欧客户的个人信息可能被获取。涉及的是在DNB Finans办贷款或汽车租赁（leasing）的客户。",
+ "points": [
+  "可能涉及的信息：姓名、个人号码（fødselsnummer）、联系方式和融资合同信息",
+  "DNB说银行账户、BankID、密码和DNB Bank ASA的其他产品不受影响",
+  "受影响客户会被直接通知，公司说客户“不需要做任何事”",
+  "已于12月25日通知数据监管局Datatilsynet，受影响人数尚未公布"
+ ],
+ "body": [
+  "据NTB周日下午转发的DNB新闻稿，DNB旗下的DNB Finans发现了一起数据入侵事件，部分北欧客户的个人数据可能已经泄露。",
+  "这次涉及的是通过DNB Finans办理贷款或汽车租赁的客户。可能被获取的信息包括姓名、个人号码（fødselsnummer）、联系方式，以及融资合同的相关内容。",
+  "DNB强调，这次事件不影响银行账户、BankID、密码，也不影响DNB Bank ASA的其他产品。只在DNB有普通账户、没有在DNB Finans办贷款或租车的客户，按公司说法不在受影响范围内。",
+  "DNB Finans首席执行官Stefan Davidsson说，公司非常严肃地对待这件事，已经采取了安全措施，并在查明影响范围。公司已于12月25日通知数据监管局Datatilsynet，并表示会向警方报案。",
+  "受影响的客户会由公司直接联系。新闻稿的原话是客户“trenger ikke å foreta seg noe”（不需要采取行动）。目前没有公布具体涉及多少客户、分别在哪些国家。",
+  "提醒读者：如果近期收到自称DNB的电话、短信或邮件，要求提供密码、BankID代码或点击链接，可以先挂断，再通过DNB官网或网银里的联系方式核实。具体情况以DNB的官方通知为准。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen/NTB：Datainnbrudd hos DNB – tar hendelsen svært alvorlig（12月27日）",
+   "https://dagsavisen.no/nyheter/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig/10700919"
+  ],
+  [
+   "Adresseavisen/NTB：Datainnbrudd hos DNB（12月27日）",
+   "https://www.adressa.no/nyheter/innenriks/i/GPQRE4/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig"
+  ]
+ ]
+},
+{
+ "slug": "fireworks-sales-start-december-27-storage-10-kg-age-limits-dsb-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-27",
+ "title": "最新进展：烟花今天起开售到31日；DSB提醒romjul期间家里最多存10公斤，大部分烟花要满18岁才能买",
+ "lead": "按应急管理局DSB的规定，烟花只在12月27日到31日卖给个人。本站12月21日写过燃放时间和各市禁放区，这里补充今天开售后买和存的规定。",
+ "points": [
+  "只能在12月27日至31日、在有许可的固定零售点柜台购买",
+  "第2类和第3类烟花满18岁才能买，室内用的第1类满12岁",
+  "romjul期间个人在家最多可存10公斤，其他时间最多5公斤",
+  "燃放时间不变：除夕18:00到凌晨02:00"
+ ],
+ "body": [
+  "新在哪里：12月21日的报道讲了燃放时间、安全距离和Tønsberg、Tromsø、Bergen的禁放区。今天是烟花开售第一天，这里根据DSB官网补充购买年龄、卖场和家中存放数量的规定。",
+  "在哪里买：DSB规定，烟花只在12月27日到31日直接卖给消费者，而且要“柜台销售”。卖家必须有固定零售点，这个零售点不能设在有住户的楼里，也不能设在购物中心里面。卖家要事先拿到市政府（通常是消防部门）的销售许可。",
+  "年龄限制：第1类是低风险、可在室内用的产品，满12岁可以买，全年可用；第2类（户外小场地）和第3类（户外较大空地）都要满18岁。第4类只给专业人员使用。",
+  "家里能存多少：DSB说，个人不需要许可就可以在家存放烟花等烟火制品，romjul期间最多10公斤，一年里其他时间最多5公斤。剩下没放完的烟花要注意这个上限，并放在孩子拿不到、远离热源的地方。",
+  "什么时候能放：个人只能在除夕当天18:00到1月1日02:00燃放，其他时间需要特别许可。DSB也提醒不要在房屋密集处或干燥的林地附近燃放。",
+  "各市可以另定规则和禁放区，放之前请查所在市和当地消防部门的公告，以官方为准。"
+ ],
+ "sources": [
+  [
+   "DSB：Kjøp, salg, bruk og kontroll av fyrverkeri",
+   "https://www.dsb.no/farlige-stoffer/fyrverkeri-og-pyroteknikk/informasjon-og-faktaark/kjop-salg-bruk-og-kontroll-av-fyrverkeri/"
+  ]
+ ]
+},
+{
+ "slug": "hoyre-leader-eriksen-soreide-christmas-interview-ntb-2027-election-goal",
+ "cat": "yaowen",
+ "date": "2026-12-27",
+ "title": "保守党主席Eriksen Søreide圣诞专访：承认党“在爬坡”，但目标是明年地方选举重新成为第一大党",
+ "lead": "Ine Eriksen Søreide今年2月从Erna Solberg手中接过保守党（Høyre）主席，这是她当党主席后的第一个圣诞。她在接受NTB采访时谈到民调低迷和2027年地方选举。",
+ "points": [
+  "Søreide今年2月接替担任党主席22年的Erna Solberg",
+  "保守党在2025年议会选举中得票14.6%，今年民调没有明显回升",
+  "她的目标是在2027年市郡选举中成为第一大党，并提到党现有106名市长",
+  "她说12月有几项全国民调显示保守党有所上升"
+ ],
+ "body": [
+  "继首相Støre和进步党主席Listhaug之后，NTB的圣诞系列专访这次轮到保守党主席Ine Eriksen Søreide。采访周日上午发出。",
+  "Søreide今年2月接替Erna Solberg出任党主席，Solberg此前领导这个党长达22年。报道说，Solberg现在在议会的办公室就在Søreide隔壁。",
+  "回顾这一年，报道提到燃油税问题上的“地方之争”、不理想的民调，以及党内关于发展方向的讨论。保守党在2025年议会选举中拿到14.6%的选票，今年的民调也没有出现大的回升。",
+  "Søreide说，她带着“很大的谦卑”看待这份工作，因为这是一项非常大的任务。她的目标是在2027年的市郡选举中让保守党重新成为第一大党——2023年地方选举时保守党就是第一大党。她提到党目前有106名市长。",
+  "她还说，12月有几项全国民调显示保守党有所上升。报道中也提到了党内的Henrik Asheim和Ola Svenneby。",
+  "挪威下一次市郡选举在2027年秋天举行，在挪威有居留权并住满一定年限的外国公民也可以投票，具体条件以选举主管部门（Valgdirektoratet）公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Eriksen Søreide ser motbakke for Høyre – sikter mot toppen likevel（12月27日）",
+   "https://www.adressa.no/nyheter/innenriks/i/1v7J3B/eriksen-soereide-ser-motbakke-for-hoeyre-sikter-mot-toppen-likevel"
+  ]
+ ]
+},
+{
  "slug": "karantene-15-former-politicians-broke-notification-duty-filter-nyheter-2026",
  "cat": "yaowen",
  "date": "2026-12-27",
