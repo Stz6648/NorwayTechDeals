@@ -33,5 +33,6 @@ page("404.html","Fant ikke siden","Denne siden finnes ikke.",`<h1>Fant ikke side
 {const f=path.join(out,"404.html");fs.writeFileSync(f,fs.readFileSync(f,"utf8").replace(/<link rel="canonical"[^>]*>/,"").replace(/<meta property="og:url"[^>]*>/,"").replace('<meta name="robots" content="index,follow">','<meta name="robots" content="noindex">'));}
 const all=["index.html",...guides.map(g=>g.slug+".html"),"om-oss.html","annonselenker.html","personvern.html"];
 fs.writeFileSync(path.join(out,"sitemap.xml"),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${all.map(f=>`<url><loc>${cfg.domain}/${f==="index.html"?"":f.replace(/\.html$/,"")}</loc><lastmod>${cfg.updated}</lastmod></url>`).join("")}</urlset>`);
+if(cfg.indexnowKey)fs.writeFileSync(path.join(out,cfg.indexnowKey+".txt"),cfg.indexnowKey);
 fs.writeFileSync(path.join(out,"robots.txt"),`User-agent: *\nAllow: /\nSitemap: ${cfg.domain}/sitemap.xml\n`);
 console.log("built",all.length,"pages");

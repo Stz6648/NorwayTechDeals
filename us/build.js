@@ -344,6 +344,7 @@ write("privacy", page({ slug: "privacy", title: "Privacy", desc: "Privacy inform
 
 // Cloudflare Pages: a 404.html makes unknown URLs return a real 404 instead of the home page with status 200.
 fs.writeFileSync(path.join(outDir, "404.html"), page({ slug: "", title: "Page not found", desc: "This page does not exist.", body: `<h1>Page not found</h1><p>This page does not exist or has moved. <a href="/">Go to the home page</a> for all price checks and guides.</p>` }).replace(`<meta name="robots" content="${ROBOTS}">`, `<meta name="robots" content="noindex">`).replace(/<link rel="canonical"[^>]*>\n?/, ""));
+if (cfg.publish && cfg.indexnowKey) fs.writeFileSync(path.join(outDir, cfg.indexnowKey + ".txt"), cfg.indexnowKey);
 fs.writeFileSync(path.join(outDir, "robots.txt"), cfg.publish ? `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n` : "User-agent: *\nDisallow: /\n");
 if (cfg.publish) {
   const urls = ["", ...guides.map(g => g.slug), ...modelPages.map(x => x.slug), ...(priceIndex ? ["used-gpu-price-index"] : []), "about", "affiliate-disclosure", "privacy"];

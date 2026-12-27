@@ -5,5 +5,6 @@
   "domain": "https://usedtechradar.com",
   "contactEmail": "contact@usedtechradar.com",
   "publish": true,
-  "ebayCampId": "5339206505"
+  "ebayCampId": "5339206505",
+  "indexnowKey": "cf0dcd3381a7fa0267dfdf2b6bc3bb55"
 }
