@@ -2,6 +2,110 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "fv51-valdresflye-closed-convoy-rv7-e134-fv50-rv13-evening-december-28-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-28",
+ "title": "最新进展：周一晚上Fv51 Valdresflye封路、周二08:00再评估；Rv7、E134 Haukeli、Fv50 Sognefjell和Rv13 Vikafjell改车队通行",
+ "lead": "本站上午报道了Rv7 Hardangervidda对小汽车关闭。到周一晚上，南部山区吹雪影响扩大：Valdresflye封路，多条翻山公路改为车队（kolonne）通行，黄色吹雪预警持续到周二下午。",
+ "points": [
+  "Fv51翻越Valdresflye以及Gardli到Bygdin之间周一晚上封闭，周二08:00重新评估",
+  "Rv7 Hardangervidda、E134 Haukeli、Fv50 Sognefjell、Rv13 Vikafjell实行车队通行",
+  "山区吹雪黄色预警到周二下午，varsom.no预计风力周二下午或晚上减弱",
+  "Sirdal周一下午发生交通事故，两人送医；Agder多地路面湿滑"
+ ],
+ "body": [
+  "新在哪里：上午的报道主要是Rv7 Hardangervidda对小汽车关闭。据NTB周一19时左右的报道（Dagsavisen转载），晚上又有Fv51 Valdresflye段和Gardli–Bygdin之间封路，Statens vegvesen计划周二早上8点再决定是否开放。",
+  "同一时间，Rv7 Hardangervidda、E134 Haukeli、Fv50 Sognefjell和Rv13 Vikafjell都在实行车队通行，也就是车辆要在路口等候，跟在扫雪车后面成队通过，等待时间可能较长，车队也可能在短时间内取消、改为封路。",
+  "气象部门对山区发布的吹雪黄色预警持续到周二下午。varsom.no上的预警说，风力预计在周二下午或晚上开始减弱。值班气象员此前对NTB说，Stad以南的强风周一已导致许多渡轮班次取消，部分地方预报有30到50厘米新雪。",
+  "低处路面也不好走。据报道，Rogaland和Agder交界的Sirdal周一下午发生一起交通事故，两人被送往医院，警方未公布更多当事人信息。Vegtrafikksentralen sør收到Agder多地路面湿滑的报告，交通操作员Sara Bendiksen提醒司机按路况开车。",
+  "周二要开车翻山的读者，出发前请查 vegvesen.no/trafikk 或拨打175，确认路段是否开放、有没有车队；带够燃油、保暖衣物、水和食物。各路段开放时间以Statens vegvesen公布为准。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Snøfokk i fjellet: Kolonnekjøring og stengte veier（12月28日）",
+   "https://dagsavisen.no/nyheter/snofokk-i-fjellet-kolonnekjoring-og-stengte-veier/10702938"
+  ]
+ ]
+},
+{
+ "slug": "avinor-drone-app-data-breach-subcontractor-fraud-warning-december-28-2026",
+ "cat": "qian",
+ "date": "2026-12-28",
+ "title": "Avinor无人机App用户个人信息外泄：分包商遭数据攻击，Avinor道歉并提醒小心诈骗",
+ "lead": "据Bergens Tidende报道、NTB转发，Avinor的一家分包商遭到数据攻击。Avinor周一下午证实，其无人机App用户的个人信息已经外泄，已向Datatilsynet报告。",
+ "points": [
+  "受影响的是Avinor的无人机App，用来申请在机场附近飞无人机等",
+  "攻击发生在Avinor的一家分包商（underleverandør），不是机场运行系统",
+  "Avinor新闻值班Camilla Walla说公司道歉，并建议受影响用户格外留意诈骗",
+  "已通报Datatilsynet；受影响人数报道中未公布"
+ ],
+ "body": [
+  "据NTB周一16时26分转发Bergens Tidende的报道，Avinor的一家分包商遭到数据攻击，Avinor证实无人机App用户的个人信息因此被泄露。这个App的用途之一，是让无人机操作者申请在机场附近飞行的许可。",
+  "Avinor新闻值班人员Camilla Walla在给BT的短信中表示，Avinor为此道歉，并建议受影响的用户特别警惕可能出现的诈骗企图。Avinor已经把事件报告给挪威数据保护局Datatilsynet。",
+  "报道中没有说明具体有多少用户受影响、泄露了哪些字段，也没有说攻击者是谁。这些细节目前尚未确认，以Avinor后续公布为准。报道也没有提到航班运行受影响。",
+  "用过这个App的读者可以留意：信息泄露后，常见的后续是冒充官方或公司的短信、邮件和电话，借口“确认身份”“退款”“处理许可”等，要求点链接、登录BankID或报验证码。不要点陌生链接，不要把BankID密码或验证码给任何人，有疑问直接通过官方网站上的联系方式核实。",
+  "这是两天内第二起涉及挪威大机构的数据事件，此前DNB Finans也在周末通报了客户数据泄露。遇到可疑联系，可以向警方或 nettvett.no 等渠道咨询。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Avinor rammet av datainnbrudd（12月28日）",
+   "https://www.adressa.no/nyheter/innenriks/i/R1yMrA/avinor-rammet-av-datainnbrudd"
+  ]
+ ]
+},
+{
+ "slug": "snow-returns-400-600-metres-avalanche-danger-jotunheimen-hardanger-voss-nve-december-28-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-28",
+ "title": "温和天气结束、雪回来了：海拔400–600米以上未来几天会下雪，NVE提醒Jotunheimen、Hardanger和Voss一带雪崩危险明显",
+ "lead": "南部圣诞节基本是灰色和潮湿的天气，现在开始转冷。气象员说低地暂时不会积雪，但山区和北部的雪线会下降；NVE同时提醒南部几处山区雪崩危险明显。",
+ "points": [
+  "气象员称海拔400–600米以上的居民未来几天可望迎来新雪，低地暂时不会",
+  "北部雪线更低：内陆约200米以上、沿海约400米以上可能变白",
+  "NVE：Jotunheimen和Hardanger未来几天雪崩危险明显（3级），Indre Fjordane、Indre Sogn和Voss周一和周二同样",
+  "Troms、Lofoten和Vesterålen大部分地区雪崩危险从周一的明显逐步降到中等和低"
+ ],
+ "body": [
+  "据NTB周一下午的报道，持续多日的温和天气已经结束。南部平安夜大多阴雨潮湿，接下来气温会下降。气象员在Yr链接的社交媒体账号上说，住在海拔400到600米以上的人，未来几天可以期待新雪；低地则暂时还不会积雪。",
+  "北部的雪线更低。报道说，Nord-Norge内陆地区海拔约200米以上、沿海约400米以上，可能会盖上一层白雪。",
+  "山区要特别注意雪崩。挪威水资源和能源局NVE提醒，未来几天Jotunheimen和Hardanger的雪崩危险等级为“明显”（3级），Indre Fjordane、Indre Sogn和Voss在周一和周二也是这一等级。新雪加上大风容易形成不稳定的雪层。",
+  "北部情况在好转：据varsom.no，Troms、Lofoten和Vesterålen大部分地区的雪崩危险从周一的“明显”，在接下来几天逐步降到“中等”和“低”。",
+  "romjul期间去山里滑雪、徒步的读者，出发前请每天查看 varsom.no 的最新雪崩预警，避开陡坡，结伴出行并告诉别人路线。雪崩等级每天更新，以NVE和varsom.no公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Nå kommer snøen – men ikke i lavlandet（12月28日）",
+   "https://www.adressa.no/nyheter/innenriks/i/WmqPbg/naa-kommer-snoeen-men-ikke-i-lavlandet"
+  ]
+ ]
+},
+{
+ "slug": "economists-household-finances-2027-purchasing-power-higher-rate-ntb-december-28-2026",
+ "cat": "jingji",
+ "date": "2026-12-28",
+ "title": "经济学家看2027年家庭财务：购买力有望提高，但利率可能再升；DNB Carnegie预计3月政策利率升到4.75%",
+ "lead": "NTB采访的几位经济学家认为，明年家庭手里的钱会多一些，幼儿园和公交月票更便宜；但利率上升和能源价格的不确定性会抵消一部分。",
+ "points": [
+  "DNB Carnegie首席经济学家Kjersti Haugland预计2027年3月再加息一次，政策利率到4.75%",
+  "Norges Bank 12月17日维持利率不变，但表示若物价不放缓，新年初可能加息",
+  "Sparebank 1 Sør-Norge首席经济学家Kyrre Knudsen：工资、物价和利率三者最关键",
+  "Sifo（OsloMet）的Ann-Kristin Ansteensen预计家庭之间差距会扩大"
+ ],
+ "body": [
+  "据NTB周一早上发布的年终报道，多位经济学家预计2027年家庭购买力会提高，原因包括幼儿园收费降低和公共交通月票变便宜。不过，利率继续上升的可能和能源成本的不确定性，是主要的反向因素。",
+  "DNB Carnegie首席经济学家Kjersti Haugland预计，政策利率会在2027年3月再提高一步，达到4.75%。她也指出，和五年前相比，家庭的可支配余钱更少了。Norges Bank在12月17日的会议上维持利率不变，但警告如果物价涨幅不放缓，新年初可能加息，明年的政策利率可能达到2008年金融危机后以来的最高水平。",
+  "Sparebank 1 Sør-Norge首席经济学家Kyrre Knudsen认为，明年家庭财务主要看三件事：工资增长、物价增长和利率。报道还提到，工党与其他红绿党派11月底达成的预算协议，减税幅度比政府原先单独提出的要小。",
+  "OsloMet下属消费研究所Sifo的消费经济学家Ann-Kristin Ansteensen预计，家庭之间的差距会扩大。她引用救世军11月的贫困晴雨表：十户中有四户说过去半年经济状况变差。Sparebank 1的消费经济学家Magne Gundersen则说，如果挪威货币汇率保持强势，2027年夏天出国度假可能比今年便宜。",
+  "以上都是经济学家的预期，不是确定结果；利率决定以Norges Bank正式公布为准。另据此前报道，SSB计划周二（12月29日）公布11月零售数据。本文不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Slik tror økonomene folks økonomi blir i 2027（12月28日）",
+   "https://www.adressa.no/nyheter/innenriks/i/z0rK2v/slik-tror-oekonomene-folks-oekonomi-blir-i-2027-mer-i-lommeboka-men-oekt-rente"
+  ]
+ ]
+},
+{
  "slug": "rv7-hardangervidda-closed-cars-indefinitely-filefjell-snow-drift-december-28-2026",
  "cat": "jiaotong",
  "date": "2026-12-28",
