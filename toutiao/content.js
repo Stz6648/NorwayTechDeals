@@ -2,6 +2,114 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "rv7-hardangervidda-closed-cars-indefinitely-filefjell-snow-drift-december-28-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-28",
+ "title": "最新进展：Rv7 Hardangervidda周一上午对小汽车关闭、何时重开未定，交通中心建议改走Filefjell；山区强吹雪预警延长到周二16:00",
+ "lead": "本站此前报道过南部山区周一的强吹雪预警。周一上午预警成真：Rv7翻越Hardangervidda的路段因天气对小汽车关闭，重型车改车队通行，什么时候重开还不知道。",
+ "points": [
+  "Rv7 Haugastøl（Hol）到Leiro（Eidfjord）之间对小汽车关闭，时间未定",
+  "7.5吨以上的车辆可以跟车队（kolonne）通行",
+  "交通中心建议东西部之间往来改走Filefjell，称其为目前最稳定的山口",
+  "据Fjuken报道，气象局预警时间为12月28日01:00至29日16:00，海拔600–800米以上山口局部强吹雪"
+ ],
+ "body": [
+  "新在哪里：本站早前报道时，Rv7 Hardangervidda仍然开放。据NTB周一上午（12月28日）援引Vegtrafikksentralen的消息，这段山路已因天气对小汽车关闭，关闭区间在Buskerud的Haugastøl（Hol）和Vestland的Leiro（Eidfjord）之间，关闭“时间未定”。",
+  "交通中心值班人员Leif Helge Fjellro对NTB表示，目前不知道什么时候能安全地重新对小汽车开放。山上正在下雪，风很大，扫雪车在两个方向都以车队方式作业。总重7.5吨以上的车辆可以跟车队通过。",
+  "他也建议，需要在东西部之间开车往返的人改走Filefjell（E16），并说那是眼下最稳定的山口。周一上午路上的车不多。",
+  "另据地方报纸Fjuken周一的报道，Statens vegvesen提醒海拔600到800米以上的山口因强西风和局部大雪可能出现吹雪，局部路况会很难开。报道说气象局的预警时间从12月28日01:00到29日16:00，比原先说的周一午夜结束更长。",
+  "圣诞假期后开车翻山回家的读者，出发前请查vegvesen.no/trafikk或拨打175，确认路段开放情况；换好冬季轮胎，多留时间，车上备好保暖衣物、水和食物。Rv7何时重开以Statens vegvesen公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Riksvei 7 over Hardangervidda stengt（12月28日）",
+   "https://www.adressa.no/nyheter/innenriks/i/EbwPpa/riksvei-7-over-hardangervidda-stengt"
+  ],
+  [
+   "Fjuken：– Kraftig snøfokk på fjellovergangane（12月28日）",
+   "https://www.fjuken.no/nyheiter/n/53ngvb/snoefokk-i-vente-paa-fjellovergangane"
+  ]
+ ]
+},
+{
+ "slug": "posten-144299-parcels-not-picked-up-after-christmas-deadline-extension-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-28",
+ "title": "圣诞包裹别忘了取：Posten说平安夜后还有144,299个包裹躺在取件点，期限一般可以免费延长",
+ "lead": "网购送礼越来越多，没取走的包裹也越来越多。Posten周一说，平安夜过后全国取件点还有将近14.5万个包裹等人去拿，比去年多出三成左右。",
+ "points": [
+  "平安夜后仍有144,299个包裹未取；2023年约65,500个，去年超过111,000个",
+  "圣诞前Posten每周分拣发送超过250万个包裹，创纪录",
+  "取件期限：店内邮政点（post i butikk）7天、包裹柜（pakkeboks）4天",
+  "一般可免费延长：店内邮政点延到14天，包裹柜延到7天；部分寄件方不允许延长"
+ ],
+ "body": [
+  "据NTB周一（12月28日）报道，Posten Bring传播总监Kenneth Tjønndal Pettersen援引公司新闻稿说，平安夜之后还有144,299个包裹在取件点等待领取。他表示大部分包裹已经送到了收件人手里。",
+  "数量在逐年上升：2023年同期约有65,500个包裹没被取走，去年超过111,000个。Pettersen说，越来越多的人在网上买圣诞礼物，总量变大，节后剩下的包裹也随之增加。圣诞前的高峰期，Posten每周分拣和发出超过250万个包裹，是公司的新纪录。",
+  "取件期限方面，送到店内邮政点（post i butikk）的包裹一般保留7天，包裹柜（pakkeboks）一般保留4天。多数情况下可以免费延长：店内邮政点从7天延到14天，包裹柜从4天延到7天。不过有些寄件方不允许延长，过期的包裹通常会退回寄件人。",
+  "romjul期间，店内邮政点跟着所在商店的营业时间开门，包裹柜则24小时都能取。如果有寄出或等待中的礼物一直没有消息，Posten网站上有一个“Juledetektiv”页面可以帮忙查找。",
+  "本站提醒：节前网购、或家人从国内寄来的包裹，可以打开Posten app或短信通知看一眼是否已经到了取件点，快到期的尽早去拿或申请延期。具体期限以通知上写的为准。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Posten: Nesten 145.000 pakker er ikke hentet（12月28日）",
+   "https://www.dagsavisen.no/nyheter/posten-nesten-145000-pakker-er-ikke-hentet/10702046"
+  ]
+ ]
+},
+{
+ "slug": "springer-nature-cyber-incident-platforms-down-research-unavailable-december-2026",
+ "cat": "yaowen",
+ "date": "2026-12-28",
+ "title": "学术出版商Springer Nature发生网络安全事件、多个平台下线，大量已发表论文暂时打不开；NTNU董事会成员称“非常令人担忧”",
+ "lead": "在大学读书、做研究的读者这几天可能发现查不到部分论文。德英学术出版商Springer Nature说，12月24日发现网络安全事件后关闭了多个系统和平台，希望本周内恢复。",
+ "points": [
+  "Springer Nature于12月24日发现网络安全事件，随后关闭多个系统和平台",
+  "平台下线导致已发表的研究成果暂时无法访问；受影响文章数量未公布",
+  "公司希望本周内恢复网站，具体时间尚未确认",
+  "NTNU教授、校董会成员Eli Smeplass对Khrono说，这说明研究成果应该在本地也存一份"
+ ],
+ "body": [
+  "据NTB周一（12月28日）报道，德英两国背景的学术出版集团Springer Nature正在关闭若干系统和平台。公司在新闻稿中说，12月24日发现了一起网络安全事件，之后一直在紧急调查。",
+  "由于这些网站下线，读者暂时无法访问其中已经发表的研究成果。报道没有说明有多少篇文章或期刊受到影响，也没有说明事件的具体性质。Springer Nature表示希望在本周内让网站恢复运行。",
+  "NTNU教授、校董会成员Eli Smeplass对高校媒体Khrono表示，这件事“非常令人担忧”。她指出，其中有不少是用大笔挪威公共资金资助的研究，现在却打不开；在她看来，这正说明研究成果应该在本地另外保存。",
+  "对在挪威读书和做研究的读者来说，写论文、赶毕业或交项目报告时如果需要的文献暂时打不开，可以先看看学校图书馆有没有别的获取途径，或者在学校的开放存储库（如NTNU Open、UiO的DUO）里找作者自存的版本。",
+  "平台何时完全恢复，以Springer Nature官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen（NTB）：Store mengder forskning utilgjengelig etter sikkerhetshendelse（12月28日）",
+   "https://www.adressa.no/nyheter/innenriks/i/53n7kX/store-mengder-forskning-utilgjengelig-etter-sikkerhetshendelse-urovekkende"
+  ]
+ ]
+},
+{
+ "slug": "john-savio-sami-art-exhibition-munch-oslo-until-april-18-2027",
+ "cat": "shenghuo",
+ "date": "2026-12-28",
+ "title": "romjul去哪逛：MUNCH博物馆正在展出萨米艺术家John Savio作品展，91件作品占满9楼主展厅，展期到4月18日",
+ "lead": "假期想带家人去看展，可以考虑Oslo的MUNCH博物馆。newsinenglish.no周一介绍，萨米艺术家John Savio的大型作品展正在这里展出，获得评论界好评。",
+ "points": [
+  "展览名称：“Hásttuheaddjin – Voice of Resistance”，地点MUNCH博物馆9楼主展厅",
+  "共展出91件作品，其中只有3件标有日期",
+  "展期到4月18日，之后巡展到Bodø的北挪威艺术博物馆和Trondheim美术馆",
+  "藏品将来会进入Kirkenes新建的Savio博物馆"
+ ],
+ "body": [
+  "据英文网站newsinenglish.no 12月28日的介绍，萨米艺术家John Savio的作品展“Hásttuheaddjin – Voice of Resistance”正在Oslo的MUNCH博物馆展出，占满了9楼的主展厅。",
+  "John Savio 1902年出生在Varanger一带，1938年去世，年仅36岁。这次展览共有91件作品，其中只有3件标了创作日期。",
+  "展览由策展人Liisa-Rávná Finbog负责，Kirkenes的Savio博物馆、Tana og Varanger Museum Siida以及萨米研究学者Harald Gaski都参与其中。报道援引多家挪威媒体的评论，对展览评价很高。",
+  "展期到4月18日。之后展览会移到Bodø的北挪威艺术博物馆（Nordnorsk Kunstmuseum）和Trondheim美术馆（Trondheim Kunstmuseum）。这批藏品将来会放进Kirkenes新建的Savio博物馆。",
+  "对想多了解挪威原住民萨米人文化的读者，这是一个不错的机会。开放时间、门票和节假日安排请以MUNCH博物馆官网为准。"
+ ],
+ "sources": [
+  [
+   "newsinenglish.no：Savio's Sámi art wins new acclaim（12月28日）",
+   "https://www.newsinenglish.no/2026/12/28/savios-sami-art-wins-new-acclaim/"
+  ]
+ ]
+},
+{
  "slug": "oslo-s-closed-summer-2027-july-17-august-4-bane-nor-neighbours-hotel",
  "cat": "jiaotong",
  "date": "2026-12-28",
