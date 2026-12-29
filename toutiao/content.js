@@ -2,6 +2,110 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "kindergarten-strike-talks-fail-escalation-january-4-new-meeting-january-5-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-29",
+ "title": "最新进展：私立幼儿园罢工今天谈判无果，1月4日再增216人罢工；NHO Geneo邀请1月5日再谈",
+ "lead": "早上本站报道的私立幼儿园劳资会谈有了结果：双方今天见面后没有达成协议，罢工将进入新年并按计划扩大。雇主组织NHO Geneo已邀请工会1月5日再次见面。",
+ "points": [
+  "今天（12月29日）的会谈没有达成协议，这是新进展",
+  "目前52家幼儿园648人罢工，1月4日起再增加216人，共864人",
+  "NHO Geneo邀请工会1月5日再开会",
+  "争议核心仍是养老金：工会要求把带投资选择的混合型养老金写进集体协议"
+ ],
+ "body": [
+  "据NTB 12月29日中午报道，罢工进入第三周之际，NHO Geneo和三家工会Fagforbundet、Utdanningsforbundet、Delta今天再次见面，但会谈结束时没有达成协议。消息由NHO Geneo行业主管Torbjørn Sølsnæs对外公布。本站早上报道了这次会谈的背景，这篇是会谈结果。",
+  "罢工从12月8日开始，目前有52家由NHO Geneo组织的私立幼儿园共648名员工参加。由于没有协议，工会将按此前宣布的计划在1月4日再叫出216名员工，罢工总人数达到864人。雇主方面已邀请工会在1月5日再开一次会。",
+  "双方分歧仍在养老金上。工会提出一种带投资选择的混合型养老金，并要求把它写进集体协议。Sølsnæs说，雇主希望工会说明这套方案的钱从哪里来，他认为其成本与FUS幼儿园现行的混合型养老金相当甚至更高。",
+  "Fagforbundet谈判负责人Line Tollefsen则表示，这次会面让人觉得没有意义，罢工将按宣布的那样升级。她认为NHO应该向自己的养老金供应商要数字，并提到1月1日起国家有一项申请制安排，可以覆盖最高16%的养老金成本。具体安排以官方公布为准。",
+  "对家长来说，1月4日新年开学后，孩子所在的私立幼儿园是否受罢工影响，要看幼儿园和工会的正式通知。新增罢工涉及哪些幼儿园，本站目前尚未查到完整名单，请以幼儿园通知为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Barnehagestreiken fortsetter på nyåret（12月29日）",
+   "https://adressa.no/nyheter/innenriks/i/Lo1rJp/barnehagestreiken-fortsetter-paa-nyaaret"
+  ]
+ ]
+},
+{
+ "slug": "yellow-snow-warning-new-years-eve-ostlandet-oslo-10-20-cm-december-31-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-29",
+ "title": "新年夜出行注意：Oslo、Akershus等地发布降雪黄色预警，局部可能下10–20厘米，下午到晚上最大",
+ "lead": "气象部门为新年夜发布了降雪黄色预警，覆盖Oslo、Akershus、Buskerud、Vestfold和Telemark。预计部分地区下10到20厘米雪，Yr提醒航班、公共交通和开车都可能受影响。",
+ "points": [
+  "预警时间：12月31日（周四）早上到1月1日（周五）凌晨02:00",
+  "范围：Akershus、Oslo、Buskerud、Vestfold和Telemark部分地区",
+  "局部可能下10–20厘米雪，雪最大的时段是下午和晚上；沿海可能是雨",
+  "周五起全国转冷，积雪可能不化"
+ ],
+ "body": [
+  "据NTB 12月29日报道，挪威气象部门为Østlandet部分地区发布了新年夜降雪黄色预警。预警从12月31日（周四）早上开始，持续到1月1日（周五）凌晨02:00，涉及Akershus、Oslo、Buskerud、Vestfold和Telemark。",
+  "预计部分地区会下10到20厘米的雪，但最大降雪会落在哪里，目前还不确定。值班气象员Aslaug Skålevik Valved对NTB表示，沿海地区可能下的是雨。",
+  "根据Yr的说明，雪在下午和晚上最集中，正是很多人出门聚会、看烟花和赶回家的时间。Yr提醒，航班、公共交通和自驾都可能受到影响。",
+  "从周五开始全国天气变冷，新下的雪可能会留在地上，新年第一天路面和人行道可能比较滑。",
+  "实用建议：新年夜要出门的话，尽量预留更多时间，出发前查看Ruter、Vy和Avinor的实时信息，开车的确认冬季轮胎和装备。预警内容可能随预报更新，请以Meteorologisk institutt和Yr的最新发布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Gult farevarsel om snø på Østlandet på nyttårsaften（12月29日）",
+   "https://www.adressa.no/nyheter/innenriks/i/7P58zW/gult-farevarsel-om-snoe-paa-oestlandet-paa-nyttaarsaften"
+  ]
+ ]
+},
+{
+ "slug": "ssb-retail-sales-november-2026-up-1-5-percent-electronics-fuel",
+ "cat": "jingji",
+ "date": "2026-12-29",
+ "title": "消费数据：11月挪威零售量环比增长1.5%，电子产品等家用品涨4.5%，服装下降1.5%",
+ "lead": "统计局SSB今天早上公布11月零售数据：经季节调整后，零售量比10月增长1.5%，增幅明显高于前一个月。电子产品所在的家用品类和加油站销量是主要推动力。",
+ "points": [
+  "11月零售量环比增长1.5%，10月为增长0.6%",
+  "包括电子产品的其他家用品专卖增长4.5%，燃油销量增长7.9%",
+  "服装零售下降1.5%，日用品零售下降0.2%",
+  "整个商贸行业（零售、批发和汽车）11月增长4.0%，汽车贸易增长10.6%"
+ ],
+ "body": [
+  "挪威统计局SSB 12月29日08:00公布的varehandelsindeksen显示，经季节调整后，11月零售量比10月增长1.5%。10月比9月增长0.6%。从9月到11月这三个月看，零售量比前三个月增长0.8%。",
+  "增长最多的是包括电子产品在内的其他家用品专卖店，增幅4.5%；燃油销售量增长7.9%。SSB指出，消费者价格指数显示11月燃油价格比10月下降5.7%，这可能推高了销量。",
+  "也有几个类别下降：食品饮料专卖店下降0.3%，以超市为主的日用品零售下降0.2%，服装零售下降1.5%。",
+  "放大到整个商贸行业（零售、批发和汽车贸易），11月比10月增长4.0%，而前一个月下降了2.9%。其中批发增长3.6%，汽车贸易增长10.6%。",
+  "SSB还引用欧盟统计局数据做比较：10月欧元区零售量增长0.4%，同期挪威增长0.6%，丹麦下降0.7%，瑞典持平。",
+  "零售数据是观察家庭消费的重要指标之一，Norges Bank在决定利率时也会参考。本文仅为数据解读，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "SSB：Detaljhandelen opp i november（12月29日）",
+   "https://www.ssb.no/varehandel-og-tjenesteyting/varehandel/statistikk/varehandelsindeksen/artikler/detaljhandelen-opp-i-november"
+  ]
+ ]
+},
+{
+ "slug": "stoltenberg-passes-brundtland-days-as-minister-gerhardsen-2028",
+ "cat": "yaowen",
+ "date": "2026-12-29",
+ "title": "Stoltenberg当部长和首相累计超过5,600天，已超过Brundtland；若继续任财政大臣，2028年7月将超过Gerhardsen",
+ "lead": "现任财政大臣Jens Stoltenberg（工党）在内阁任职的累计天数，到平安夜已达5,661天，超过前首相Gro Harlem Brundtland的5,549天。",
+ "points": [
+  "到12月24日，Stoltenberg担任部长或首相累计5,661天",
+  "Brundtland累计5,549天，已被超过",
+  "若继续担任财政大臣，2028年7月将超过Einar Gerhardsen的6,226天",
+  "最高纪录是Halvard Lange的7,164天，要打破需任职到2031年2月"
+ ],
+ "body": [
+  "据NTB 12月29日转引Dagsavisen的报道，财政大臣Jens Stoltenberg到平安夜为止，担任部长或首相的累计天数达到5,661天，超过了前首相Gro Harlem Brundtland的5,549天。",
+  "如果Stoltenberg继续担任财政大臣，他将在2028年7月超过工党前首相Einar Gerhardsen的6,226天。挪威在这项统计上的最高纪录属于Halvard Lange，共7,164天，Stoltenberg要任职到2031年2月才能超过。",
+  "现年67岁的Stoltenberg在1993年第一次入阁，当时由Brundtland任命为工业和能源大臣。现在他是Jonas Gahr Støre政府的财政大臣。",
+  "Stoltenberg对Dagsavisen说，他不想猜测自己还会做多久，并表示很高兴Støre请他再次入阁。他还提到，Brundtland当年给他这个新部长的建议是开会前一定要做好准备。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Stoltenberg har passert Brundtland – kan gå forbi Gerhardsen i 2028（12月29日）",
+   "https://adressa.no/nyheter/innenriks/i/QrxeBP/stoltenberg-har-passert-brundtland-kan-gaa-forbi-gerhardsen-i-2028"
+  ]
+ ]
+},
+{
  "slug": "kindergarten-strike-talks-nho-geneo-unions-december-29-2026",
  "cat": "shenghuo",
  "date": "2026-12-29",
