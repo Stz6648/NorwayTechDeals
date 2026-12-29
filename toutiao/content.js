@@ -2,6 +2,114 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "e134-roldal-seljestad-tunnel-closed-three-lorries-collided-december-29-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-29",
+ "title": "E134 Røldal附近三辆大货车相撞，Seljestadtunnelen一度全封：没人受伤，路面又滑又有积雪",
+ "lead": "周二下午，Ullensvang市Røldal附近的E134上三辆大货车滑撞在一起，Seljestadtunnelen因此封闭。据警方说没有人受伤，但路况湿滑，晚上走这条路前请先查实时路况。",
+ "points": [
+  "交通中心约16:15接到报告，事故地点在Vetlehovden附近",
+  "三辆大货车滑行后相撞，没有人员受伤",
+  "道路一度完全封闭，警方、拖车和除雪车在现场处理",
+  "报道发出时尚未公布恢复通车时间，以Statens vegvesen实时信息为准"
+ ],
+ "body": [
+  "据NTB下午的报道，12月29日周二约16:15，道路交通中心（Vegtrafikksentralen）接到报告：E134在Ullensvang市Røldal附近、Vetlehovden一带发生事故，三辆大货车（vogntog）滑行后撞在一起。",
+  "受事故影响，Seljestadtunnelen随即封闭。交通中心的值班人员对媒体说，三辆车是在路面上打滑后相互撞上的。",
+  "据警方值班日志，道路已完全封闭，除雪车也到了现场；警方和拖车正在清理现场。警方说，当地路面既滑又有积雪。好消息是，这起事故没有人受伤。",
+  "截至报道更新（17:25左右），还没有公布何时恢复通车。E134是Østlandet和Vestlandet之间的重要通道，近几天Haukelifjell一带已多次因天气封路或实行车队通行。",
+  "今晚和明天计划经E134翻山的司机，出发前请到Statens vegvesen的路况页面（vegvesen.no/trafikk）或拨打175查询最新情况，并确保冬季轮胎、燃油和保暖衣物准备充分。",
+  "以上信息根据NTB报道整理，路况变化快，一切以道路局和警方的实时通报为准。"
+ ],
+ "sources": [
+  [
+   "E134 i Røldal stengt av tre vogntog（NTB/Adresseavisen）",
+   "https://www.adressa.no/nyheter/innenriks/i/7P5ry4/e134-i-roeldal-stengt-av-tre-vogntog"
+  ]
+ ]
+},
+{
+ "slug": "fireworks-eye-injuries-new-years-eve-safety-glasses-haukeland-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-29",
+ "title": "跨年放烟花保护眼睛：去年除夕10人眼睛受伤、2人视力可能严重受损，Haukeland眼科医生说“没有一个人戴护目镜”",
+ "lead": "Haukeland大学医院眼科医生提醒，放烟花和在旁边看的人都应该戴护目镜。去年除夕有10人因烟花眼睛受伤，其中2人伤势严重。",
+ "points": [
+  "去年除夕10人因烟花眼部受伤，其中2人预计视力会明显下降",
+  "医生说，这10人当中没有一个戴了护目镜",
+  "点火的人要保持清醒，按包装上的安全距离观看，哑火的烟花不要再点",
+  "医院说，Augebygget火灾不会影响除夕夜的眼外伤急诊"
+ ],
+ "body": [
+  "据NTB周二报道，Haukeland大学医院（Bergen）眼科主任医师Lasse Mulstad Skrivervik提醒大家：除夕夜放烟花时一定要保护好眼睛。",
+  "他介绍，去年除夕有10人因烟花导致眼睛受伤，其中两人伤势严重，预计以后视力会明显下降。医生特别指出，这10人当中“没有一个人戴护目镜”。",
+  "医生给出了几条建议：放烟花的人和旁边观看的人都应戴护目镜（vernebriller）；与烟花保持包装上标注的安全距离；喝了酒不要碰烟花，点火的人必须清醒；点火时不要把身体探到烟花上方，点着引线后马上走开。",
+  "另外，没有点响的烟花不要再去点第二次；孩子要有大人看着，保持距离，玩手持烟花棒（stjerneskudd）也最好戴眼镜；放之前检查烟花有没有破损，并确保它放稳、不会倒。",
+  "根据规定，除夕夜18:00到凌晨2:00才能放烟花，各市还可能有禁放区，请先查看所在市的规定。",
+  "万一眼睛受伤，不要揉眼，尽快联系急诊（legevakt，电话116 117），紧急情况拨打113。Haukeland医院同时表示，本月初眼科大楼的火灾不会影响除夕夜眼外伤的接诊。"
+ ],
+ "sources": [
+  [
+   "Slik unngår du øyeskader på nyttårsaften（NTB/Adresseavisen）",
+   "https://www.adressa.no/nyheter/innenriks/i/7P58AB/slik-unngaar-du-oeyeskader-paa-nyttaarsaften"
+  ]
+ ]
+},
+{
+ "slug": "rat-poison-ban-private-use-from-january-1-2027-miljodirektoratet",
+ "cat": "shenghuo",
+ "date": "2026-12-29",
+ "title": "新年新规｜1月1日起私人不能再用灭鼠毒药：家里没用完的也不行，要当危险废物交回，不能扔普通垃圾",
+ "lead": "灭鼠毒药去年夏天已停止销售，从2027年1月1日起，私人住户和木屋主人也不能再使用，包括禁售前合法买来、还没拆封的。",
+ "points": [
+  "禁令由Miljødirektoratet去年9月宣布，起因是在野生动物体内普遍检出抗凝血类鼠药残留",
+  "1月1日起私人禁止使用，已买的也包括在内",
+  "剩下的鼠药应作为危险废物（farlig avfall）交到回收站，不能扔进生活垃圾",
+  "专业灭虫公司和获特别许可的农民仍可在规定条件下使用"
+ ],
+ "body": [
+  "据NTB周二报道，挪威对私人使用灭鼠毒药（musegift）的禁令将从新年起生效。这类药去年夏天已经停止向私人销售，从2027年1月1日（周五）起，私人也不能再使用——包括在禁售前合法买到、还没打开的包装。",
+  "禁令是Miljødirektoratet（挪威环境署）去年9月宣布的。环境署说，在所有检测过的赤狐体内都发现了抗凝血类鼠药残留，雕鸮（hubro）和金雕（kongeørn）体内的含量也很高。",
+  "灭虫公司Skadedyrbekjemperen在新闻稿中建议：家里还有剩余鼠药的，可以在禁令生效前用完，或者当作危险废物交到当地回收站；千万不要扔进普通生活垃圾。",
+  "新年以后，私人防鼠要改用捕鼠夹等方法。根据Folkehelseinstituttet（FHI）的资料，一只成年老鼠能钻过大约6毫米的缝隙。该公司建议重点检查地基和外墙板的接缝、水管电线穿墙的地方以及门下缝隙。",
+  "禁令不适用于获批准的专业灭虫人员，以及拥有特别授权的农民，他们仍可在规定条件下使用。",
+  "具体规定和危险废物交投地点，请以Miljødirektoratet和所在市垃圾回收公司公布的信息为准。"
+ ],
+ "sources": [
+  [
+   "Slutt på musegift for landets hus- og hytteeiere（NTB/Adresseavisen）",
+   "https://www.adressa.no/nyheter/innenriks/i/r8WxWa/slutt-paa-musegift-for-landets-hus-og-hytteeiere"
+  ]
+ ]
+},
+{
+ "slug": "haukeland-eye-building-fire-opening-delayed-january-7-2200-patients-postponed",
+ "cat": "shenghuo",
+ "date": "2026-12-29",
+ "title": "Bergen Haukeland眼科大楼火灾后再次推迟开放：计划1月7日重开，已有2,200多名病人治疗被推迟",
+ "lead": "Haukeland大学医院的眼科大楼（Augebygget）12月2日技术间电池起火后一直关闭，因为通风系统的新零件短缺，开放时间再次推迟，目前计划1月7日。",
+ "points": [
+  "12月2日技术间一块电池起火，85名病人和员工被疏散",
+  "超过2,200名病人的治疗被推迟，部分取消或转到其他楼",
+  "新的开放目标是1月7日，前提是通风系统零件按时到位",
+  "医院说，除夕夜眼外伤急诊照常处理"
+ ],
+ "body": [
+  "据NTB周二援引Bergens Tidende的报道，Bergen的Haukeland大学医院眼科大楼（Augebygget）重新开放的时间又推迟了，现在计划在1月7日开放，前提是一切按计划进行。",
+  "这次推迟的原因是通风系统所需的新零件短缺。",
+  "这栋楼12月2日发生火灾，起火点是技术间里的一块电池，当时有85名病人和员工被疏散。",
+  "火灾后，已有2,200多名病人的治疗被推迟，部分治疗被取消，或改在医院其他楼里进行。眼科本来就排队很长，例如眼睑多余皮肤手术的等待时间最长达74周。",
+  "医院周二早些时候表示，火灾不会影响除夕夜眼外伤病人的治疗。",
+  "如果你在Haukeland眼科有预约，请留意医院的短信或信件通知（可在helsenorge.no查看），具体安排以医院通知为准。"
+ ],
+ "sources": [
+  [
+   "Forsinket åpning av sykehusbygg i Bergen etter brann – behandlinger utsatt（NTB/Adresseavisen）",
+   "https://www.adressa.no/nyheter/innenriks/i/g30q6J/forsinket-aapning-av-sykehusbygg-i-bergen-etter-brann-behandlinger-utsatt"
+  ]
+ ]
+},
+{
  "slug": "kindergarten-strike-talks-fail-escalation-january-4-new-meeting-january-5-2026",
  "cat": "shenghuo",
  "date": "2026-12-29",
