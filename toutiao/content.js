@@ -2,6 +2,136 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "parking-fines-increase-over-20-percent-january-1-2027-810-kr",
+ "cat": "jiaotong",
+ "date": "2026-12-30",
+ "title": "新年新规｜1月1日起停车罚款涨两成多：没付停车费从660 kr涨到810 kr，占用残疾人车位罚1,210 kr",
+ "lead": "从2027年1月1日起，违反停车规定的罚款（kontrollsanksjon）普遍上调20%以上。没付费停车的罚款从660 kr涨到810 kr，公共和私营停车公司都适用。",
+ "points": [
+  "没付停车费：660 kr → 810 kr，涨幅接近23%",
+  "无有效证件占用残疾人车位：990 kr → 1,210 kr",
+  "免费限时停车却忘了取票或登记：330 kr → 400 kr",
+  "原因是物价上涨：规定要求每五年按消费价格指数调整一次"
+ ],
+ "body": [
+  "据NTB 12月30日报道，挪威的停车违规罚款将从1月1日起上调。最常见的一种——停车没付钱——罚款从660 kr提高到810 kr，涨幅接近23%。",
+  "其他违规的罚款也上调了20%以上。按报道引用的数字，没有有效许可证占用残疾人专用车位，罚款从990 kr涨到1,210 kr；在免费但限时的停车位忘了取停车票或在App里登记，罚款从330 kr涨到400 kr。",
+  "停车行业组织Norpark在新闻稿中说明，新标准既适用于市政府的停车管理，也适用于按《停车条例》（parkeringsforskriften）收取罚款的私营停车公司。也就是说，商场、住宅区等私营停车场的罚款也会跟着涨。",
+  "上调的理由是一般物价上涨。按照条例，罚款标准每五年根据消费价格指数（KPI）调整一次。",
+  "提醒读者：新年夜和新年期间很多地方的停车规则照常执行，降雪天气下标线和标牌可能看不清，停车前最好在停车App或现场告示上确认收费时间和限时规定。具体金额以官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB: Parkeringsbøtene øker med over 20 prosent fra nyttår",
+   "https://www.adressa.no/nyheter/innenriks/i/Xo6rME/parkeringsboetene-oeker-med-over-20-prosent-fra-nyttaar"
+  ]
+ ]
+},
+{
+ "slug": "fastlege-waiting-list-up-to-five-gps-at-once-vestre-december-30-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-30",
+ "title": "想换家庭医生的人注意：现在可以同时排五位fastlege的候补名单，约24.7万人在排队",
+ "lead": "政府12月30日宣布，想换家庭医生（fastlege）的人现在可以同时在最多五位医生的候补名单上排队，以前只能排一位。卫生和护理大臣Jan Christian Vestre说，这样能更快换到新医生。",
+ "points": [
+  "全国约有24.7万人在排队等着换fastlege",
+  "以前只能排一位医生的候补名单，现在最多可以同时排五位",
+  "通过Helsenorge.no操作换医生和排队",
+  "大臣Vestre说，这也能更好地利用各地医生的空余名额"
+ ],
+ "body": [
+  "据NTB 12月30日报道，挪威政府放宽了换家庭医生的排队规则：居民现在可以同时登记在最多五位fastlege的候补名单（venteliste）上，而不是像以前那样只能选一位。",
+  "根据报道，目前全国约有24.7万人正在排队等着换家庭医生。很多人因为搬家、原来的医生退休或离职等原因需要换医生，但热门医生名额紧张，排一位医生往往要等很久。",
+  "卫生和护理大臣Jan Christian Vestre（工党）在政府新闻稿中表示，能同时排多位医生，就能更快拿到新的fastlege；他还说，这样也能更好地利用制度里现有的空余名额。",
+  "换医生和登记候补都在Helsenorge.no上进行，需要用BankID等电子身份登录。可以按所在市镇查看哪些医生还有空位、哪些需要排队。",
+  "对华人读者的建议：如果你刚搬家、或者对现在的医生不满意，可以在Helsenorge上多选几位离家或单位近的医生排队。排到其中一位后，具体如何处理其他候补名单，请以Helsenorge上的说明为准。"
+ ],
+ "sources": [
+  [
+   "Radio Haugaland/NTB: Nå kan du stå på venteliste hos fem fastleger samtidig",
+   "https://radioh.no/regjeringen-ber-kommunene-vente-med-a-behandle-innsynskrav-om-vannverk/"
+  ]
+ ]
+},
+{
+ "slug": "nav-sms-scam-fake-login-page-romjul-december-2026",
+ "cat": "qian",
+ "date": "2026-12-30",
+ "title": "诈骗提醒｜圣诞假期出现冒充Nav的新短信诈骗：链接到假登录页，Nav说从不发带登录链接的短信",
+ "lead": "据科技媒体ITavisen 12月29日报道，圣诞到新年之间出现了一种冒充Nav的短信诈骗，短信里的链接会打开一个模仿Nav红白配色的假登录页面。Nav此前已提醒，它不会发送带登录链接的短信。",
+ "points": [
+  "短信看起来像是从普通挪威手机号发来的，号码可能是伪造的",
+  "链接打开的假页面模仿Nav外观，要求输入手机号或用户名",
+  "据报道，假网站的域名12月27日才注册；页面底部有一行与Nav无关的“停车运营商登录”字样",
+  "Nav 12月5日曾就类似诈骗发出提醒：Nav不会发送带登录链接的消息"
+ ],
+ "body": [
+  "据ITavisen 12月29日报道，圣诞假期（romjul）期间有人收到冒充挪威劳动福利局Nav的短信。短信附带一个链接，点开后是一个仿照Nav红白风格的登录页面，要求输入手机号或用户名，目的是骗取登录信息。",
+  "报道说，有网友在Reddit上发现并报告了这个骗局，称该假网站的域名在12月27日才注册。一个容易看出破绽的地方是：页面底部写着“以停车运营商身份登录”之类与Nav毫无关系的文字，说明骗子是套用了别的假网站模板。",
+  "ITavisen还提到，这类网站可能会对安全检测工具显示正常的Nav页面，让人更难识别。有用户反映部分Telenor网络已拦截该网站，但Telenor尚未证实。短信看起来来自普通的挪威手机号，这个号码可能是伪造的。",
+  "Nav曾在12月5日就类似诈骗发出提醒，并表示Nav不会发送带登录链接的短信或消息。真正的Nav消息需要你自己登录nav.no后在“我的页面”里查看。",
+  "防骗建议：不要点链接，也不要回复；Telenor和Telia用户可以把可疑短信转发到7726举报；要查Nav的事，自己在浏览器里输入nav.no；不要批准任何不是自己发起的BankID请求。如果已经输入了BankID或其他敏感信息，马上联系银行，并向警方报案。"
+ ],
+ "sources": [
+  [
+   "ITavisen: Ny Nav-svindel – Denne detaljen avslører dem",
+   "https://itavisen.no/2026/12/29/ny-nav-svindel-sms-falsk-innlogging"
+  ]
+ ]
+},
+{
+ "slug": "fhi-influenza-hospital-admissions-week-52-2026-690",
+ "cat": "shenghuo",
+ "date": "2026-12-30",
+ "title": "流感住院人数圣诞前又回升：FHI数据显示第51周773人住院、第52周690人，新冠住院也在增加",
+ "lead": "挪威公共卫生研究所（FHI）12月30日下午更新的数据显示，原本以为圣诞前流感已趋于平稳，但住院人数又涨了起来：第51周有773人因流感住院，第52周为690人。",
+ "points": [
+  "流感住院：第50周596人，第51周773人，第52周690人",
+  "新冠住院：第51周333人，第52周366人",
+  "RSV住院：第51周13人，第52周24人",
+  "FHI这次只更新了图表，没有发布单独的情况报告和死亡数字"
+ ],
+ "body": [
+  "据NTB 12月30日报道，FHI当天下午更新了呼吸道感染的统计图表。FHI此前认为圣诞节前流感传播已经趋于平稳，但新数据显示住院人数又出现回升。",
+  "具体来看，第50周有596人因流感住院，第51周增加到773人，第52周（圣诞那一周）为690人。新冠方面，第51周有333人住院，第52周升到366人。RSV（呼吸道合胞病毒）住院人数较少，第51周13人，第52周24人。",
+  "FHI对NTB表示，这次只更新了图表，没有发布单独的形势报告，也没有公布死亡数字。今后的走势尚不确定，以FHI后续公布为准。",
+  "本站12月中旬曾报道过FHI对流感高峰的判断，这次数据说明流感季还没有结束。新年聚会多、人员流动大，有发烧、咳嗽等症状最好待在家里，注意洗手；老人、孕妇和有慢性病的人如果还没打流感疫苗，可以咨询所在市镇或药店。",
+  "身体不舒服需要看病，白天联系自己的fastlege；晚上和节假日可以打急诊值班电话116 117（legevakt），紧急情况打113。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB: Enda flere innlagt med influensa i førjula",
+   "https://www.adressa.no/nyheter/innenriks/i/qOR0am/enda-flere-innlagt-med-influensa-i-foerjula"
+  ]
+ ]
+},
+{
+ "slug": "norges-bank-krone-purchases-january-2027-324-mill-per-day",
+ "cat": "jingji",
+ "date": "2026-12-30",
+ "title": "Norges Bank从卖出克朗转为买入：1月每个交易日净买入324 mill. kr，此前每天卖出176 mill. kr",
+ "lead": "挪威央行Norges Bank 12月30日宣布，连续四个月卖出克朗之后，2027年1月将改为每个交易日净买入324 mill. kr。",
+ "points": [
+  "1月每个交易日净买入324 mill. kr，前四个月是净卖出",
+  "9月到12月11日期间，每个交易日净卖出176 mill. kr，前后相差约500 mill. kr/天",
+  "其中200 mill. kr是代国家买入，124 mill. kr用于央行向国家支付分红和利息",
+  "这些操作与国家预算使用石油收入、往石油基金存钱有关，不是为了影响汇率"
+ ],
+ "body": [
+  "据NTB 12月30日报道，Norges Bank当天在新闻稿中公布了1月的外汇操作安排：每个交易日将净买入相当于324 mill. kr的克朗。此前四个月，央行一直在卖出克朗。",
+  "具体来说，从9月到12月11日，Norges Bank每个交易日净卖出176 mill. kr。从卖出176 mill. kr变为买入324 mill. kr，每天的变化幅度约为500 mill. kr。",
+  "1月每天买入的324 mill. kr中，200 mill. kr是代表国家买入；剩下的124 mill. kr用于央行向国家支付分红和利息。",
+  "这类买卖克朗的操作和国家财政有关：政府在预算中使用的石油收入多少、往石油基金（Statens pensjonsfond utland）存入多少，决定了央行每月要替国家买还是卖克朗。Norges Bank通常每月月底公布下个月的安排，这些操作本身不是为了调控汇率。",
+  "本站此前报道过，2026年克朗对欧元明显走强。央行由卖转买对汇率会有什么影响，市场看法不一，本文不做预测。以上信息仅供参考，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Radio Haugaland/NTB: Norges Bank går fra kronesalg til kronekjøp",
+   "https://radioh.no/norske-bedrifter-tror-pa-svakere-vekst-kan-bety-uendret-rente/"
+  ]
+ ]
+},
+{
  "slug": "new-years-eve-snow-warning-expanded-agder-telemark-vestfold-ruter-extra-time-december-30-2026",
  "cat": "jiaotong",
  "date": "2026-12-30",
