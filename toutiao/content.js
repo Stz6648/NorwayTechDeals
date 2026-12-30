@@ -2,6 +2,130 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "new-years-eve-snow-warning-expanded-agder-telemark-vestfold-ruter-extra-time-december-30-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-30",
+ "title": "最新进展：新年夜降雪黄色预警扩大到Agder、Telemark、Vestfold和Buskerud，10:00到凌晨2:00；Ruter请乘客多留时间",
+ "lead": "昨天发布的新年夜降雪黄色预警今天扩大了范围：除了Oslo和Akershus，Buskerud、Vestfold、Telemark和Agder的大部分地区也在内。Ruter说已加派人手，请坐公交的人多留时间、出门前查行程。",
+ "points": [
+  "新进展：预警范围从Oslo、Akershus扩大到Buskerud、Vestfold、Telemark和Agder大部分地区",
+  "预警时间为12月31日10:00到1月1日02:00，一般可能下10–20厘米，局部更多；下午到晚上雪最大",
+  "Ruter和运营公司加派了人手，并与Oslo市Bymiljøetaten保持联系安排铲雪撒沙",
+  "看烟花：Østlandet和Sørlandet可能低云、下雪甚至起雾；Vestlandet、Trøndelag和北挪威不少地方天气较晴"
+ ],
+ "body": [
+  "昨天（12月29日）挪威气象研究所（Meteorologisk institutt）对Oslo、Akershus等地发布了新年夜降雪黄色预警。据NTB 12月30日报道，预警今天扩大，目前覆盖Akershus、Oslo、Buskerud、Vestfold、Telemark和Agder的大部分地区，这是和昨天相比的主要新变化。",
+  "按NTB的报道，预警时间从12月31日上午10:00持续到1月1日凌晨02:00。预计一般会下10到20厘米雪，有些地方可能更多，雪量最大的时段是下午和傍晚。气象部门也说，雪具体在哪里下得最多目前还不确定，可能出现雨夹雪或雨，最新情况以yr.no和气象研究所的预警为准。",
+  "公交方面，Ruter新闻发言人Bjørnar Skogheim表示，降雪可能让路况变得难走，建议新年夜坐公交的人预留更多时间，并随时在行程规划App里查看最新班次。Ruter说运营公司已经加派了人手，并和Oslo市负责道路的Bymiljøetaten密切联系铲雪和撒沙的安排。",
+  "开车的人也被提醒多留时间。气象学家Marek Ratajczak提到，Oslo可能出现雨雪混合的烂雪，温度在零度上下时路面容易结冰。夜里回家如果喝了酒，请提前订出租车或安排家人朋友接送，不要冒险开车。",
+  "看烟花方面，NTB报道说Østlandet大部分地区会比较阴，低云、下雪，可能有雾，午夜烟花可能看不太清；Sørlandet也偏阴。Vestlandet、Trøndelag和北挪威的不少地方天气比较晴，看烟花条件较好，Nordland部分地区可能有零星阵雪。",
+  "全国大部分地方会降温，很多地方跨年时在0℃左右或以下，只有Vestlandet、Sørlandet和Østlandet沿海可能稍高于零度。各地放烟花的时间和禁放区规定不变，请按所在市镇的公告执行。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB: Snøvarsel for Østlandet – Ruter ber reisende beregne ekstra tid",
+   "https://www.adressa.no/nyheter/innenriks/i/8PBgm2/snoevarsel-for-oestlandet-ruter-ber-reisende-beregne-ekstra-tid"
+  ],
+  [
+   "Radio Haugaland/NTB: Både grått og godt vær på årets siste dag",
+   "https://radioh.no/bade-gratt-og-godt-vaer-pa-arets-siste-dag-her-far-du-sett-fyrverkeriet/"
+  ],
+  [
+   "Varden: Utvider farevarselet for nyttårsaften",
+   "https://www.varden.no/nyheter/s/KLp0z7/utvider-farevarselet-for-nyttaarsaften"
+  ],
+  [
+   "News Minimalist (据Nettavisen): Norwegian Police Urge Safe Travel Planning for New Year's Eve Snow",
+   "https://www.newsminimalist.com/articles/norwegian-police-urge-safe-travel-planning-for-new-years-eve-snow-b1f9e213"
+  ]
+ ]
+},
+{
+ "slug": "police-general-armament-written-into-law-january-1-2027-aas-hansen",
+ "cat": "yaowen",
+ "date": "2026-12-30",
+ "title": "新年新规｜挪威警察“原则上配枪”1月1日起写进法律：自2025年7月起已普遍配枪，用枪规则不变",
+ "lead": "司法和应急部12月30日宣布，警察执勤时原则上配枪的做法从2027年1月1日起正式写入《警察法》。此前是否普遍配枪由警察总局决定。",
+ "points": [
+  "1月1日起法律规定：警察执勤时原则上配枪，但部分任务仍可不带枪执行",
+  "挪威警察自2025年7月1日起已普遍配枪，之前由警察总局（Politidirektoratet）决定",
+  "司法大臣Astri Aas-Hansen说，这也关乎警察自身安全；什么时候可以用枪的规则不变",
+  "哪些任务可以不带枪（如医院执勤、联系家属、进学校）由警察总局另定细则"
+ ],
+ "body": [
+  "挪威司法和应急部（Justis- og beredskapsdepartementet）12月30日发布新闻稿：从2027年1月1日起，警察“普遍配枪”的安排正式写进《警察法》（politiloven）。也就是说，警察在执勤时原则上要携带枪支。",
+  "挪威过去长期是警察平时不带枪的少数国家之一。根据政府的介绍，2025年5月政府提出修法，议会通过后于2025年6月20日生效，警察总局随后从2025年7月1日起实行普遍配枪。不过当时法律只是授权，是否普遍配枪由警察总局决定。",
+  "这次新规把普遍配枪本身写进法律。相关法案是政府2026年3月1日提交的Prop. 81 L（2025–2026），此前在2025年10月发出公开征求意见。",
+  "司法和应急部大臣Astri Aas-Hansen（工党）表示，这项变化也是为了保护警察自身的安全。新闻稿强调，警察可以在什么情况下使用枪支的规则没有改变，枪支仍然只应在绝对必要时使用，而且警察用枪要有完整的记录。",
+  "警察总局将另行制定细则，明确哪些勤务和任务可以不带枪完成。NTB报道举的例子包括在医院执勤、与家属联系和到学校访问等。",
+  "对普通居民来说，日常生活不会有明显变化：街上看到带枪的警察，过去一年多已经是常态。如需报警，紧急电话仍是112，非紧急情况打02800。"
+ ],
+ "sources": [
+  [
+   "Regjeringen.no: Lovfester generell bevæpning av politiet",
+   "https://www.regjeringen.no/no/aktuelt/lovfester-generell-bevapning-av-politiet/id3198626/"
+  ],
+  [
+   "Adresseavisen/NTB: Generell bevæpning av politiet lovfestes fra nyttår",
+   "https://www.adressa.no/nyheter/innenriks/i/vkOL14/generell-bevaepning-av-politiet-lovfestes-fra-nyttaar"
+  ]
+ ]
+},
+{
+ "slug": "norway-net-power-exports-down-nearly-80-percent-2026-energi-og-klima",
+ "cat": "jingji",
+ "date": "2026-12-30",
+ "title": "挪威今年电力净出口大减近80%：预计只有约5 TWh、为2019年以来最低；2月到4月和12月都是净进口",
+ "lead": "据Energi og Klima的统计，挪威今年出口的电比进口的电只多约5 TWh，去年是22.8 TWh。对瑞典连续第四年是净进口。",
+ "points": [
+  "今年电力净出口预计约5 TWh，去年为22.8 TWh，降幅接近80%，是2019年以来最低",
+  "2月、3月、4月和12月，挪威进口的电比出口的多",
+  "最大净出口对象是英国，5.7 TWh（前三年为8.6–9.9 TWh）；从瑞典净进口5.3 TWh",
+  "挪威一个正常年份大约发电157 TWh"
+ ],
+ "body": [
+  "NTB 12月30日引述能源和气候网站Energi og Klima的计算报道，挪威2026年的电力净出口（出口减去进口）预计约为5 TWh，是2019年以来最低的一年。去年挪威出口的电比进口多22.8 TWh，相比之下今年减少了接近80%。",
+  "这个结果是根据统计局SSB前11个月的数据，加上Energy-Charts网站12月的初步数字算出来的，最终数字以官方统计为准。",
+  "从月份看，今年2月、3月、4月和12月都出现了净进口，也就是说这几个月挪威从国外买进的电比卖出去的多。",
+  "从国家看，英国仍是挪威最大的净出口对象，今年约5.7 TWh，但比前三年每年8.6到9.9 TWh明显减少。挪威从瑞典则净进口了5.3 TWh，这已经是连续第四年对瑞典是净进口。",
+  "作为对比，挪威在正常年份大约生产157 TWh电，所以净出口的变化相对于总发电量并不大，但它反映了今年水库、需求和邻国电价等因素的变化。今天早上本站已报道明年Norgespris和电网费上涨的情况，可以一起参考。",
+  "以上为统计数据介绍，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB: Norges nettoeksport av strøm ned nær 80 prosent",
+   "https://www.adressa.no/nyheter/innenriks/i/ezPj0g/norges-nettoeksport-av-stroem-ned-naer-80-prosent"
+  ]
+ ]
+},
+{
+ "slug": "norway-uk-type-26-frigate-agreement-signing-april-2027-sandvik",
+ "cat": "yaowen",
+ "date": "2026-12-30",
+ "title": "挪威计划明年4月与英国签护卫舰合同：至少买5艘Type 26，英方曾估算整笔交易约100亿英镑",
+ "lead": "据NTB引述Teknisk Ukeblad报道，挪威向英国购买至少五艘新护卫舰的协议计划在2027年4月签署，国防部打算明年第一季度把方案提交议会。",
+ "points": [
+  "时间表来自国防大臣Tore O. Sandvik与英国国防大臣12月3日在Shetland会面后的联合声明",
+  "挪威2025年夏天宣布购买5艘英国Type 26护卫舰，另有第6艘的选择权",
+  "采购方案和费用框架还没有正式提交议会；英方此前估算整笔交易约100亿英镑（约127 mrd. kr）",
+  "第一艘计划2030年交付"
+ ],
+ "body": [
+  "NTB 12月30日引述技术媒体Teknisk Ukeblad（TU）报道，挪威向英国购买至少五艘新护卫舰的协议，计划在2027年4月签署。",
+  "这个时间表出自挪威国防大臣Tore O. Sandvik（工党）和英国国防大臣在12月3日于Shetland会面后发表的联合声明。挪威国防部高级顾问Brage Berglund对TU表示，计划在2027年第一季度向议会提交相关议案。",
+  "背景是：挪威在2025年夏天宣布选择英国的Type 26护卫舰，计划购买五艘，并保留再买第六艘的选择权。不过到目前为止，具体采购方案和费用框架都还没有正式提交议会审议。",
+  "英国方面此前估算整笔交易约为100亿英镑，按报道折算约127 mrd. kr；最终金额以两国政府和议会公布为准。报道还提到，前两艘原本是为英国皇家海军订造的，第一艘计划在2030年交付。",
+  "议会外交和国防委员会主席Peter Frølich（保守党）对TU表示，他原本希望进展更快，并认为给自己定死期限有风险。",
+  "这是挪威近年来最大的国防采购项目之一，后续议会审议和签约情况本站会继续关注。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB: Norge vil signere fregattavtale med britene i april",
+   "https://www.adressa.no/nyheter/innenriks/i/wd8WbP/norge-vil-signere-fregattavtale-med-britene-i-april"
+  ]
+ ]
+},
+{
  "slug": "norgespris-56-ore-grid-tariffs-rise-elvia-bkk-glitre-january-2027",
  "cat": "jingji",
  "date": "2026-12-30",
