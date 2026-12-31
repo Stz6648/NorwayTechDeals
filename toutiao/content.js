@@ -2,6 +2,102 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "king-haakon-first-new-years-speech-as-king-december-31-2026",
+ "cat": "yaowen",
+ "date": "2026-12-31",
+ "title": "最新进展：国王Haakon发表继位后首次新年致辞，开场沿用父亲常说的“亲爱的大家”，宣布明年8月在Nidarosdomen举行仪式",
+ "lead": "12月31日晚，国王Haakon VIII发表了他作为国王的第一次新年致辞。据NTB报道，他谈到感恩、不必追求完美，并宣布明年8月将在Trondheim的Nidarosdomen举行仪式，之后到全国各地巡访。",
+ "points": [
+  "开场用了“Kjære alle sammen”（亲爱的大家），这是已故国王Harald常用的问候语",
+  "致辞从Harald去年留下的问题“我为什么而感恩？”说起，主题之一是“人不必那么完美”",
+  "提到10月在Narvik见到的一位二战亲历者，以及Trondheim的Lade skole六年级学生给出的三条建议",
+  "宣布明年8月在Nidarosdomen举行仪式，之后到全国巡访，具体安排以王室公布为准"
+ ],
+ "body": [
+  "本站此前报道过新年致辞的时间安排：国王的新年致辞在12月31日19:30播出，首相Støre的新年讲话在1月1日19:30。据NTB今晚的报道，Haakon VIII的这次致辞是他继位后的第一次新年致辞。他做王储时，曾在2003年代替病休的父亲发表过一次新年致辞。",
+  "NTB报道说，国王开场用了“Kjære alle sammen”，也就是“亲爱的大家”，这是已故国王Harald经常用的问候。致辞接着回答了Harald在2025年新年致辞里留给大家的一个问题：我为什么而感恩。Haakon说，生活艰难的时候，人们也会更留意身边的好事。",
+  "致辞的另一个主题是不必苛求完美。据报道，他提到Trondheim的Lade skole六年级学生给他的三条建议：表达自己的感受、做自己、允许犯错。他还讲到10月在Narvik遇到的一位91岁老人，这位老人的母亲和双胞胎兄弟在二战时Bjerkvik遭到的袭击中遇难。",
+  "致辞也回顾了今年的一些全国性时刻，包括今年夏天“7·22”事件15周年纪念时在政府大楼外揭幕的纪念作品，以及在Oslo domkirke举行的国王葬礼。NTB指出，国王在致辞中没有直接谈到父亲的去世。",
+  "国王还宣布，明年8月将在Trondheim的Nidarosdomen举行仪式（NTB称为signing），之后会到全国各地巡访。具体日期和行程目前尚未公布，以王室官方消息为准。",
+  "据NTB引用的数据，已故国王Harald在2025年的最后一次新年致辞有创纪录的89.5万人收看。首相Støre的新年讲话将在1月1日19:30播出。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：«Kjære alle sammen»: Kong Haakon VIII i gang med sin første nyttårstale som konge",
+   "https://www.dagsavisen.no/nyheter/kjaere-alle-sammen-kong-haakon-viii-i-gang-med-sin-forste-nyttarstale-som-konge/10705689"
+  ],
+  [
+   "Dagsavisen（NTB）：Kongens nyttårstale: Man trenger ikke være så perfekt",
+   "https://www.dagsavisen.no/nyheter/kongens-nyttarstale-man-trenger-ikke-vaere-sa-perfekt/10705698"
+  ]
+ ]
+},
+{
+ "slug": "storting-vice-president-trellevik-late-reporting-share-purchases-leroy-mowi",
+ "cat": "yaowen",
+ "date": "2026-12-31",
+ "title": "议会第三副议长Ove Trellevik承认申报买股太晚：四笔交易延误登记，其中包括养殖业公司Lerøy和Mowi的股票",
+ "lead": "据NTB援引Finansavisen报道，议会第三副议长、保守党议员Ove Trellevik承认没有按期在议会利益登记册中申报买股。他本人说按现行规定这并不构成问题。",
+ "points": [
+  "他今年1月到11月的四笔买股，在12月12日议会登记册更新时没有出现，12月29日才显示",
+  "11月他买了200股Lerøy Seafood Group，约8,000 kr；今年还买了价值约30,000 kr的Mowi股票",
+  "据报道，此前一个月他参与提议暂停Karmøy至Sotra之间三文鱼养殖减产，这项减产会影响Lerøy",
+  "Trellevik承认更新登记“太慢”，但否认买股时掌握内幕信息"
+ ],
+ "body": [
+  "NTB 12月31日上午报道，议会第三副议长Ove Trellevik（保守党，H）承认，他没有在规定期限内申报自己的股票交易。挪威议员需要在议会的职务和经济利益登记册中登记持股等信息，公众可以查阅。",
+  "据报道，他今年1月到11月之间的四笔股票购买，在议会登记册12月12日更新时并没有出现，直到12月29日才可以看到。",
+  "报道说，Trellevik在11月买了200股Lerøy Seafood Group，金额约8,000 kr；今年他还买了价值约30,000 kr的Mowi股票。两家都是挪威大型三文鱼养殖公司。据NTB报道，在买入Lerøy股票前一个月，他参与提议暂停Karmøy到Sotra之间海域的三文鱼养殖减产，而这项减产会影响Lerøy。",
+  "Trellevik对Finansavisen说，他确实更新登记太慢。他表示自己曾多次因工作接触养殖业的内幕信息，但否认在买股时掌握这类信息；他还认为，按照现行规定，他在养殖业议题上的政治参与并不构成问题。",
+  "目前报道中没有提到议会或其他机构对此事作出结论。后续是否会有进一步处理，以官方消息为准，本站会继续关注。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Meldte fra om aksjekjøp for sent",
+   "https://www.dagsavisen.no/notice/10705319"
+  ]
+ ]
+},
+{
+ "slug": "vestland-icy-roads-e39-sveio-closed-dovrebanen-rail-break-moelv-lillehammer-december-31-2026",
+ "cat": "jiaotong",
+ "date": "2026-12-31",
+ "title": "跨年出行注意：Vestland多条路面结冰，E39在Sveio被打滑大货车堵住；Dovrebanen昨晚因铁轨断裂停运约两小时",
+ "lead": "据NTB报道，新年夜早上Vestland多地道路非常滑，E39在Sveio因一辆大货车打滑撞上山壁而封闭。前一晚，Dovrebanen在Moelv和Lillehammer之间因铁轨断裂停运，约800名乘客受影响。新年后全国转冷，明天开车坐车请多留时间。",
+ "points": [
+  "警方05:44接到报警：一辆大货车在Sveio的Haukås以南打滑撞上山壁，堵住双向车道，司机没有受伤",
+  "Vegtrafikksentralen说，Bergen以南路面湿滑的报告最多，包括Rv555 Bergen–Sotra、E39 Bergen–Knarvik、Stord和Sveio",
+  "12月30日晚Moelv–Lillehammer段铁轨断裂，F6和RE10受影响，约800名乘客受影响，23:30后修好",
+  "新年后全国转冷，Gol、Geilo、Hemsedal一带可能到零下10至15度；出行前请查vegvesen.no/trafikk和Vy、SJ的最新信息"
+ ],
+ "body": [
+  "据NTB 12月31日早上的报道，Vestland多地在新年夜早上出现非常滑的路面。Sørvest警区说，警方在05:44接到报警，一辆大货车在Sveio的Haukås以南结冰路面上打滑，撞上了山壁。司机没有受伤，但货车堵住了E39的两条车道。",
+  "警方行动负责人Steinar Knudsen在07:24的警方日志中说，道路上午还要封闭一段时间，现场设置了绕行标志和交通指挥人员。是否已经重新开放，请以Statens vegvesen的实时路况为准。",
+  "Bergen的Vegtrafikksentralen交通调度员Tor Evensen对NRK说，路滑的报告主要来自Bergen以南，涉及的路段包括Rv555 Bergen到Sotra、E39 Bergen到Knarvik，以及Stord和Sveio一带。",
+  "铁路方面，据NTB报道，12月30日（周三）晚上Dovrebanen在Moelv和Lillehammer之间因铁轨断裂停运。Bane NOR在晚上九点半多一点通报故障，受影响的是Vy运营的F6 Oslo–Trondheim，以及RE10 Drammen–Lillehammer。SJ新闻发言人Steinar Olsen对Adresseavisen说，共约800名乘客受影响；SJ在Moelv和Hamar之间安排了巴士接驳。故障在23:30后修复，Bane NOR当时提醒之后仍可能有延误。",
+  "天气方面，据NTB援引气象局值班气象员的预报，新年过后全国天气都会变冷，Gol、Geilo和Hemsedal等山区可能降到零下10至15度。Østlandet的降雪黄色预警持续到1月1日凌晨2:00左右。",
+  "提醒：节假日期间公共交通班次可能和平时不同，冷天和路面结冰也容易导致晚点。开车请用冬季轮胎、拉开车距；坐火车或公交前请在Vy、SJ、Ruter等官网或App查最新信息，时刻以官方为准。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Såpeglatte veier: Vogntog sperrer E39",
+   "https://www.dagsavisen.no/notice/10705254"
+  ],
+  [
+   "Romsdals Budstikke（NTB）：Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
+   "https://www.rbnett.no/nyheter/s/Xo6K5b/dovrebanen-stengt-ved-mjoesa-800-passasjerer-rammet"
+  ],
+  [
+   "Vårt Oslo：Gult farevarsel for Oslo",
+   "https://www.vartoslo.no/gult-farevarsel-kollektivtransport-meteorologisk-institutt/gult-farevarsel-for-oslo-mest-intenst/1382122"
+  ],
+  [
+   "Adresseavisen（NTB）：Godvær i nordvest og snø i sørøst på nyttårsaften",
+   "https://www.adressa.no/nyheter/innenriks/i/2v36AB/godvaer-i-nordvest-og-snoe-i-soeroest-paa-nyttaarsaften"
+  ]
+ ]
+},
+{
  "slug": "public-fireworks-new-years-eve-2026-trondheim-stavanger-bergen-kristiansand-oslo-none",
  "cat": "shenghuo",
  "date": "2026-12-31",
