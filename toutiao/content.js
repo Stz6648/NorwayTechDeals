@@ -2,6 +2,90 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "public-fireworks-new-years-eve-2026-trondheim-stavanger-bergen-kristiansand-oslo-none",
+ "cat": "shenghuo",
+ "date": "2026-12-31",
+ "title": "今晚去哪儿看公共烟花？Trondheim、Stavanger、Bergen、Kristiansand有市政烟花，Oslo今年仍然没有",
+ "lead": "NTB今天上午整理了各大城市的跨年烟花安排：组织公共烟花的市政府越来越少，但Trondheim、Stavanger、Bergen和Kristiansand今晚仍有市政烟花，Oslo则没有。",
+ "points": [
+  "Trondheim在Kristiansten festning举办，19:00放家庭烟花，午夜24:00再放一次",
+  "Stavanger午夜在9个地点同时放，包括市中心Vågen的驳船；Bergen午夜在Vågen上空放",
+  "Kristiansand午夜从Odderøya山顶放，今年花费约125,000 kr",
+  "Oslo自2020年以来没有公共烟花；Bodø、Tromsø、Ålesund靠赞助或众筹放烟花"
+ ],
+ "body": [
+  "NTB 12月31日上午的报道说，挪威组织公共烟花的市政府越来越少，但几个大城市仍然保留这个传统。想带家人看烟花、又不想自己买的读者，可以参考下面的安排，具体以当地市政府公布为准。",
+  "Trondheim市政府在Kristiansten festning举办集体跨年活动，分两场：19:00是适合带小孩的家庭烟花，午夜24:00是跨年烟花。Stavanger市政府午夜在9个地点同时燃放，包括市中心Vågen的驳船，以及Judaberg、Vikavåg、Madlatua、Vålandstårnet、Varden、Jåttåvågen、Byhaugen和Hundvåg的Østøbanen。报道说，市政府认为集中燃放可以减少私人放烟花。",
+  "Bergen市政府午夜在Vågen上空燃放，报道说Bergen大部分地区和周边市都能看到。Kristiansand今年花了约125,000 kr，午夜从Odderøya山顶燃放（据Fædrelandsvennen）。",
+  "另一些城市没有市政烟花。Oslo自2020年以来就没有公共烟花，今年也没有；2025年曾有人发起众筹想办集体烟花，但没有凑够钱。Bodø今年市政府没有拨款，但私人赞助商再次出资，在Rensåsparken延续1999年以来的传统（2024和2025年曾因经费取消）。Tromsø没有确认的市政烟花，但有民间出资的“山顶烟花”（Fjellfyrverkeri）在午夜从山上燃放。Ålesund市政府不再出钱，由众筹在Aspevågen的浮台上放烟花。",
+  "也有城市在往相反方向走：据Fredriksstad Blad报道，Fredrikstad市议会大多数议员希望从明年起全面禁止烟花。",
+  "提醒：私人放烟花一般只允许在12月31日18:00到1月1日凌晨2:00之间，不少城市的市中心和老木屋区禁放，请先查看本市规定。Østlandet今天有降雪黄色预警，去看烟花请穿暖和、出行多留时间。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Disse store byene arrangerer offentlig fyrverkeri",
+   "https://www.dagsavisen.no/nyheter/disse-store-byene-arrangerer-offentlig-fyrverkeri/10705258"
+  ]
+ ]
+},
+{
+ "slug": "nato-surveillance-aircraft-may-be-based-in-norway-orland-after-finland-missile-december-31-2026",
+ "cat": "yaowen",
+ "date": "2026-12-31",
+ "title": "最新进展：芬兰击落俄导弹事件后，北约向北方增派一架空中预警机，专家认为很可能驻扎在Trøndelag的Ørland",
+ "lead": "据芬兰广播公司Yle和NRK报道，北约将从1月初起在北方地区增派一架空中监视飞机。国防大臣Tore O. Sandvik没有透露飞机驻扎地点。",
+ "points": [
+  "北约一名高级消息人士告诉Yle，北约将增派一架监视飞机到北方地区；据NRK，这架飞机此前驻扎在希腊",
+  "背景是芬兰空军在圣诞前夕于芬兰中部击落一枚俄罗斯巡航导弹",
+  "Nupi高级分析师Per Erik Solli认为飞机很可能驻扎在Trøndelag，Ørland空军基地有专供AWACS使用的区域",
+  "国防大臣Sandvik对NRK说，不能具体谈相关评估"
+ ],
+ "body": [
+  "本站12月25日报道过，芬兰总统Stubb表示在芬兰中部被击落的不明飞行物极有可能是俄罗斯巡航导弹。NTB今天（12月31日）上午报道了新的进展：北约将向北方地区增派一架空中监视飞机。",
+  "据芬兰广播公司Yle报道，消息来自北约一名高级消息人士。NRK报道说，这架飞机此前驻扎在希腊，将从1月初开始在北方执行任务。报道说，导弹是在Pihtipudas东北约20公里的Havukkamäki一带被芬兰空军击落的，最初被认为是一架无人机。",
+  "挪威国际事务研究所（Nupi）高级分析师Per Erik Solli对NRK说，这个决定和芬兰的导弹事件有关，但他强调这“不是升级”。他认为飞机很可能会驻扎在Trøndelag，因为Ørland空军基地有专门供AWACS预警机使用的区域；他估计飞机会监视挪威、瑞典、芬兰南部和波罗的海国家的空域。",
+  "国防大臣Tore O. Sandvik（工党）没有说明飞机会驻扎在哪里，他对NRK表示不能进一步谈相关评估。飞机最终驻扎地点目前尚未确认，以官方公布为准。",
+  "对普通居民来说，这一部署属于北约的空中监视安排，不涉及民航或日常出行的变化。如有新的官方消息，本站会继续跟进。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Nato-fly kan få base i Norge etter missilhendelse i Finland",
+   "https://www.dagsavisen.no/nyheter/nato-fly-kan-fa-base-i-norge-etter-missilhendelse-i-finland/10705351"
+  ]
+ ]
+},
+{
+ "slug": "toll-road-prices-2027-oslo-fjellinjen-48-kr-rush-ev-27-kr-naf-19-billion-ryfast",
+ "cat": "jiaotong",
+ "date": "2026-12-31",
+ "title": "新年新规｜1月1日起过路费调整：Oslo高峰汽油车48 kr、电动车27 kr；NAF说明年全国过路费总额约19.4 mrd. kr",
+ "lead": "Oslo收费公司Fjellinjen已公布2027年1月1日起的新价格。汽车组织NAF此前发布的统计说，明年全国驾车人要付的过路费总额约19.4 mrd. kr，比今年约18.3 mrd. kr更多。",
+ "points": [
+  "Oslo小型车（3,500公斤以下）：汽油和插电混动平时40 kr、高峰48 kr；柴油44/52 kr；电动车21/27 kr",
+  "高峰时段为工作日06:30–09:00和15:00–17:00；有AutoPASS协议打八折，一小时内只付一次",
+  "Ryfylketunnelen（Ryfast）1月1日起涨到142.40 kr，零排放车99.68 kr",
+  "E18 Rugtvet–Langangen 1月底通车时设新收费站，普通价72 kr；新年第一个工作日是1月4日"
+ ],
+ "body": [
+  "新年开车的读者要注意过路费（bompenger）的变化。Oslo收费公司Fjellinjen网站上已列出2027年1月1日起的新价格；汽车组织NAF在12月22日发布的新闻稿中，根据Statens vegvesen的数字统计了全国情况。",
+  "Oslo的小型车（3,500公斤以下，无AutoPASS协议）新价格是：汽油车和插电混动车平时40 kr、高峰48 kr；柴油车44 kr和52 kr；电动车21 kr和27 kr；电动货车（N1）免费。高峰时段为工作日的06:30–09:00和15:00–17:00，周末、公共假日和7月没有高峰价。",
+  "有AutoPASS协议的车主可以打八折，例如电动车高峰约21.60 kr、汽油车约38.40 kr。Oslo实行“一小时规则”：在同一收费圈内一小时内只需付一次费，现在所有驾车人都适用。Fjellinjen还对有AutoPASS协议的车主设每月收费次数上限。具体以Fjellinjen公布为准。",
+  "NAF的统计说，明年全国过路费总额约19.4 mrd. kr，今年约18.3 mrd. kr。新增收费站方面，E18 Rugtvet–Langangen（Telemark）预计1月底通车时开始收费，普通价72 kr；E6 Stovhove–Øyer春季晚些时候通车后也将收费。Ryfylketunnelen（Ryfast）1月1日起涨到142.40 kr，零排放车99.68 kr，NAF说这是因为一项额外补贴结束。NAF新闻主管Ingunn Handagard对这些收费站价格提出了批评。",
+  "也有地方降价或取消收费：议会通过E18 Kristiansand–Mandal过路费减半的试点；Fosenpakka和E6 Hålogolandsbrua明年年内将停止收费。Oslo和Bergen的价格按物价调整；Tromsø因电动车（享受折扣）增多、项目变贵而上涨。E18往Oslo方向的Høviktunnelen有一条隧道管开通，但要到2028年才开始收费。",
+  "新收费站的通车和开始收费时间可能变化，请以Statens vegvesen和各收费公司公布为准。"
+ ],
+ "sources": [
+  [
+   "Fjellinjen：Tariffs and toll stations",
+   "https://www.fjellinjen.no/en/tariffs-and-toll-stations"
+  ],
+  [
+   "NTB Kommunikasjon（NAF）：Bompenger i 2027: Bilistene skal betale over 19 milliarder",
+   "https://kommunikasjon.ntb.no/pressemelding/19184862/bompenger-i-2027-bilistene-skal-betale-over-19-milliarder?publisherId=2126680&lang=no"
+  ]
+ ]
+},
+{
  "slug": "oslo-bors-2026-best-year-since-2009-up-nearly-30-percent-equinor-kongsberg",
  "cat": "jingji",
  "date": "2026-12-31",
