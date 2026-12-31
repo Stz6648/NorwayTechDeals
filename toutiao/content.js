@@ -2,6 +2,247 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "oslo-bors-2026-best-year-since-2009-up-nearly-30-percent-equinor-kongsberg",
+ "cat": "jingji",
+ "date": "2026-12-31",
+ "title": "挪威股市2026年涨近30%、为2009年以来最好的一年：主要指数收在2,190.5点，Equinor涨72%、Kongsberg涨60%",
+ "lead": "Oslo Børs主要指数（hovedindeksen）12月30日完成今年最后一个交易日，全年上涨将近30%，是2009年以来表现最好的一年。油价上涨和航运股大涨是主要推动力。",
+ "points": [
+  "12月30日主要指数微跌0.06%，收在约2,190.5点；全年涨幅接近30%，2009年那一年涨了64%",
+  "Equinor全年上涨约72%，国防军工企业Kongsberg Gruppen涨约60%；据报道航运指数全年涨幅超过一倍",
+  "布伦特原油年底接近每桶85美元，年初约60美元；报道把原因归于中东战争和霍尔木兹海峡关闭",
+  "Oslo Børs 12月31日休市，新年第一个交易日是1月4日（周一）"
+ ],
+ "body": [
+  "NTB援引商业日报DN的统计报道，Oslo Børs主要指数12月30日以微跌0.06%结束全年最后一个交易日，收在约2,190.5点。按全年计算，指数上涨接近30%，是2009年以来最好的一年。2009年是金融危机后的反弹年，当年指数涨了64%。",
+  "今年拉动股市的主要是能源股。Equinor全年上涨约72%，国防和技术企业Kongsberg Gruppen上涨约60%。另有报道援引E24的数据说，如果把分红也算进去，Equinor、Vår Energi和Aker BP的全年总回报分别约为72%、55%和31%。航运股涨得更猛，据报道航运指数全年涨幅超过111%。",
+  "油价是背景之一。报道说，布伦特原油现货价格年底接近每桶85美元，而年初只有约60美元左右。NTB把油价上涨主要归因于中东战争，以及美国和以色列2月对伊朗发动攻击后霍尔木兹海峡被关闭。",
+  "对明年，市场人士看法不一。据报道，Storebrand一位基金经理认为，Oslo Børs明年很难重复今年这样强劲的表现。股市过去的表现不代表将来，任何个股和指数都可能大起大落。",
+  "对普通人来说，股市上涨也会体现在养老金和基金上：很多人通过IPS个人养老储蓄、股票储蓄账户（aksjesparekonto）或雇主的养老金账户间接持有挪威股票。各家基金的实际收益要看具体持仓，以基金公司公布的数字为准。",
+  "Oslo Børs在12月31日（新年夜）休市，新年第一个交易日是1月4日（周一）。本文只整理公开报道，不构成投资建议。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Beste børsår siden 2009",
+   "https://www.dagsavisen.no/notice/10705087"
+  ],
+  [
+   "Radio Haugaland（NTB）：Beste børsår siden 2009",
+   "https://radioh.no/beste-borsar-siden-2009/"
+  ]
+ ]
+},
+{
+ "slug": "immigration-rules-renew-study-permit-udi-15488-per-month-progress",
+ "cat": "yimin",
+ "date": "2026-12-31",
+ "title": "移民规则｜学生居留怎么续签？学业落后不能超过一年，生活费每月至少15,488 kr，最晚到期前一个月递交",
+ "lead": "在挪威读书的非欧盟学生，学生居留一般需要按年续签。UDI网站列出了续签的几项基本条件：还有学籍、学习进度正常、钱够用，并且要按时递交。",
+ "points": [
+  "条件：仍有全日制学籍，学习进度“正常”，即落后不超过一年",
+  "生活费：每月至少15,488 kr，整个学年至少170,368 kr；只读一个学期的，2026年秋季学期77,440 kr、2027年春季学期92,928 kr",
+  "用eID办理的，最晚在居留到期前一个月完成网上登记、交费和上传材料，一般不用去警察局",
+  "到期后才申请的，不会自动保留工作等权利，还可能被户籍登记为“已迁出”"
+ ],
+ "body": [
+  "本站之前介绍过学生居留期间能打多少工、毕业后怎么申请求职居留。这篇讲中间这一步：学生居留到期了怎么续。以下内容根据UDI网站“Skal fornye: Studietillatelse”页面整理。",
+  "基本条件有三条。第一，你仍然在大学、学院、职业学校或高中有学习位置，而且是全日制学习。第二，学习进度要“正常”：UDI的说法是落后不能超过一年。页面没有写具体要拿到多少学分，学校出具的进度证明是关键材料。第三，要有足够的生活费。",
+  "生活费标准：每月至少15,488 kr，按整个学年算至少170,368 kr。如果只剩一个学期，2026年秋季学期要77,440 kr，2027年春季学期要92,928 kr。钱可以来自助学贷款、奖学金、存在挪威银行账户里的自有资金，或者几种来源加起来；在挪威打工的收入也可以计算在内。",
+  "什么时候交：UDI建议尽早办理。有eID（如BankID）的申请人，在网上登记、交申请费并上传材料即可，必须在现有居留到期前至少一个月完成，一般不需要再去警察局。用户名密码方式申请的，要预约警察局递交材料，以到警察局交材料的那天算递交日；警察局预约常常要等很久，UDI建议提前两到三个月开始办。",
+  "按时递交（到期前至少一个月）的人，在等待结果期间可以保留现有的权利，例如继续按原条件打工。如果居留过期后才申请，就不会自动保留这些权利，需要另外联系UDI申请；还可能被户籍系统（Folkeregisteret）登记为已迁出，影响看病、上学和NAV等，以后申请永居也可能更麻烦。等待期间没有有效居留卡出国，回挪威时可能遇到麻烦。",
+  "打工权利也会在续签时重新评估：只有学校认为你能兼顾学习和工作，才会继续给兼职打工的许可；学年中全职工作只在属于教学计划的一部分时才可能获准。学生居留期间不能自己开公司或做个体经营。",
+  "需要交申请费，具体金额见UDI的收费页面；所需材料以UDI的续签清单（sjekkliste）为准。本文只是概括，个人情况请以UDI官网为准。"
+ ],
+ "sources": [
+  [
+   "UDI：Skal fornye: Studietillatelse",
+   "https://www.udi.no/skal-fornye/studietillatelse/"
+  ],
+  [
+   "UDI：Want to renew: Study permit",
+   "https://www.udi.no/en/want-to-renew/study-permit/"
+  ]
+ ]
+},
+{
+ "slug": "hovikveien-gjonnes-baerum-closed-january-2-13-2027-detour-kirkeveien",
+ "cat": "jiaotong",
+ "date": "2026-12-31",
+ "title": "Bærum的Høvikveien在Gjønnes封路12天：1月2日到13日全天关闭，绕行Kirkeveien，限高3.4米",
+ "lead": "Statens vegvesen通知，Bærum的fv. 1628 Høvikveien在Gjønnes一段将从1月2日（周六）到1月13日（周三）全天封闭，用于新Gjønnes隧道工程。",
+ "points": [
+  "封闭时间：2027年1月2日至1月13日，24小时关闭",
+  "封闭路段：Høvikveien/Bærumsveien路口到Gjønneshallen旁Bærumsveien/Gjønnesjordet环岛之间",
+  "绕行路线走fv. 1428 Kirkeveien，限高3.4米，更高的车辆要另找路线",
+  "Vegvesen建议尽量坐公共交通并多留时间"
+ ],
+ "body": [
+  "Statens vegvesen 12月29日发布消息，Bærum的fv. 1628 Høvikveien在Gjønnes附近将封闭12天，从1月2日（周六）开始，到1月13日（周三）结束，期间全天24小时不能通行。",
+  "封闭的是Høvikveien与Bærumsveien交叉口，到Gjønneshallen旁边Bærumsveien/Gjønnesjordet环岛之间的一段。原因是承包商OHLA要横穿马路挖一条埋设电缆和管道的沟渠。这是新Gjønnes隧道（Gjønnestunnelen）和新路口工程的一部分，属于E18 Lysaker–Ramstadsletta项目；封路期间还会顺便做沿路的其他地面工程。",
+  "绕行路线有标志，走fv. 1428 Kirkeveien。需要注意Kirkeveien限高3.4米，超过这个高度的车辆必须改走别的路。Vegvesen预计Kirkeveien和附近其他小路车流会明显增加。",
+  "Vegvesen建议这段时间尽量乘坐公共交通，开车的人多留时间。公交是否受影响，请查看Ruter的出行信息。",
+  "实时路况可以在vegvesen.no/trafikk或“Vegvesen trafikk”App上查。施工安排可能因天气等原因调整，以Statens vegvesen公布为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen（NTB Kommunikasjon）：Høvikveien ved Gjønnes stenger i tolv dager",
+   "https://api.kommunikasjon.ntb.no/pressemelding/19188678/hovikveien-ved-gjonnes-stenger-i-tolv-dager?publisherId=17847490&lang=no"
+  ]
+ ]
+},
+{
+ "slug": "alesund-e136-sornestunnelen-night-closures-january-4-30-2027",
+ "cat": "jiaotong",
+ "date": "2026-12-31",
+ "title": "最新进展：Ålesund的E136 Sørnestunnelen 1月再次夜间封闭，1月4日起周一到周五21:00至06:00关闭，月底完工",
+ "lead": "本站12月中旬报道过Sørnestunnelen每晚封闭到12月18日。Statens vegvesen后来通知，维修工程比计划晚，1月还要继续夜间封闭，目标1月30日完工。",
+ "points": [
+  "1月4日（周一）起复工，只在周一到周五施工，1月周末不施工",
+  "每晚21:00至次日06:00封闭，关键作业时从20:00开始封；06:00到20:00开放但限速",
+  "夜间绕行fv. 536",
+  "承包商Mesta的完工期限是2027年1月30日"
+ ],
+ "body": [
+  "Ålesund的E136 Sørnestunnelen长242米，位于E136车流很大的一段。本站12月16日报道过隧道每晚封闭到12月18日。Statens vegvesen 12月21日发布的消息说，维修已进入最后阶段，但进度比计划晚，剩下的工作要在1月完成。",
+  "新的安排是：承包商Mesta AS在第一周（1月4日，周一）复工，完工期限是1月30日。1月只在周一到周五施工，周末不施工。",
+  "施工期间，隧道每晚21:00到次日06:00封闭；遇到关键作业时，会从20:00就开始封闭。白天06:00到20:00开放通行，但要降速行驶。夜间请绕行fv. 536。",
+  "这次维修已拆除了隧道自1986年通车以来一直使用的易燃拱顶。剩下的工作包括隧道外的小型地面工程和电气安装，以及隧道内新混凝土护栏后面的电缆槽、沿隧道壁的边缘收尾和安装新灯具。",
+  "Statens vegvesen的施工负责人Cecilie Hestås Hove为给道路使用者和附近居民带来的不便致歉，并说完工后隧道会更安全、以后也更方便维护。Vegvesen提醒，天气和意外情况可能影响进度，最新信息以175.no和“Vegvesen trafikk”App为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen（NTB Kommunikasjon）：Sørnestunnelen på E136 stenges om natta i januar",
+   "https://api.kommunikasjon.ntb.no/pressemelding/19182731/sornestunnelen-pa-e136-stenges-om-natta-i-januar?publisherId=17847490&lang=no"
+  ]
+ ]
+},
+{
+ "slug": "new-rules-january-2027-health-care-copayment-medicine-fees-solarium-digital-gp",
+ "cat": "shenghuo",
+ "date": "2026-12-31",
+ "title": "新年新规｜1月1日起养老院和居家服务自付标准上调，药品收费涨3.7%；明年7月起fastlege要提供Helsenorge文字问诊",
+ "lead": "卫生和护理服务部（Helse- og omsorgsdepartementet）12月18日公布了新年起生效的一批变化，涉及市政护理服务的自付标准、药品收费、日光浴店和家庭医生的数字问诊。",
+ "points": [
+  "短期住养老院等机构：每天最高自付从205 kr涨到210 kr，日间或夜间护理从115 kr涨到120 kr",
+  "家庭收入低于2G的，居家服务每月最高自付从245 kr涨到250 kr；长期住机构的免扣额从10,950 kr提高到11,500 kr",
+  "药品相关收费1月1日起上涨3.7%",
+  "2027年7月1日起，fastlege必须在Helsenorge上提供文字问诊；日光浴店4月1日起每次都要电子核验年龄"
+ ],
+ "body": [
+  "每年1月1日都有一批新规定生效。卫生和护理服务部12月18日在政府网站公布了本部门的变化清单，下面挑出和普通家庭关系较大的几项。",
+  "市政护理服务的自付费用（egenandel）上调：短期住养老院等机构，每天最高自付从205 kr涨到210 kr；只白天或只夜间在机构接受护理的，每次从115 kr涨到120 kr。长期住机构的人，计算自付时的免扣额（fribeløp）从10,950 kr提高到11,500 kr；长期住养老院、违背本人意愿被安排住双人间的，相关免扣额从52,950 kr提高到55,550 kr。家庭年收入低于2倍基本额（2G）的，居家服务每月最高自付从245 kr提高到250 kr。",
+  "药品方面，根据2027年国家预算，与药品相关的收费从1月1日起上涨3.7%。病人出行报销（pasientreiser）中的伙食、住宿、误工和里程标准也会调整，具体数字以官方公布为准。",
+  "家庭医生的数字服务：从2027年7月1日起，所有fastlege都必须通过Helsenorge提供文字问诊；自己开业的fastlege还必须提供视频问诊。对挪威语不太流利、不方便请假去诊所的人，这可能会让看医生更方便一些。",
+  "日光浴店（solarium）：从1月1日起，市政府可以向日光浴店每年收取监管费；从4月1日起，日光浴店每次都必须在顾客使用和付款前电子核验年龄，并加强对顾客的说明。另外，违反烟草法的最高处罚也提高了，一般情况可判罚款或最多六个月监禁，特别严重的最多两年。",
+  "以上是政府公布的概要，各市的具体收费和执行方式可能不同，以政府和所在市政府公布为准。"
+ ],
+ "sources": [
+  [
+   "Regjeringen：Endringar i lovar og forskrifter frå 1. januar 2027 frå Helse- og omsorgsdepartementet",
+   "https://www.regjeringen.no/no/aktuelt/endringar-i-lovar-og-forskrifter-fra-1.-januar-2027-fra-helse-og-omsorgsdepartementet/id3197592/"
+  ]
+ ]
+},
+{
+ "slug": "new-years-eve-weather-fireworks-west-clear-ostlandet-grey-colder-december-31-2026",
+ "cat": "shenghuo",
+ "date": "2026-12-31",
+ "title": "最新进展：跨年夜看烟花，西部和中部天气最好，Østlandet和南部灰蒙蒙还下雪；新年起全国转冷",
+ "lead": "气象局说，今晚全国大部分地区风小、少云，适合看烟花；但Oslo一带和南部云低、有降雪，降雪黄色预警从10:00到1月1日凌晨2:00仍然有效。",
+ "points": [
+  "Vestlandet、Møre og Romsdal、Trøndelag和北部多地天气晴好，风小",
+  "Akershus、Oslo、Buskerud、Vestfold、Telemark和Agder有降雪黄色预警，10:00到凌晨2:00，可能下10–20厘米",
+  "Østlandet云很低，看烟花可能受影响；Nordland部分地区多云有小雪",
+  "跨年后各地气温下降，很多地方降到0℃左右或以下，冷天气会持续到新年"
+ ],
+ "body": [
+  "本站昨天报道过新年夜降雪黄色预警扩大的消息。根据气象局（Meteorologisk institutt）气象员12月30日对NTB和NRK的说法，今晚的天气在全国差别很大。",
+  "好消息是，全国大部分地区跨年夜风小、云少，看烟花条件不错。Vestlandet、Møre og Romsdal、Trøndelag和北部多地预计比较晴朗；个别地方可能有雾或低云。Nordland部分地区云会多一些，有小雪，最外侧海岸有阵雪。",
+  "Østlandet情况最差。气象员Marek Ratajczak对NTB说，那里大部分地方“会非常灰暗”，云层很低。Akershus、Oslo、Buskerud、Vestfold、Telemark和Agder的降雪黄色预警从今天10:00持续到1月1日凌晨2:00，可能下10到20厘米，局部更多，下午到晚上雪最大，具体雪量仍不确定。最南部也会比较灰暗，烟花能不能看清不好说。",
+  "另一位气象员Aslaug Skålevik Valved对NRK说，跨年前后全国都会转冷，而且冷天气会延续到新年。很多地方到午夜前后气温在0℃左右或以下，只有Vestlandet、Sørlandet和Østlandet沿海还在零度以上。",
+  "出门过节请穿暖和防滑的鞋，开车要换好冬季轮胎、多留时间；放烟花要戴护目镜、遵守当地规定。最新预警请看yr.no和气象局网站，以官方发布为准。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen（NTB）：Både grått og godt vær på nyttårsaften: Her får du sett fyrverkeriet",
+   "https://www.dagsavisen.no/nyheter/bade-gratt-og-godt-vaer-pa-nyttarsaften-her-far-du-sett-fyrverkeriet/10704727"
+  ],
+  [
+   "Klar Tale：Mange får fint vær på nyttårsaften",
+   "https://www.klartale.no/norge/mange-far-fint-vaer-pa-nyttarsaften/10704447"
+  ]
+ ]
+},
+{
+ "slug": "e6-verdal-new-truck-rest-area-opens-january-1-2027-gramyra-closes",
+ "cat": "jiaotong",
+ "date": "2026-12-31",
+ "title": "E6上大货车司机注意：Verdal新的公共过夜休息区1月1日开放，Levanger的Gråmyra不再是公共休息区",
+ "lead": "Statens vegvesen通知，E6上的公共过夜休息区（døgnhvileplass）新年起从Levanger的Gråmyra搬到Verdalsøra，有15个大车车位，明年还会加装电动卡车充电。",
+ "points": [
+  "1月1日开放，地址Jupitervegen 12，在Verdal市中心南边",
+  "15个重型车辆车位，有休息室、厨房角、两个带淋浴的厕所（一个无障碍）、免费wifi和清车顶积雪的坡道",
+  "电动卡车充电计划在2027年春夏建成",
+  "Gråmyra的合同年底到期，那里以后不再属于公共休息区"
+ ],
+ "body": [
+  "Statens vegvesen 12月29日发布消息，E6上的公共过夜休息区从1月1日起由Levanger的Gråmyra搬到Verdalsøra。这类休息区供长途货车司机按规定休息、过夜使用。",
+  "新休息区地址是Jupitervegen 12，就在Verdal市中心南边，和Verdal Storbilvask洗车场相连，有15个重型车辆车位。新服务楼里有一个六个座位的休息室、可以加热食物和洗碗的厨房角，还有两个带淋浴的厕所，其中一个是无障碍的。整个场地有免费wifi和零食售卖机，还有一个方便清理车顶积雪的坡道。",
+  "电动卡车充电设施计划在2027年春季或夏季建成。休息区由Transporteiendom AS运营，该公司在E6 Åsen到Verdal之间休息区的公开招标中胜出，合同为期十年，可再延长两次各一年。",
+  "原来的Gråmyra休息区和Statens vegvesen的合同年底到期，以后不再属于公共休息区网络。",
+  "Statens vegvesen项目负责人Per Fladvad说，对把道路当工作场所的司机来说，好的休息条件很重要；以后司机可以一边休息一边充电，让电动卡车跑长途更方便。具体开放和设施情况以Statens vegvesen公布为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen（NTB Kommunikasjon）：Ny døgnhvileplass åpner i Verdal 1. januar",
+   "https://api.kommunikasjon.ntb.no/pressemelding/19188808/ny-dognhvileplass-apner-i-verdal-1-januar?publisherId=17847490&lang=no"
+  ]
+ ]
+},
+{
+ "slug": "guxue-shanhaijing",
+ "book": "山海经",
+ "fanti": {
+  "name": "山海經",
+  "hook": "九尾狐、精衛鳥，最早出自哪本書？",
+  "quotes": [
+   "有鳥焉，其狀如烏，文首、白喙、赤足，名曰精衛。",
+   "夸父與日逐走，入日。渴，欲得飲，飲於河、渭；河、渭不足，北飲大澤。",
+   "刑天與帝至此爭神，帝斷其首，葬之常羊之山。乃以乳為目，以臍為口，操干戚以舞。",
+   "有獸焉，其狀如狐而九尾，其音如嬰兒，能食人；食者不蠱。"
+  ]
+ },
+ "cat": "guxue",
+ "date": "2026-12-31",
+ "title": "古书一页｜《山海经》：九尾狐、精卫鸟，最早出自哪本书？",
+ "lead": "《山海经》是一部记载山川、物产、远方国度和神话传说的奇书，书里有会说话的怪兽、长着九条尾巴的狐狸、填海的小鸟和追太阳的巨人。它既像古代的地理志，又像神话故事集。一句话概括：一部“上古地理加神话”的百科全书。",
+ "points": [
+  "作者朝代：作者不详。旧说是大禹、伯益所作，现在一般不采信；多数学者认为是战国到西汉初年由不同的人陆续写成，西汉刘向、刘歆父子整理校定",
+  "篇幅：今本18篇，分为《山经》5篇（又称《五藏山经》）和《海经》13篇，约3万多字",
+  "主要内容：按方位记录各地山水、矿产、动植物、怪兽和祭祀，以及海外各国的奇异人物和精卫、夸父、刑天等神话",
+  "最有名的一句：精卫“常衔西山之木石，以堙于东海”"
+ ],
+ "body": [
+  "【浓缩成五句话】一、一座山接一座山：《山经》按南、西、北、东、中五个方向，一座座记下山名、距离、河流、矿产和草木。二、怪兽大集合：几乎每座山都有奇特的鸟兽，写法通常是“像什么，有什么特征，叫声像什么，吃了有什么作用”。三、远方奇国：《海经》记录了“羽民国”“长臂国”“一目国”等海外国度，人长得各不相同。四、神话的源头：精卫填海、夸父逐日、刑天舞干戚、西王母等故事，都能在这本书里找到最早或很早的记载。五、古人的世界观：它反映了先民对山川、物产、鬼神的认识，也保存了很多上古的祭祀和巫术内容。",
+  "【名句】有鸟焉，其状如乌，文首、白喙、赤足，名曰精卫。（《北山经》）——有一种鸟，样子像乌鸦，头上有花纹，白嘴红脚，名叫精卫。书里接着说，它是炎帝的小女儿女娃，在东海游玩时淹死，化成这只鸟，常常衔来西山的树枝石子，要把东海填平。",
+  "【名句】夸父与日逐走，入日。渴，欲得饮，饮于河、渭；河、渭不足，北饮大泽。（《海外北经》）——夸父和太阳赛跑，一直追到太阳落下的地方。他口渴想喝水，喝干了黄河和渭水还不够，又往北去喝大泽的水。后面写他半路渴死，丢下的手杖变成了一片桃林（邓林）。",
+  "【名句】刑天与帝至此争神，帝断其首，葬之常羊之山。乃以乳为目，以脐为口，操干戚以舞。（《海外西经》）——刑天和天帝争夺神位，被天帝砍掉了头，埋在常羊山。没有头的刑天就把双乳当眼睛、肚脐当嘴巴，拿着盾牌和大斧继续挥舞。后来陶渊明写诗称赞“刑天舞干戚，猛志固常在”。",
+  "【名句】有兽焉，其状如狐而九尾，其音如婴儿，能食人；食者不蛊。（《南山经》）——青丘山上有一种野兽，样子像狐狸，却长着九条尾巴，叫声像婴儿，会吃人；人要是吃了它的肉，就不会中邪毒。这就是后来故事里常见的“九尾狐”的早期形象。",
+  "【书里的小故事】东晋学者郭璞为《山海经》作注，还配了图赞。郭璞在序里说，世人常觉得这本书荒诞，那是因为自己见识不够，天下之大，本来就有许多我们没见过的东西。后来陶渊明读了这本书和书中的图，写下十三首《读山海经》诗，其中“精卫衔微木，将以填沧海”一句流传很广。历代还有不少人给《山海经》画图，原来的古图已经失传，今天看到的多是明清以后的版本。",
+  "【适合谁读、怎么读】适合喜欢神话、奇幻故事和中国传统文化的人，也适合给孩子讲睡前故事。原文很短，一条一条的，不必从头读到尾，可以先挑精卫、夸父、刑天、九尾狐这些熟悉的条目看。建议找带插图和白话注释的版本，配合郭璞注或清代郝懿行的《山海经笺疏》对照，不要把书里的地理当成真实地图。"
+ ],
+ "sources": [
+  [
+   "维基百科：山海经",
+   "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E7%BB%8F"
+  ],
+  [
+   "中国哲学书电子化计划：《山海经》原文",
+   "https://ctext.org/shan-hai-jing/zh"
+  ]
+ ]
+},
+{
  "slug": "parking-fines-increase-over-20-percent-january-1-2027-810-kr",
  "cat": "jiaotong",
  "date": "2026-12-30",
