@@ -2,6 +2,125 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "kindergarten-strike-862-employees-january-4-compulsory-mediation-january-6-2027",
+ "cat": "shenghuo",
+ "date": "2027-01-01",
+ "title": "最新进展：私立幼儿园罢工周一扩大到66家、862人；双方1月6日被叫到国家调解员处强制调解",
+ "lead": "雇主组织NHO Geneo今天（1月1日）发布消息，确认私立幼儿园罢工下周一（1月4日）按计划扩大。新的情况是：双方已被要求1月6日到国家调解员（Riksmekleren）处参加强制调解。",
+ "points": [
+  "1月4日（周一）起再有214名员工罢工，涉及44家幼儿园，其中14家是第一次被波及",
+  "扩大后共约862名员工、66家幼儿园罢工，涉及FUS、Velle、Frelsesarmeen和一些独立幼儿园",
+  "NHO Geneo邀请工会1月5日再见面；1月6日双方被叫去Riksmekleren强制调解",
+  "工会和雇主公布的新增人数略有不同（214人和216人），以幼儿园正式通知为准"
+ ],
+ "body": [
+  "这场罢工从12月8日开始，由Fagforbundet、Utdanningsforbundet和Delta三家工会发起，针对雇主组织NHO Geneo旗下的私立幼儿园。本站12月29日报道过，双方在圣诞到新年之间的会谈没有谈出结果。今天NHO Geneo发布的消息带来两点新进展：确认罢工周一扩大，以及1月6日的强制调解。",
+  "按NHO Geneo的说法，1月4日起再有214名员工加入罢工，涉及44家幼儿园，其中14家此前没有受影响。扩大后，罢工总人数约为862人，分布在66家幼儿园，所有者包括FUS、Velle、Frelsesarmeen（救世军）以及一些独立幼儿园。工会方面12月发布的数字是新增216人，两边数字略有出入，本站照录两方说法。",
+  "NHO Geneo说，它已邀请工会1月5日再开一次会；此外，双方已被叫到国家调解员处，1月6日参加强制调解（tvungen mekling）。NHO Geneo幼儿园行业主管Torbjørn Sølsnæs表示，工会选择继续罢工令人遗憾。",
+  "争议的核心仍然是养老金。工会12月21日提出一个带投资选择的“混合型养老金”方案，认为这样既接近雇主想要的缴费型养老金，又能保证终身领取。NHO Geneo则拒绝把混合型养老金写进协议，希望由各幼儿园自己选择养老金方案；它还引用数据说，FUS现行养老金成本约占工资的12.1%，而国家给的养老金补贴最高为11%。",
+  "对家长来说，最实际的是：新年后第一周，孩子所在的幼儿园是否停课或只提供部分照看，要看幼儿园和工会的正式通知。新增罢工的完整名单本站尚未查到。1月5日和6日的会谈结果如何，本站会继续关注，这里不作预测。"
+ ],
+ "sources": [
+  [
+   "NHO Geneo：Barnehagestreiken trappes opp: Over 850 barnehageansatte i streik（2027年1月1日）",
+   "https://www.nhogeneo.no/artikler/2026/barnehagestreiken-trappes-opp-over-850-barnehageansatte-i-streik"
+  ],
+  [
+   "Fagforbundet/NTB：Forslag til løsning på barnehagestreiken（2026年12月21日）",
+   "https://kommunikasjon.ntb.no/pressemelding/19184895/forslag-til-losning-pa-barnehagestreiken?lang=no"
+  ]
+ ]
+},
+{
+ "slug": "tourist-tax-starts-tromso-lyngen-vagan-january-1-2027-longyearbyen-april",
+ "cat": "shenghuo",
+ "date": "2027-01-01",
+ "title": "游客过夜费今天起开收：Tromsø、Lyngen、Vågan率先执行；Longyearbyen定了4月1日起收房价3%、邮轮乘客每人180 kr",
+ "lead": "挪威的“besøksbidrag”（游客过夜费）从今天（1月1日）起进入实际收费阶段，第一批是Tromsø、Lyngen和Vågan。Svalbard的Longyearbyen也已公布正式方案，4月1日开始收。",
+ "points": [
+  "1月1日起Tromsø、Lyngen、Vågan开始对过夜游客收费，费用一般加在住宿账单上",
+  "Vega和Lofoten的Vestvågøy、Flakstad、Moskenes、Værøy、Røst计划今年开始，Senja的开始日期由市政府另行公布",
+  "Longyearbyen 4月1日起：过夜按房价收3%，邮轮上下船乘客每人180 kr",
+  "另有邮轮费：旅游热点最多可按每名乘客每24小时收50 kr"
+ ],
+ "body": [
+  "本站此前报道过多个市获批征收游客过夜费，今天是制度真正开始收钱的第一天。据英文媒体The Local 12月底整理的新年变化清单，Tromsø、Lyngen和Vågan（Lofoten的Svolvær一带）从1月1日起开始收取；Vega以及Lofoten的Vestvågøy、Flakstad、Moskenes、Værøy、Røst计划从今年开始；Senja还没有定下开始日期，由市政府另行公布；Geiranger所在的Stranda今年不收。",
+  "这项费用按住宿价格的一定比例收取，通常直接算进酒店、露营地等住宿的账单，由住宿经营者代收，收入归当地市政府，用于维护游客常用的公共设施。各地比例以市政府规定为准，The Local提到一般在3%左右。",
+  "Svalbard不适用大陆的法律，政府另外为Longyearbyen定了规定。司法与应急部12月18日发布消息：从2027年4月1日起，在Longyearbyen过夜的游客要付住宿价格的3%；邮轮乘客在Longyearbyen上船或下船，每人付180 kr。收入归Longyearbyen地方政府（lokalstyre），用于维护、投资和旅游服务。司法与应急大臣Astri Aas-Hansen表示，这是让游客一起分担基础设施的费用。本站12月18日报道时这些金额和日期尚未确认，现在已经由官方公布。",
+  "另外，从今年起，旅游热点地区也可以对邮轮乘客收费，上限为每名乘客每24小时50 kr，比政府最初提出的100 kr减半。",
+  "对在挪威生活的华人来说：如果今年打算带亲友去Tromsø看极光、去Lofoten或Svalbard旅行，订酒店时可以留意账单上是否多了一项besøksbidrag。具体比例、开始日期和免收情况，以各市政府和住宿方的说明为准。"
+ ],
+ "sources": [
+  [
+   "The Local：New tourist taxes and pricier electric cars: What changes in Norway in January 2027",
+   "https://www.thelocal.no/20261229/new-tourist-taxes-and-pricier-electric-cars-what-changes-in-norway-in-january-2027"
+  ],
+  [
+   "Regjeringen.no：Økt bidrag fra turister som besøker Longyearbyen（2026年12月18日）",
+   "https://www.regjeringen.no/no/aktuelt/okt-bidrag-fra-turister-som-besoker-longyearbyen/id3197953/"
+  ]
+ ]
+},
+{
+ "slug": "china-norway-tax-treaty-applies-january-1-2027-dividends-5-10-percent",
+ "cat": "zhongbei",
+ "date": "2027-01-01",
+ "title": "中挪新税收协定今天起执行：股息预提税最高5%或10%，利息和特许权使用费最高10%，取代1986年旧协定",
+ "lead": "中国和挪威2023年在Oslo签署的新避免双重征税协定及议定书，已于2026年6月16日生效，从今天（2027年1月1日）起开始的纳税年度正式适用。",
+ "points": [
+  "新协定2023年5月12日在Oslo签署，全面修订1986年的旧协定",
+  "适用于2027年1月1日或以后开始的纳税年度取得的所得",
+  "股息：直接持股至少25%并持有满365天的公司最高5%，其他情况最高10%；利息、特许权使用费最高10%",
+  "新增“主要目的测试”等反避税条款；Norges Bank和政府全球养老基金等政府机构的利息所得可免税"
+ ],
+ "body": [
+  "据中国国家税务总局2026年8月发布的政策解读，《中华人民共和国政府和挪威王国政府对所得消除双重征税和防止逃避税的协定》及议定书于2023年5月12日在Oslo签署，是对1986年旧协定的全面修订。双方完成国内程序后，协定于2026年6月16日生效，适用于2027年1月1日或以后开始的纳税年度取得的所得——也就是从今天开始。",
+  "协定在中国方面适用于个人所得税和企业所得税；在挪威方面适用于国家、郡和市的所得税，大陆架石油活动的相关税，以及对非居民艺人报酬征收的税。",
+  "预提税方面：股息的受益所有人如果是公司，并且在包括付款日在内的365天里直接持有付款公司至少25%的资本，来源国征税不超过股息总额的5%；其他情况不超过10%。利息和特许权使用费一般都不超过10%。政府和政府全资或主要持股的机构取得的利息可以在来源国免税，挪威方面列出的包括Norges Bank、政府全球养老基金和出口信贷机构GIEK，中国方面包括中国人民银行、国家开发银行、中国进出口银行、中投公司和丝路基金等。",
+  "常设机构方面：建筑、安装工地持续超过12个月构成常设机构；通过员工提供服务（包括咨询），在任何12个月内累计超过183天也构成常设机构；海上勘探开采活动在12个月内超过30天即构成常设机构。新协定还加入了“主要目的测试”（PPT）等反避税条款：如果获取协定优惠是某项安排的主要目的之一，可能被拒绝给予优惠。",
+  "这份协定主要影响在两国之间投资、做生意或跨境提供服务的公司和个人，比如在挪威的华人企业从中国子公司分红，或中国企业在挪威承接项目。个人的具体纳税情况差别很大，涉及实际申报请以两国税务机关的规定和专业税务顾问的意见为准，本文不构成税务或投资建议。"
+ ],
+ "sources": [
+  [
+   "国家税务总局江苏省税务局：关于中挪税收协定及议定书生效执行公告的解读（2026年8月10日）",
+   "https://jiangsu.chinatax.gov.cn/art/2026/8/10/art_23638_9441.html"
+  ],
+  [
+   "KPMG：China: Protocol to income tax treaty with Norway enters into force（2026年10月）",
+   "https://kpmg.com/us/en/taxnewsflash/news/2026/10/tnf-china-protocol-to-income-tax-treaty-with-norway-enters-into-force.html"
+  ]
+ ]
+},
+{
+ "slug": "ryanair-cuts-all-oslo-gardermoen-routes-end-march-2027-airport-charges",
+ "cat": "jiaotong",
+ "date": "2027-01-01",
+ "title": "订春季机票注意：Ryanair宣布3月底起停飞Gardermoen全部航线，涉及Katowice、London-Stansted和Vilnius",
+ "lead": "廉价航空Ryanair在12月23日宣布，从2027年3月底起取消所有进出Oslo Gardermoen的航班，理由是机场收费上涨。打算春天以后坐Ryanair出行的人需要留意。",
+ "points": [
+  "Ryanair说将从2027年3月底起停飞Gardermoen，共3条航线、约36.5万个座位",
+  "涉及的航线是Katowice、London-Stansted和Vilnius",
+  "Ryanair称Avinor计划2027年再涨11%收费，自2022年以来每位出发旅客多收107 kr",
+  "两个来源都没有提到Avinor或政府的回应，也没有提到其他挪威机场受影响"
+ ],
+ "body": [
+  "据Ryanair 2026年12月23日发布的新闻稿，以及英文媒体The Local 12月28日的报道，Ryanair将从2027年3月底（夏季航季开始时）起取消全部进出Oslo Gardermoen的航班。Ryanair说，这涉及3条航线和约36.5万个低价座位，运力将转到它认为“更有竞争力”的机场，新闻稿点名Bratislava、Dublin和Tirana。",
+  "目前受影响的是Gardermoen往返Katowice、London-Stansted和Vilnius的航线。对在挪威生活的人来说，最直接的影响是这几条航线在春夏季可能少了一个低价选择。如果已经订了3月底以后的Ryanair航班，请留意航空公司的通知，改签或退款按航空公司规定和欧盟旅客权利规则处理，以官方说明为准。",
+  "Ryanair给出的理由是机场收费：它称机场运营方Avinor计划在2027年再把收费提高11%，而自2022年以来，Gardermoen每位出发旅客的收费已经增加了107 kr，涨幅约75%。Ryanair还批评政府把航空旅客税下调28%后，Avinor没有把这部分降幅让给旅客，并称Gardermoen的客流还没有回到疫情前水平。以上都是Ryanair一方的说法。",
+  "本站查到的这两个来源都没有包含Avinor或政府的回应，也没有提到Ryanair在其他挪威机场的航线是否受影响。具体停飞日期和航线安排，以Ryanair官方公布为准。"
+ ],
+ "sources": [
+  [
+   "Ryanair：Ryanair cuts all Oslo Gardermoen flights from March 2027 due to surging airport charges（2026年12月23日）",
+   "https://corporate.ryanair.com/news/ryanair-cuts-all-oslo-gardermoen-flights-from-march-2027-due-to-surging-airport-charges/"
+  ],
+  [
+   "The Local：Ryanair to cut all Oslo Gardermoen flights in 2027（2026年12月28日）",
+   "https://www.thelocal.no/20261228/ryanair-to-cut-all-oslo-gardermoen-flights-in-2027"
+  ]
+ ]
+},
+{
  "slug": "new-years-night-2027-police-fireworks-fights-oslo-lillestrom-trondheim",
  "cat": "yaowen",
  "date": "2027-01-01",
