@@ -2,6 +2,97 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "store-new-years-speech-2027-health-reform-eldrekraften-listhaug-reaction",
+ "cat": "yaowen",
+ "date": "2027-01-01",
+ "title": "首相Støre新年讲话几乎全讲医疗：邀请各党谈“医疗改革”，提出把“老龄浪潮”改叫“老年力量”；Listhaug批评没提移民和物价",
+ "lead": "首相Jonas Gahr Støre今晚（1月1日）发表新年讲话，据NTB报道，讲话几乎全部围绕医疗卫生。他承认病人等待太久、在不同机构之间被推来推去，并邀请议会各党一起谈医疗改革。",
+ "points": [
+  "Støre说自1950年以来挪威人平均寿命增加了12年，希望不再用“eldrebølgen（老龄浪潮）”，改称“eldrekraften（老年力量）”",
+  "他对医护人员说“挪威需要你们”，政府方向是多花钱在固定编制上，少用临时工和外包人员",
+  "政府正在准备医疗改革，目标是让医疗服务衔接更好、治疗更快、选择更多，并邀请议会所有政党参与",
+  "进步党（Frp）党首Sylvi Listhaug批评讲话没提移民和融入，也没谈经济、利率和生活成本"
+ ],
+ "body": [
+  "按照惯例，首相在1月1日晚上发表新年讲话。据NTB（经Dagsavisen转载）报道，Støre今年的讲话几乎全部放在医疗卫生上。他以去年探望Bergen的Haukeland大学医院烧伤科病人的经历开场，说那是过去一年里他最难忘的会面之一。",
+  "Støre提到，自1950年以来挪威人的预期寿命增加了12年。他表示，应该告别“老龄浪潮”（eldrebølgen）这个说法，把越来越多的老年人看作“老年力量”（eldrekraften）。",
+  "对医护人员，他说“挪威需要你们”，并表示理解预算有限带来的挫败感。报道提到，议会不久前通过了一份到2040年的医护人员规划（helsepersonellplan），政府的方向是把更多钱用于固定编制，减少对临时工和外包人员的依赖。",
+  "Støre也承认医疗系统存在问题：病人和家属在不同治疗地点之间被转来转去，等候预约的时间太长，病历不好查。他说政府正在准备一项医疗改革（helsereform），目标是服务衔接更好、治疗更快、病人有更多选择，并邀请议会所有政党加入讨论。改革的具体内容目前尚未公布，以政府正式文件为准。",
+  "讲话中Støre还感谢了去年8月28日去世的国王Harald，并向国王Haakon、王后Mette-Marit和王室致以问候。",
+  "反对党方面，据NTB报道，进步党党首Sylvi Listhaug在Facebook上批评这篇讲话，说Støre完全没提移民和融入问题，也没谈经济、利率和生活成本。她同意告别“老龄浪潮”的说法，也赞同感谢医护人员，但认为工党政府的政策正是医护人员工作辛苦的原因之一。本站如实转述双方说法，不作评判。"
+ ],
+ "sources": [
+  [
+   "Dagsavisen/NTB：Støre med helsebudskap i nyttårstalen（2027年1月1日）",
+   "https://www.dagsavisen.no/nyheter/store-med-helsebudskap-i-nyttarstalen-dette-ma-vi-gjore-noe-med/10706237"
+  ],
+  [
+   "Dagsavisen/NTB：Listhaug om nyttårstalen（2027年1月1日）",
+   "https://www.dagsavisen.no/nyheter/listhaug-om-nyttarstalen-ikke-et-ord-om-innvandring-og-integrering/10706270"
+  ]
+ ]
+},
+{
+ "slug": "zelensky-norway-7-billion-euro-defence-2027-osce-nb8-ceasefire-exchange-january-1-2027",
+ "cat": "yaowen",
+ "date": "2027-01-01",
+ "title": "最新进展：泽连斯基说与Støre通话后，挪威2027年将为乌克兰防务拨70亿欧元；圣诞第二轮48小时停火今晚22:01结束",
+ "lead": "乌克兰总统泽连斯基1月1日表示，在与首相Støre通话后，挪威2027年将拨出70亿欧元专门用于乌克兰防务。挪威政府尚未公布这一数字的细节，以挪威官方公布为准。",
+ "points": [
+  "据乌克兰媒体UNN和LB.ua转述，泽连斯基说挪威2027年对乌军事支持不低于2026年",
+  "挪威从1月1日起担任欧安组织（OSCE）轮值主席国，外交大臣Espen Barth Eide任主席；泽连斯基还祝贺挪威接任北欧-波罗的海八国（NB8）主席",
+  "俄乌圣诞期间第二轮48小时停火挪威时间今晚22:01结束，双方互相指责对方违反停火",
+  "最后一轮停火安排在东正教圣诞节期间（1月6日至8日），乌方说届时双方各约500名战俘可能交换"
+ ],
+ "body": [
+  "据乌克兰通讯社UNN和新闻网站LB.ua 1月1日报道，泽连斯基在与挪威首相Jonas Gahr Støre通话后表示，挪威2027年将拨出70亿欧元用于乌克兰防务，并说挪威明年的军事支持不会低于今年。报道还提到挪威在美国武器采购机制PURL、防空和能源方面的援助。需要说明的是，本站目前看到的只是乌方的说法，挪威政府尚未发布相应公告，具体金额和构成以挪威政府公布为准。",
+  "通话中，双方还谈到“乌克兰-北欧波罗的海八国”合作形式。泽连斯基祝贺挪威接任NB8主席，并提到挪威今年担任欧安组织主席国，乌克兰问题会是其重点之一。",
+  "本站12月26日曾报道，欧安组织在维也纳紧急会议上就未来四年的主席国安排达成一揽子方案：挪威2027年、阿塞拜疆2028年、奥地利2029年、亚美尼亚2030年。据乌方报道，挪威已从1月1日起接任，由外交大臣Espen Barth Eide担任轮值主席。",
+  "停火方面，据NTB-AFP（经Adresseavisen转载）报道，由美国促成的三轮48小时停火中的第二轮于周三晚上开始，挪威时间今晚22:01结束。乌克兰总参谋部说，截至周五上午俄方违反停火超过5,700次，周五有6名平民死亡、15人受伤；俄方则说乌方违反停火超过4,000次，但也承认前线交火总体减少。",
+  "报道说，双方周四各交换了350名战俘，停火开始以来共交换约1,400名士兵。最后一轮停火安排在东正教圣诞节期间，即1月6日至8日；乌方谈判代表Davyd Arakhamia说，预计1月7日前后双方各约500名战俘会被交换。停火后局势如何发展，本站不作预测。"
+ ],
+ "sources": [
+  [
+   "UNN：Norway will allocate 7 billion euros for Ukraine's defense in 2027（2027年1月1日）",
+   "https://unn.ua/en/news/norway-will-allocate-7-billion-euros-for-ukraines-defense-in-2027-zelenskyy"
+  ],
+  [
+   "LB.ua：Norway to allocate 7 billion for Ukraine's defence in 2027（2027年1月1日）",
+   "https://en.lb.ua/news/2027/01/01/57202_norway_allocate_7_billion.html"
+  ],
+  [
+   "Adresseavisen/NTB：Flere brudd på skjør våpenhvile i Ukraina（2027年1月1日）",
+   "https://adressa.no/nyheter/utenriks/i/j3z6e9/flere-brudd-paa-skjoer-vaapenhvile-i-ukraina"
+  ]
+ ]
+},
+{
+ "slug": "kristiansand-e39-gartnerlokka-kolsdalen-works-resume-january-4-2027-mollevannsveien-havnegata",
+ "cat": "jiaotong",
+ "date": "2027-01-01",
+ "title": "Kristiansand开车注意：E39 Gartnerløkka–Kolsdalen工地1月4日复工，Møllevannsveien将禁止穿行约六周，Havnegata改道并缩成单车道",
+ "lead": "Statens vegvesen 12月22日发布的工程通报说，Kristiansand的E18/E39 Gartnerløkka–Kolsdalen项目圣诞新年期间停止高噪音施工，1月4日（周一）恢复；1月还有几处交通调整。",
+ "points": [
+  "12月21日至1月3日不进行打钻、打桩等高噪音施工，1月4日起恢复",
+  "Samsen附近的Møllevannsveien 1月将禁止穿行车辆，工期约六周，路边停车位取消，送货车辆仍可进入",
+  "Havnegata将改道并缩窄为一条车道；Havnegata附近1月可能有夜间打钻",
+  "具体日期尚未公布，以Statens vegvesen通知和现场标志为准"
+ ],
+ "body": [
+  "E18/E39 Gartnerløkka–Kolsdalen是Kristiansand市区的大型公路项目。Statens vegvesen在12月22日发布的1月工程通报中说，为了让附近居民过节，12月21日至1月3日期间不进行高噪音施工；1月4日周一是新年后的第一个正常工作日，打钻、打桩等作业从这天起恢复。",
+  "交通方面，最需要注意的是Samsen附近的Møllevannsveien。通报说，这条路1月将对穿行车辆关闭，工期约六周，路边停车位也会取消，但送货车辆仍可通行。按照区域规划，这条路今后不会再对普通汽车恢复开放。",
+  "另外，Havnegata将被改道，并缩窄为一条车道。通报没有给出具体日期和绕行路线，开车经过这一带的人最好预留时间，并留意现场标志。",
+  "Havnegata附近1月还可能有夜间打钻作业，时间尚未确定。Statens vegvesen说会提前用短信通知受影响的居民，并为他们提供临时住处。",
+  "以上安排来自12月22日的通报，实际封路日期和时间以Statens vegvesen后续通知和现场标志为准。"
+ ],
+ "sources": [
+  [
+   "Statens vegvesen：Statusoppdatering – januar 2027（E39 Gartnerløkka–Kolsdalen，2026年12月22日）",
+   "https://www.vegvesen.no/vegprosjekter/europaveg/e39gartnerlokkakolsdalen/nyhetsarkiv/statusoppdatering---januar-2027"
+  ]
+ ]
+},
+{
  "slug": "kindergarten-strike-862-employees-january-4-compulsory-mediation-january-6-2027",
  "cat": "shenghuo",
  "date": "2027-01-01",
