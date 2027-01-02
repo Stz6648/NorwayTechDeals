@@ -2,6 +2,122 @@
 // 规则：用自己的话写摘要和解读，不整段翻译原文；每篇必须附原文链接；配图只用自己拍的或已授权的。
 module.exports = [
 {
+ "slug": "middle-east-airspace-closed-flights-cancelled-dubai-british-airways-january-2-2027",
+ "cat": "jiaotong",
+ "date": "2027-01-02",
+ "title": "中东多国空域关闭、航班大面积取消：Dubai机场约118个航班取消，British Airways停飞Tel Aviv、Amman、Dubai和Doha",
+ "lead": "美国和以色列周六凌晨再次空袭伊朗后，中东航空交通陷入混乱。据NTB转发的路透社和法新社消息，伊朗、伊拉克、以色列、约旦、黎巴嫩和叙利亚上空周六上午几乎没有民航飞机。经中东转机回挪威或出发的旅客要特别留意航班状态。",
+ "points": [
+  "据Flightradar24数据，周六上午伊朗、伊拉克、以色列、约旦、黎巴嫩和叙利亚上空基本清空",
+  "阿联酋空域一度部分关闭，Dubai机场约118个航班取消，约占当天航班的20%；Tel Aviv的Ben Gurion机场约85个航班取消",
+  "British Airways取消了当天飞往Tel Aviv、Amman、Dubai和Doha的航班，说正在联系旅客安排其他行程",
+  "沙特King Abdulaziz国际机场也有60多个进出港航班受影响；恢复时间尚未公布，以航空公司通知为准"
+ ],
+ "body": [
+  "据NTB周六中午转发的路透社消息，美国和以色列1月1日夜间到2日凌晨对伊朗发动新一轮联合打击后，中东大片空域被关闭。航班追踪网站Flightradar24显示，周六上午伊朗、伊拉克、以色列、约旦、黎巴嫩和叙利亚上空几乎看不到民航飞机。",
+  "中东主要转机枢纽也受到冲击。Dubai机场说，由于阿联酋空域临时部分关闭，出现了取消和延误。据报道，当天约有118个航班被取消，大约是全天航班量的五分之一。",
+  "据FlightAware数据，以色列Tel Aviv的Ben Gurion机场约85个航班取消，不到当天航班量的三分之一；沙特King Abdulaziz国际机场也有60多个进出港航班受到影响。",
+  "欧洲航空公司方面，据NTB转发的法新社消息，British Airways周六上午宣布取消当天飞往Tel Aviv、Amman、Dubai和Doha的航班。公司表示正在密切关注局势，并会联系受影响的旅客提供改签等选择，称安全是首要考虑。报道说，还有其他多家航空公司也取消了中东航班。",
+  "对在挪威生活的华人来说，不少人回国或度假会经Dubai、Doha等地转机。如果近期有这类行程，出发前请直接在航空公司网站或App查看航班状态，不要只依赖机票代理的通知；已经在国外的旅客也要留意回程航班有没有变化。",
+  "目前各地空域何时全面恢复还没有公布，局势变化很快，一切以航空公司和机场的正式通知为准。关于挪威外交部的建议和旅行保险问题，请见本站今天另一篇报道。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB-Reuters：Kaos i flytrafikken etter opptrappingen i Midtøsten（2027年1月2日）",
+   "https://adressa.no/nyheter/innenriks/i/aGWrWL/kaos-i-flytrafikken-etter-opptrappingen-i-midtoesten"
+  ],
+  [
+   "Adresseavisen/NTB-AFP：British Airways innstiller flyvninger til flere byer i Midtøsten（2027年1月2日）",
+   "https://www.adressa.no/nyheter/innenriks/i/53nAa1/british-airways-innstiller-flyvninger-til-flere-byer-i-midtoesten"
+  ]
+ ]
+},
+{
+ "slug": "ud-850-norwegians-middle-east-emergency-number-travel-insurance-january-2-2027",
+ "cat": "yaowen",
+ "date": "2027-01-02",
+ "title": "挪威外交部：约850名挪威人登记在中东，局势可能升级；紧急情况打23 95 00 00，保险公司提醒经中东转机的旅客留意保障",
+ "lead": "伊朗遇袭后，挪威外交部（UD）说局势“非常严重”，并警告可能进一步升级。目前在UD登记的中东地区挪威人约有850名，大多数在阿联酋。保险公司Fremtind和Gjensidige周六也接到了大量旅客咨询。",
+ "points": [
+  "UD说约850名挪威人登记在中东，多数在阿联酋；因为登记是自愿的，实际人数可能不同",
+  "伊朗的旅行建议自去年1月14日起已是最高级别，UD正在考虑对地区其他国家发布新的或更严格的旅行建议",
+  "紧急情况可拨打UD值班中心 23 95 00 00，或发邮件到 247@mfa.no；可在Reiseklar App或reiseregistrering.no登记行程",
+  "Gjensidige说到13:00前已接到约110个咨询；两家保险公司都提醒，UD发布新的旅行建议可能影响旅行保险的保障范围"
+ ],
+ "body": [
+  "据NTB周六报道，挪威外交部目前有约850名在中东地区登记的挪威人，大部分登记在阿联酋，其余分布在巴林、约旦、以色列、伊朗、伊拉克、黎巴嫩、阿曼、卡塔尔、沙特和叙利亚。UD新闻处副司长Helene Sandbu Ryeng说，登记是自愿的，所以这个数字会变化。",
+  "Ryeng表示，在夜间伊朗遭到攻击后，局势非常严重，UD提醒局势可能升级。一些国家的空域已经关闭，还可能有更多国家关闭空域。伊朗的旅行建议从去年1月14日起就处于最高级别，UD正在考虑是否对地区其他国家发布新的或更严格的建议。",
+  "UD已向所有在Reiseklar App和reiseregistrering.no登记的人发送了信息。还没登记的挪威公民可以去登记。遇到紧急情况，可以拨打UD值班中心电话 23 95 00 00，或发邮件到 247@mfa.no。",
+  "保险公司方面，NTB报道说，袭击发生几个小时内就出现了航班混乱，影响范围可能远超中东本身。Gjensidige传播总监Tobias Kvalvik说，公司到周六13:00前已接到约110个咨询，预计随着航班情况明朗，咨询还会增加。他举例说，在泰国海边度假、要经中东转机回家的人也可能受影响。",
+  "Fremtind传播总监Anette Grønby Rein表示，处于真正危险中、想提前回家的人应当联系公司的24小时救援中心；给出的建议要看旅客是已经在路上，还是行程还没开始。Gjensidige提醒旅客密切关注局势，因为UD发布新的旅行建议可能会影响旅行保险的保障。",
+  "需要提醒的是：持挪威居留但非挪威公民的读者，遇到紧急情况一般应联系本国驻当地使领馆；具体保障条款因保险公司和保单而异，请直接问自己的保险公司，以官方和保险公司说明为准。"
+ ],
+ "sources": [
+  [
+   "Romsdals Budstikke/NTB：Minst 850 nordmenn oppholder seg i Midtøsten – UD advarer（2027年1月2日）",
+   "https://www.rbnett.no/nyheter/norgeogverden/n/6Pkrjr/minst-850-nordmenn-oppholder-seg-i-midtoesten-ud-advarer"
+  ],
+  [
+   "Adresseavisen/NTB：Flere Midtøsten-reisende kontakter forsikringsselskap（2027年1月2日）",
+   "https://www.adressa.no/nyheter/innenriks/i/M51x7m/flere-midtoesten-reisende-kontakter-forsikringsselskap"
+  ]
+ ]
+},
+{
+ "slug": "hylo-evotears-pfas-eye-drops-pulled-denmark-med24-norway-dmp-january-2-2027",
+ "cat": "shenghuo",
+ "date": "2027-01-02",
+ "title": "含PFAS物质的眼药水Hylo EvoTears在丹麦下架，挪威网店Med24也暂停销售；药品管理局说研究没显示它会导致疾病",
+ "lead": "丹麦所有药房和连锁店Matas已停止销售眼药水Hylo EvoTears，原因是它的有效成分属于PFAS类物质。挪威方面，Med24已暂停销售，Vitusapotek准备逐步淘汰，但其他一些药房和Synsam仍在卖。",
+ "points": [
+  "Hylo EvoTears的有效成分是全氟己基辛烷（perfluorheksyloktan），属于PFAS类物质",
+  "一项瑞典和芬兰的实验室研究认为这种成分可能有长期健康风险；丹麦所有药房和Matas已停售",
+  "挪威Med24暂停销售，Vitusapotek说产品安全但会逐步淘汰；Apotek 1说目前没有下架的依据",
+  "挪威药品管理局（DMP）说，这项研究并没有显示该眼药水会导致肝损伤或其他疾病，也没收到严重事件报告"
+ ],
+ "body": [
+  "据NTB周六报道，丹麦所有药房和当地最大的美容健康连锁店Matas已经停止销售眼药水Hylo EvoTears。这款眼药水的有效成分是全氟己基辛烷，属于PFAS（全氟和多氟烷基物质）类物质。丹麦媒体Information向零售商提出这个问题后，商家陆续下架。",
+  "引发关注的是一项瑞典和芬兰研究人员做的实验室研究，去年2月发表在ScienceDirect上。研究认为，这种成分可能带来长期健康风险，观察到它会影响肝细胞的代谢，并有一部分会转化成类似PFAS的物质。丹麦消费者组织Forbrugerrådet Tænk主张下架；挪威消费者委员会（Forbrukerrådet）表示目前还不能说是否会提出同样的要求。",
+  "挪威的情况各家不一。网店Med24的专业与质量负责人Elin V. Tran说，在获得更多信息之前，公司先把这款产品下架。Vitusapotek传播总监Camilla Tully表示产品可以安全使用，但由于市面上有很多不含PFAS的替代品，连锁店会逐步淘汰它。",
+  "Apotek 1的新闻负责人Maren Bækkelund Ellingsen则在邮件中说，公司审查了供应商的资料，目前没有下架的依据，如有新信息会重新评估。据NTB报道，这款产品目前在一些药房和Synsam仍有销售。",
+  "挪威药品管理局（Direktoratet for medisinske produkter，DMP）主治医师Sara Viksmoen Watle说，生产商必须证明产品符合医疗器械的安全要求。她表示，这项研究并没有显示眼药水会导致肝损伤或其他疾病，多项临床研究显示它的耐受性良好；DMP也没有收到严重事件报告或生产商的安全通知。持有欧洲权利的URSAPHARM说，产品符合欧盟现行安全和性能规定。",
+  "给读者的参考：正在用这款眼药水、又有疑虑的，可以向药剂师或医生咨询不含PFAS的替代产品，不要自行停用医生开的治疗药物。挪威公共卫生研究院（FHI）介绍，PFAS类物质有7,000多种，大部分研究还很少。后续是否有官方措施，以DMP公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Øyedråper med PFAS fjernes fra hyllene（2027年1月2日）",
+   "https://www.adressa.no/nyheter/innenriks/i/dJmoeA/oeyedraaper-med-pfas-fjernes-fra-hyllene"
+  ]
+ ]
+},
+{
+ "slug": "norstat-frende-survey-70-percent-worried-2027-personal-finances-interest-rates",
+ "cat": "qian",
+ "date": "2027-01-02",
+ "title": "新年调查：七成人对2027年有担心，最担心个人经济（35%）、利率（31%）和电价（30%）；三十多岁的人担心利率最多",
+ "lead": "Norstat为保险公司Frende做的调查显示，70%的受访者带着担忧进入新的一年。个人经济排在第一，30到39岁人群里有43%担心利率。理财顾问建议年初先把自己的收支理清楚，并准备一笔应急缓冲金。",
+ "points": [
+  "70%的人说对新的一年有担心；18–29岁中也是70%，30多岁人群高达80%",
+  "最担心的是个人经济（35%，30岁以下为48%），其次是利率（31%）、电价（30%）和自己的心理健康（21%）",
+  "30到39岁人群中，43%担心利率，是各年龄段中最高的",
+  "Frende建议年初建立好的理财习惯、存一笔缓冲金，以应对意外账单"
+ ],
+ "body": [
+  "据NTB周六报道，民调公司Norstat受保险公司Frende Forsikring委托做了一项新年调查，结果显示70%的受访者在进入2027年时有各种担忧。",
+  "排在第一位的是个人经济，有35%的人担心，30岁以下的年轻人里这个比例是48%。排第二的是利率，31%的人担心，其中30到39岁人群最高，达到43%。电价排第三，有30%；另有21%的人担心自己的心理健康。",
+  "按年龄看，18到29岁的人中有70%说有担心，三十多岁的人里这个比例是80%。这个年龄段不少人刚买房或背着房贷，对利率变化比较敏感。",
+  "Sparebanken Norge理财顾问Salsabil Saaliti在Frende的新闻稿中说，年轻人在成家立业、建立经济保障的阶段要处理的事情很多；有担心并不一定代表经济状况不好。",
+  "Frende高级顾问Marius Solberg Anfinsen建议，年初给自己定下好的理财习惯，并存一笔缓冲金，这样遇到意外账单时也能应付。报道也建议大家新年先把自己的收入、支出和贷款情况理清楚。",
+  "本文只介绍调查结果，不构成任何理财建议。关于利率的最新决定，请以挪威央行（Norges Bank）公布为准。"
+ ],
+ "sources": [
+  [
+   "Adresseavisen/NTB：Sju av ti er bekymret for året – privatøkonomi bekymrer flest（2027年1月2日）",
+   "https://www.adressa.no/nyheter/innenriks/i/Wmq9r2/sju-av-ti-er-bekymret-for-aaret-privatoekonomi-bekymrer-flest"
+  ]
+ ]
+},
+{
  "slug": "us-israel-strikes-iran-fordo-tanker-ban-gulf-terminals-january-2-2027",
  "cat": "yaowen",
  "date": "2027-01-02",
